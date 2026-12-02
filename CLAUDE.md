@@ -1,4 +1,10 @@
-# Consulting AI (working name: Tailored AI)
+# Sextant & Co. (dir/repo still named consulting-ai)
+
+**Renamed 2026-12-02 (JP): brand is Sextant & Co.** The firm builds internal AI apps and automates
+processes (the Accenture model, see `Projects/AI-Native-Firm/investor-thesis.md`). Go-to-market: JP's
+network + cold outreach, no partner hire yet. Brand rules: `brand-spec.md`.
+
+(Older notes below say "Consulting AI" / "Tailored AI": same business.)
 
 AI consulting for established, non-tech SMEs: move them past "ask ChatGPT a question" to tailored
 workflows, custom in-house apps, software cost review, and team adoption. Moved out of
@@ -8,10 +14,9 @@ workflows, custom in-house apps, software cost review, and team adoption. Moved 
 - Static site in `dist/`. Brand and copy rules: `brand-spec.md`. Browser QA log: `QA.md`.
 - Hosted on GitHub Pages: every push to main deploys `dist/` via `.github/workflows/pages.yml`. OpenAI Sites dropped 2026-10-09 (JP).
 - Repo: `jpbray99/consulting-ai` (public, because Pages on the free plan requires it; keep secrets out). Commit and push to main after every change.
-- The contact form only builds a copyable brief and sends nothing until a business email or
-  booking link is connected.
-- The Cartier/Skechers logos refer to past work done through LeapVision. Never present them as
-  consulting clients, and never present the illustrative savings as real client results.
+- The contact form opens a mailto to hello@sextantandco.com, which does not work until the domain
+  and a mailbox exist.
+- Cartier/Skechers logos were removed 2026-12-02. Do not name Cartier until the client approves.
 
 ## Pipeline
 - CRM brand `consulting-ai`, source `consulting-ai-sdr`. Leads come from the nightly

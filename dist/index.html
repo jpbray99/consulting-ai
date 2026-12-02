@@ -1,43 +1,182 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tailored AI | Put AI to work for your business</title>
-<meta name="description" content="Go beyond basic AI questions. We help small and medium-sized businesses unlock AI with tailored automation, custom apps, and practical support.">
-<meta name="theme-color" content="#f6f6f2">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23ff5c35'/%3E%3Cpath d='M10 12h20v5h-7v13h-6V17h-7z' fill='%231b1b18'/%3E%3C/svg%3E">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sextant &amp; Co. | AI built around how your company works</title>
+<meta name="description" content="Sextant & Co. builds internal AI apps and automates the processes that slow your team down. Live in weeks, run and improved after launch.">
+<meta name="theme-color" content="#f4f1ea">
+<meta property="og:title" content="Sextant & Co.">
+<meta property="og:description" content="AI built around how your company works. Internal apps and process automation, live in weeks.">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- System: expressive ink hero, lavender app workspace, chalk body, vermilion actions. Manrope display and DM Sans text. No numbered decorative labels. -->
-<a class="skip" href="#main">Skip to content</a>
-<header class="wrap header"><a class="wordmark" href="#" aria-label="Tailored AI home"><span class="brandmark" aria-hidden="true">t</span>tailored<span class="wordmark-ai">ai</span></a><nav aria-label="Main navigation"><a href="#services">What we do</a><a href="#impact">The impact</a><a href="#approach">Our approach</a></nav><a class="button button-small" href="#contact">Let’s talk</a></header>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#" aria-label="Sextant &amp; Co. home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40 L40 40" /><path d="M8 40 L24 12.3" /><path d="M8 40 m32 0 A32 32 0 0 0 24 12.3" class="arc"/><circle cx="8" cy="40" r="2.6" class="dot"/></svg>
+      <span>Sextant <em>&amp;</em> Co.</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services" data-i18n="nav1">What we do</a>
+      <a href="#proof" data-i18n="nav2">Our work</a>
+      <a href="#approach" data-i18n="nav3">How we work</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang" type="button" id="lang-toggle" aria-label="Français">FR</button>
+      <a class="btn btn-small" href="#contact" data-i18n="cta">Talk to us</a>
+    </div>
+  </div>
+</header>
+
 <main id="main">
-<section class="hero-stage">
-<div class="wrap hero-v2">
-<div class="hero-copy"><div class="eyebrow">PRACTICAL AI FOR SMALL & MEDIUM-SIZED BUSINESSES</div><h1>You’ve tried AI.<br>Now <span>put it<br>to work.</span></h1><p>Using AI to ask questions or write the occasional email? That’s just the beginning. We help small and medium-sized businesses unlock its full potential with automations, custom apps, and workflows built around their needs.</p><a class="button hero-cta" href="#contact">Discover what AI could do for you</a><div class="hero-caption">Built for your business. No AI expertise required.</div></div>
-<div class="hero-product"><div class="product-caption"><span>FROM ANSWERING QUESTIONS TO GETTING WORK DONE.</span><span>AN INTERACTIVE EXAMPLE</span></div>
-<div class="app-preview"><div class="app-bar"><span class="app-mark">t</span><b>Your workspace</b><span class="app-bar-tag">Made for you</span></div>
-<div class="app-layout"><div class="app-sidebar" aria-hidden="true"><span class="sidebar-icon active">▦</span><span class="sidebar-icon">⌁</span><span class="sidebar-icon">▤</span><span class="sidebar-icon">⚙</span></div><div class="app-main"><div class="app-title"><span>OPERATIONS, WITHOUT THE FRICTION</span><h2>The work moves.<br>You stay in control.</h2></div><div class="demo-tabs" role="tablist" aria-label="Example workflow"><button type="button" id="tab-invoices" role="tab" aria-selected="true" aria-controls="demo-panel" data-demo="invoices">Invoices</button><button type="button" id="tab-onboarding" role="tab" aria-selected="false" tabindex="-1" aria-controls="demo-panel" data-demo="onboarding">Onboarding</button><button type="button" id="tab-reporting" role="tab" aria-selected="false" tabindex="-1" aria-controls="demo-panel" data-demo="reporting">Reporting</button></div>
-<div id="demo-panel" role="tabpanel" aria-labelledby="tab-invoices"><div class="demo-task"><div class="task-monogram" aria-hidden="true">IN</div><div><h3 id="demo-title">From inbox to invoice.</h3><p id="demo-subtitle">One connected flow. No copy-and-paste.</p></div></div><div class="demo-checklist"><div><span class="task-check">✓</span><span id="demo-step-a">Read the incoming document</span><span class="task-tag">AI</span></div><div><span class="task-check">✓</span><span id="demo-step-b">Extract and check the details</span><span class="task-tag">AUTO</span></div><div class="demo-final"><span class="task-pending" id="demo-final-icon"></span><span id="demo-step-c">Ready for your review</span><span class="task-tag" id="demo-final-tag">YOU</span></div></div><button id="demo-run" class="demo-button" type="button">Approve sample invoice</button><p id="demo-status" class="demo-status" role="status">Try the example. No real data is processed.</p></div></div></div><div class="app-bottom"><span>Connected to the way you work.</span><span>CUSTOM, BY DESIGN</span></div></div>
-<div class="product-footnote"><span class="spark-line" aria-hidden="true">✳</span><p>This is what AI can look like inside your business.</p></div></div>
-</div>
-<div class="hero-bottom-line wrap"><span>FIND YOUR OPPORTUNITIES.</span><span>PUT AI TO WORK.</span><span>HELP YOUR PEOPLE ADOPT IT.</span></div>
-</section>
-<section class="experience-v2"><div class="wrap experience-inner"><div class="experience-heading"><span class="eyebrow">SELECTED EXPERIENCE</span><h2>Big-brand experience.<br>Built for <em>your business.</em></h2><p>Prior work through LeapVision.</p></div><div class="brand-wall"><div class="brand-cell"><img src="assets/cartier.svg" alt="Cartier" width="210" height="65"></div><div class="brand-cell"><img src="assets/skechers.svg" alt="Skechers" width="224" height="45"></div></div></div></section>
-<section id="services" class="wrap section services"><div class="section-head"><span class="eyebrow">WHAT WE DO</span><h2>Put AI to work.<br><span>Where it matters to you.</span></h2><p>We find the opportunities in your day-to-day work, then build a solution around your processes, people, and budget.</p></div>
-<div class="service-grid"><article><div class="service-top"><span class="service-symbol" aria-hidden="true">↻</span></div><h3>From manual tasks<br>to AI workflows.</h3><p>Let AI read documents, organize requests, and prepare the next step. We connect it to your tools so your team can review the work and keep things moving.</p><ul><li>Workflow & process automation</li><li>AI document and email processing</li><li>CRM, finance & operations integrations</li></ul><a href="#contact" data-service="Workflow automation">Explore automation <span aria-hidden="true">+</span></a></article>
-<article><div class="service-top"><span class="service-symbol" aria-hidden="true">⌘</span></div><h3>Your own tools.<br>Powered by AI.</h3><p>Give your people an assistant that can find company knowledge, prepare reports, or support customer work. We build it into a simple app made for your business.</p><ul><li>Custom internal apps & dashboards</li><li>Client portals & business systems</li><li>AI assistants for your knowledge</li></ul><a href="#contact" data-service="Custom internal app">Build your own tools <span aria-hidden="true">+</span></a></article>
-<article><div class="service-top"><span class="service-symbol" aria-hidden="true">≋</span></div><h3>Less subscription.<br>More ownership.</h3><p>Paying for a whole platform to use a handful of features? We help you find where purpose-built software makes better business sense.</p><ul><li>Software & subscription audits</li><li>Focused alternatives to paid tools</li><li>Data migration & ongoing support</li></ul><a href="#contact" data-service="Software cost review">Rethink your software spend <span aria-hidden="true">+</span></a></article></div></section>
-<section class="impact" id="impact"><div class="wrap"><div class="section-head"><span class="eyebrow">THE POSSIBILITIES</span><h2>Real work.<br>Real possibilities.</h2><p>When AI becomes part of a workflow, the value goes beyond a useful answer. Here’s what the opportunity could look like.</p></div><div class="impact-grid"><article><span class="metric">120<span>hrs</span></span><h3>Back every month.</h3><p>Example: 6 people save one hour a day by automating reports and data entry across 20 working days.</p><span class="scenario-label">ILLUSTRATIVE SCENARIO</span></article><article><span class="metric">$18<span>k</span></span><h3>Less in annual software fees.</h3><p>Example: replace $2,000/month in overlapping tools with a $500/month operating budget. Build cost is additional.</p><span class="scenario-label">ILLUSTRATIVE SCENARIO</span></article><article><span class="metric">75<span>%</span></span><h3>Less time on the repetitive part.</h3><p>Example: a document review workflow goes from 20 minutes to 5, with your team approving the final output.</p><span class="scenario-label">ILLUSTRATIVE SCENARIO</span></article></div><p class="impact-note">Examples show potential, not measured client results or guaranteed savings. Actual outcomes depend on your workflow, adoption, and total project costs.</p></div></section>
-<section class="wrap section fit"><div><span class="eyebrow">YOUR NEXT STEP WITH AI</span><h2>You’ve seen<br>what AI can say.<br><span>See what it can do.</span></h2></div><div class="fit-copy"><p class="large-copy">Asking questions and drafting emails are useful first steps. The bigger opportunity is connecting AI to your information, your tools, and the work your team does every day.</p><div class="fit-row"><b>Find the right opportunity.</b><p>We look at where time goes, what gets repeated, and where your team needs help. Then we choose a useful, achievable place to start.</p></div><div class="fit-row"><b>Build around your business.</b><p>Your data, your systems, your way of working. We connect the pieces and build what’s missing, with clear boundaries for what AI can do.</p></div><div class="fit-row"><b>Bring your people along.</b><p>We show your team how to use the solution, where to review its output, and how to get more from it. Adoption is part of the project.</p></div></div></section>
-<section id="approach" class="wrap section approach"><div class="section-head"><span class="eyebrow">HOW WE WORK</span><h2>From AI curiosity<br>to everyday capability.</h2><p>You bring the business knowledge. We help turn it into practical AI your team can use.</p></div><div class="process-grid"><article><h3>Understand.</h3><p>Learn how your business works, where you use AI today, and where it could make a useful difference.</p></article><article><h3>Design.</h3><p>Choose a focused first project with a clear scope, budget, and a way to measure whether it helps.</p></article><article><h3>Build.</h3><p>Connect your tools and build the solution. Try it with real work and shape the details as we go.</p></article><article><h3>Make it stick.</h3><p>Train your team, support the rollout, and review what’s working before expanding to the next opportunity.</p></article></div></section>
-<section class="wrap section calculator" aria-labelledby="calculator-title"><div><span class="eyebrow">PUT A NUMBER ON THE BUSYWORK</span><h2 id="calculator-title">What’s one hour<br>really worth?</h2><p>A quick estimate of the capacity your team could get back.</p></div><div class="calculator-panel"><label for="people">People doing the task <output id="people-value">6</output></label><input id="people" type="range" min="1" max="50" value="6"><label for="hours">Hours saved per person, per day <output id="hours-value">1</output></label><input id="hours" type="range" min="0.25" max="4" value="1" step="0.25"><div class="calc-result"><div><strong id="capacity">120</strong><span>hours back / month</span></div><div><strong id="annual">1,440</strong><span>hours back / year</span></div></div><p>Based on 20 working days per month. An estimate of available capacity, not guaranteed cash savings.</p></div></section>
-<section class="wrap section faq"><span class="eyebrow">A FEW GOOD QUESTIONS</span><div><details><summary>We only use AI for basic questions. Is this for us?</summary><p>Yes. That’s a good starting point. We help you understand what else is possible, choose a useful first project, and put it into practice. You don’t need AI expertise or a fully formed idea.</p></details><details><summary>Can you work with the tools we already use?</summary><p>Yes, where their integrations and access allow it. We look at your existing systems first and plan around what’s already working.</p></details><details><summary>Should we replace all our paid software?</summary><p>Only where it makes sense. We compare build cost, running cost, maintenance, security, and the features you need before recommending a replacement.</p></details><details><summary>What happens after launch?</summary><p>We plan handover, documentation, training, and support as part of your project. You’ll know how the system works and what it takes to maintain it.</p></details></div></section>
-<section id="contact" class="contact"><div class="wrap contact-inner"><div><span class="eyebrow">READY TO GET MORE FROM AI?</span><h2>What could AI<br>do for your business?</h2><p>Tell us how you work and where you’d like help.<br>We’ll help you find the opportunities<br>and a practical place to start.</p></div><div class="contact-panel"><h3>Start a conversation.</h3><p>Tell us about your business, how you use AI today, and what you’d like to make easier.</p><label for="interest">What’s on your mind?</label><select id="interest"><option>Discover our AI opportunities</option><option>Workflow automation</option><option>Custom internal app</option><option>Software cost review</option><option>AI consulting</option><option>I’d like to explore the possibilities</option></select><label for="brief">Your business and goals</label><textarea id="brief" rows="3" placeholder="We use AI for… We’d like help with…"></textarea><button class="button" id="draft-button" type="button">Prepare my project brief</button><p class="contact-note">Creates a brief you can copy and share. Nothing is submitted.</p><div id="brief-result" hidden><label for="prepared-brief">Your project brief</label><textarea id="prepared-brief" readonly rows="6"></textarea><button class="text-button" id="copy-button" type="button">Copy brief</button><span id="copy-status" role="status"></span></div></div></div></section>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" data-i18n="heroEyebrow">AI integration for established companies</p>
+        <h1 data-i18n="heroTitle">AI built around how your company <em>actually works.</em></h1>
+        <p class="lede" data-i18n="heroLede">We build the internal apps you wish you had and automate the processes that slow your team down. Live in weeks, not quarters. Then we run it and keep improving it.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#contact" data-i18n="heroCta">Book a 30-minute call</a>
+          <a class="link" href="#proof" data-i18n="heroLink">See what we have built</a>
+        </div>
+      </div>
+      <figure class="hero-figure" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="instrument">
+          <circle cx="200" cy="200" r="170" class="ring"/>
+          <circle cx="200" cy="200" r="120" class="ring faint"/>
+          <path d="M60 330 L340 330" class="line"/>
+          <path d="M60 330 L200 87.5" class="line"/>
+          <path d="M340 330 A280 280 0 0 0 200 87.5" class="arc"/>
+          <g class="ticks"></g>
+          <circle cx="60" cy="330" r="7" class="pivot"/>
+          <circle cx="290" cy="150" r="4" class="star"/>
+        </svg>
+        <figcaption>
+          <span data-i18n="figA">Find the work worth automating.</span>
+          <span data-i18n="figB">Build it to fit.</span>
+          <span data-i18n="figC">Keep it on course.</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-inner">
+      <p data-i18n="band">Too specific for off-the-shelf software. Too small for a global integrator. That is the work we do.</p>
+    </div>
+  </section>
+
+  <section id="services" class="section wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="svcEyebrow">What we do</p>
+      <h2 data-i18n="svcTitle">Four ways we put AI to work.</h2>
+    </div>
+    <div class="services">
+      <article>
+        <span class="num">01</span>
+        <h3 data-i18n="s1t">Internal apps</h3>
+        <p data-i18n="s1p">The tool your team keeps asking for: a client portal, an operations dashboard, an assistant that knows your documents. Built on your data, used by your people.</p>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <h3 data-i18n="s2t">Process automation</h3>
+        <p data-i18n="s2p">Invoices, intake, reporting, onboarding, reconciliations. AI reads, checks and routes the work. Your team reviews and approves.</p>
+      </article>
+      <article>
+        <span class="num">03</span>
+        <h3 data-i18n="s3t">Privacy compliance</h3>
+        <p data-i18n="s3p">AI that respects your obligations under Quebec's Law 25 and similar privacy rules: data mapping, consent, access requests and the records to prove it.</p>
+      </article>
+      <article>
+        <span class="num">04</span>
+        <h3 data-i18n="s4t">Run and improve</h3>
+        <p data-i18n="s4p">We do not hand over a project and leave. We host, monitor and improve what we build for a fixed monthly fee.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section who">
+    <div class="wrap who-grid">
+      <div>
+        <p class="eyebrow" data-i18n="whoEyebrow">Who we work with</p>
+        <h2 data-i18n="whoTitle">Established companies, from 30 to 1,000 people.</h2>
+      </div>
+      <ul class="who-list">
+        <li><b data-i18n="w1t">Accounting firms</b><span data-i18n="w1p">Automate client intake, document collection and the repetitive prep work. Your accountants keep the judgment calls.</span></li>
+        <li><b data-i18n="w2t">Manufacturing and distribution</b><span data-i18n="w2p">Orders, quotes, inventory and supplier paperwork that still move by email and spreadsheet.</span></li>
+        <li><b data-i18n="w3t">Retail and physical operations</b><span data-i18n="w3p">Computer vision and analytics that turn cameras and sensors into decisions.</span></li>
+        <li><b data-i18n="w4t">Professional services</b><span data-i18n="w4p">Knowledge assistants, proposal and reporting workflows, client portals.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="proof" class="section wrap proof">
+    <div class="proof-card">
+      <p class="eyebrow light" data-i18n="proofEyebrow">Proof, not a pitch</p>
+      <h2 data-i18n="proofTitle">We built an AI platform now running in a luxury flagship on Fifth Avenue.</h2>
+      <p data-i18n="proofP">Before Sextant &amp; Co., our founder built an edge video-analytics platform for retail: devices in store, AI models deployed remotely, live insight for the head office. It went from idea to a live luxury flagship with a team of one founder and AI. That is the way we build for you.</p>
+      <dl class="stats">
+        <div><dt data-i18n="st1">30+</dt><dd data-i18n="st1d">countries served by the founder's analytics business</dd></div>
+        <div><dt data-i18n="st2">Weeks</dt><dd data-i18n="st2d">from first call to a working system</dd></div>
+        <div><dt data-i18n="st3">1</dt><dd data-i18n="st3d">senior builder per client, backed by AI</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="approach" class="section wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="apEyebrow">How we work</p>
+      <h2 data-i18n="apTitle">Small scope. Fixed price. Then we stay.</h2>
+    </div>
+    <ol class="steps">
+      <li><span class="step-n">1</span><h3 data-i18n="a1t">Find</h3><p data-i18n="a1p">One working session to map where time goes and pick the first thing worth building. You leave with a scope and a fixed price.</p></li>
+      <li><span class="step-n">2</span><h3 data-i18n="a2t">Build</h3><p data-i18n="a2p">Two to six weeks. You see working software every week, on your real data, with your team testing it.</p></li>
+      <li><span class="step-n">3</span><h3 data-i18n="a3t">Run</h3><p data-i18n="a3p">We host, monitor and improve it every month, and pick the next opportunity together.</p></li>
+    </ol>
+  </section>
+
+  <section class="section wrap faq">
+    <p class="eyebrow" data-i18n="faqEyebrow">Good questions</p>
+    <details><summary data-i18n="q1">We are not a tech company. Is this for us?</summary><p data-i18n="q1a">Yes. That is exactly who we build for. You bring the knowledge of how your business works; we bring the technology.</p></details>
+    <details><summary data-i18n="q2">Do you do our accounting or legal work?</summary><p data-i18n="q2a">No. We automate the processes around that work for firms and in-house teams. The professional judgment stays with your people.</p></details>
+    <details><summary data-i18n="q3">Where does our data go?</summary><p data-i18n="q3a">We design around your privacy obligations from day one, including Quebec's Law 25, and keep data in Canada when you need it to stay there.</p></details>
+    <details><summary data-i18n="q4">What does it cost?</summary><p data-i18n="q4a">A fixed price for the build, agreed before we start, then a monthly fee to run and improve it. No hourly billing.</p></details>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-inner">
+      <div>
+        <p class="eyebrow light" data-i18n="ctEyebrow">Start here</p>
+        <h2 data-i18n="ctTitle">Tell us the process that wastes the most time.</h2>
+        <p data-i18n="ctP">A 30-minute call, no slides. We will tell you honestly whether AI can fix it and what it would take.</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label for="name" data-i18n="fName">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="company" data-i18n="fCompany">Company</label>
+        <input id="company" name="company" autocomplete="organization" required>
+        <label for="msg" data-i18n="fMsg">What would you like to automate or build?</label>
+        <textarea id="msg" name="msg" rows="4" required></textarea>
+        <button class="btn btn-light" type="submit" data-i18n="fSend">Send</button>
+        <p class="form-note" data-i18n="fNote">Opens an email to hello@sextantandco.com with your details.</p>
+      </form>
+    </div>
+  </section>
 </main>
-<footer class="wrap footer"><a class="wordmark" href="#"><span class="brandmark" aria-hidden="true">t</span>tailored<span class="wordmark-ai">ai</span></a><p>AI’s potential. Put to work for your business.</p><span>© 2026 Tailored AI</span></footer>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="logo" href="#"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40 L40 40" /><path d="M8 40 L24 12.3" /><path d="M8 40 m32 0 A32 32 0 0 0 24 12.3" class="arc"/><circle cx="8" cy="40" r="2.6" class="dot"/></svg><span>Sextant <em>&amp;</em> Co.</span></a>
+    <p data-i18n="foot">AI built around how your company works. Quebec, Canada.</p>
+    <span>&copy; 2026 Sextant &amp; Co.</span>
+  </div>
+</footer>
 <script src="script.js"></script>
-</body></html>
+</body>
+</html>
