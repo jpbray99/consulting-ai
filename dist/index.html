@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sorell | Independent AI implementation partner</title>
 <meta name="description" content="Sorell designs, builds and integrates AI systems that improve how businesses work: custom business applications, intelligent workflows, AI systems and integration.">
-<meta name="theme-color" content="#f5f2eb">
+<meta name="theme-color" content="#0b0b0b">
 <meta property="og:title" content="Sorell | We build what AI makes possible.">
 <meta property="og:description" content="Independent AI implementation partner. Custom business applications, intelligent workflows, AI systems and integration.">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
@@ -34,23 +34,50 @@
 
 <main id="main">
   <section class="hero">
-    <div class="hero-copy wrap">
-      <p class="eyebrow" data-i18n="heroEyebrow">Independent AI implementation partner</p>
-      <h1 data-i18n="heroTitle">We build what AI makes possible<span class="dot">.</span></h1>
-      <p class="lede" data-i18n="heroLede">We design, build and integrate AI systems that improve how businesses work.</p>
-      <div class="hero-ctas">
-        <a class="btn" href="#contact"><span data-i18n="heroCta">Start a conversation</span> <span aria-hidden="true">&rarr;</span></a>
-        <a class="link" href="#work" data-i18n="heroLink">Explore our work</a>
+    <div class="hero-bg" aria-hidden="true"></div>
+    <canvas class="streams" id="streams" aria-hidden="true"></canvas>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">Independent AI implementation partner</p>
+        <h1 data-i18n="heroTitle">We build what AI makes possible<span class="dot">.</span></h1>
+        <p class="lede" data-i18n="heroLede">We design, build and integrate AI systems that improve how businesses work.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-light" href="#contact"><span data-i18n="heroCta">Start a conversation</span> <span aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-ghost" href="#work" data-i18n="heroLink">Explore our work</a>
+        </div>
       </div>
+      <figure class="tablet-wrap" aria-label="Example: a store insights dashboard">
+        <div class="tablet">
+          <div class="screen">
+            <aside class="ds-side" aria-hidden="true">
+              <svg class="ds-logo" viewBox="0 0 40 52"><rect x="2" y="18" width="14" height="32"/><rect x="16" y="2" width="14" height="32"/></svg>
+              <span class="ds-ico on"></span><span class="ds-ico"></span><span class="ds-ico"></span><span class="ds-ico"></span>
+            </aside>
+            <div class="ds-main">
+              <div class="ds-top"><b data-i18n="dsTitle">Store Insights</b><span class="ds-range" data-i18n="dsRange">Last 30 days</span></div>
+              <div class="kpis">
+                <div class="kpi"><span data-i18n="k1">Visitors</span><b id="k-visitors">38,421</b><i>+12%</i></div>
+                <div class="kpi"><span data-i18n="k2">Conversion</span><b>37%</b><i>+4.8pp</i></div>
+                <div class="kpi"><span data-i18n="k3">Dwell time</span><b>8:11</b><i>+18%</i></div>
+              </div>
+              <div class="ds-row">
+                <div class="panel"><span class="panel-t" data-i18n="dsFoot">Footfall (hourly)</span><div class="bars" id="bars"></div></div>
+                <div class="panel"><span class="panel-t" data-i18n="dsHeat">Heatmap</span>
+                  <svg class="plan" viewBox="0 0 120 90"><path d="M8 10h70v18h34v52H40V62H8z"/><path d="M40 62V40h38M78 28v34M60 10v30"/>
+                    <circle cx="28" cy="30" r="9" class="hot"/><circle cx="66" cy="52" r="11" class="hot"/><circle cx="94" cy="46" r="7" class="hot"/><circle cx="52" cy="22" r="5" class="hot"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </figure>
     </div>
-    <div class="hero-photo" role="img" aria-label="Concrete and glass building in warm light"></div>
+    <div class="wrap pillars">
+      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 28 10 16 16 4 10z"/><path d="M4 16l12 6 12-6M4 22l12 6 12-6"/></svg><p><b data-i18n="p1t">Custom applications</b><span data-i18n="p1s">AI-powered tools built for your business</span></p></div>
+      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18 3 7 18h8l-2 11 12-16h-8z"/></svg><p><b data-i18n="p2t">Intelligent workflows</b><span data-i18n="p2s">Automate and streamline operations</span></p></div>
+      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 28 9.5v13L16 29 4 22.5v-13z"/><path d="M4 9.5 16 16l12-6.5M16 16v13"/></svg><p><b data-i18n="p3t">AI systems &amp; integration</b><span data-i18n="p3s">From edge devices to enterprise systems</span></p></div>
+    </div>
   </section>
-
-  <div class="wrap strip">
-    <span data-i18n="strip1">Custom business applications</span><i>/</i>
-    <span data-i18n="strip2">Intelligent workflows</span><i>/</i>
-    <span data-i18n="strip3">AI systems &amp; integration</span>
-  </div>
 
   <section id="capabilities" class="section wrap">
     <div class="section-head">

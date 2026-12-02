@@ -20,6 +20,10 @@ town in Tasmania. A formal trademark search is still to do.
 - Type: one geometric sans (Figtree). Wordmark SORELL in caps, very wide tracking (.42em).
   Eyebrows: small caps, wide tracking, preceded by a short copper rule. JP rejected serifs.
 - Mark: two offset outline rectangles in copper (building blocks).
-- Imagery: warm, quiet architecture photography (concrete, glass, light). Hero photo is Unsplash
-  photo-1784059211733 (free licence), hotlinked. Product mock (invoice approval app) shows what we build.
+- **Dark theme (JP's second ChatGPT concept, 2026-12-02, supersedes the ivory one):** ink background,
+  ivory text, copper accents. Hero = blurred dark luxury-store interior (Unsplash photo-1758025554726,
+  free licence, hotlinked), animated copper light streams (canvas) flowing into a tilted tablet that shows
+  a live "Store Insights" dashboard (visitors, conversion, dwell time, hourly footfall, heatmap): this is
+  the founder's real product category, built in HTML not an image. Under it, 3 pillars with copper line
+  icons. Invoice-approval app mock lives lower on the page.
 - Voice: plain, confident, short. No em-dashes.

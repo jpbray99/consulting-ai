@@ -6,7 +6,10 @@
     heroTitle: 'Nous bâtissons ce que l’IA rend possible<span class="dot">.</span>',
     heroLede: "Nous concevons, développons et intégrons des systèmes d'IA qui améliorent la façon dont les entreprises travaillent.",
     heroCta: 'Discutons', heroLink: 'Voir nos réalisations',
-    strip1: 'Applications d’affaires sur mesure', strip2: 'Flux de travail intelligents', strip3: 'Systèmes d’IA et intégration',
+    dsTitle: 'Achalandage magasin', dsRange: '30 derniers jours', k1: 'Visiteurs', k2: 'Conversion', k3: 'Temps de visite', dsFoot: 'Achalandage (par heure)', dsHeat: 'Carte de chaleur',
+    p1t: 'Applications sur mesure', p1s: 'Des outils propulsés par l’IA, bâtis pour votre entreprise',
+    p2t: 'Flux de travail intelligents', p2s: 'Automatiser et simplifier les opérations',
+    p3t: 'Systèmes d’IA et intégration', p3s: 'Des appareils en périphérie aux systèmes d’entreprise',
     capEyebrow: 'Expertises', capTitle: "Trop spécifique pour un logiciel standard. Trop petit pour un intégrateur mondial.",
     c1t: 'Applications d’affaires sur mesure', c1p: "L'outil que votre équipe réclame : un portail client, un tableau de bord des opérations, un assistant qui connaît vos documents. Bâti sur vos données, utilisé par vos gens.",
     c2t: 'Flux de travail intelligents', c2p: "Factures, réception des demandes, rapports, intégration, conciliations. L'IA lit, vérifie et achemine le travail. Votre équipe révise et approuve.",
@@ -93,6 +96,60 @@
       if (tick === 0) hoursEl.textContent = '126';
       paint();
     }, 900);
+  }
+
+
+  // Hero tablet: footfall bars rise and breathe.
+  var barsEl = document.getElementById('bars');
+  var base = [18, 26, 34, 48, 62, 78, 92, 84, 70, 58, 44, 30];
+  var bars = base.map(function () { var b = document.createElement('span'); barsEl.appendChild(b); return b; });
+  function setBars(jitter) { bars.forEach(function (b, i) { b.style.height = Math.max(8, Math.min(100, base[i] + (jitter ? (Math.random() - .5) * 14 : 0))) + '%'; }); }
+  var reduceM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  setTimeout(function () { setBars(false); }, 300);
+  var visEl = document.getElementById('k-visitors'), vis = 38421;
+  if (!reduceM) setInterval(function () { setBars(true); vis += Math.floor(Math.random() * 3); visEl.textContent = vis.toLocaleString('en-US'); }, 2200);
+
+  // Hero light streams: copper fibres flowing toward the tablet.
+  var cv = document.getElementById('streams');
+  if (cv && cv.getContext) {
+    var ctx = cv.getContext('2d'), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var lines = [];
+    function resize() {
+      var r = cv.getBoundingClientRect(); W = r.width; H = r.height;
+      cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      lines = [];
+      for (var i = 0; i < 40; i++) lines.push({ o: (i - 20) / 20, a: .18 + Math.random() * .5, ph: Math.random() * 6.28, sp: .15 + Math.random() * .25, dots: [Math.random(), Math.random(), Math.random()] });
+    }
+    function pt(l, t, time) {
+      var mobile = W < 1020;
+      var P0 = [-60, H * (mobile ? .62 : .78)], P1 = [W * (mobile ? .4 : .32), H * (mobile ? .62 : .86)],
+          P2 = [W * (mobile ? .6 : .46), H * (mobile ? .6 : .52)], P3 = [W * (mobile ? .95 : .64), H * (mobile ? .55 : .4)];
+      var u = 1 - t;
+      var x = u*u*u*P0[0] + 3*u*u*t*P1[0] + 3*u*t*t*P2[0] + t*t*t*P3[0];
+      var y = u*u*u*P0[1] + 3*u*u*t*P1[1] + 3*u*t*t*P2[1] + t*t*t*P3[1];
+      var spread = (mobile ? 30 : 46) * (1 - t * .85) + 5;
+      y += l.o * spread + Math.sin(t * 6 + time * l.sp + l.ph) * 10 * (1 - t);
+      return [x, y];
+    }
+    function draw(time) {
+      time = time / 1000;
+      ctx.clearRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'lighter';
+      lines.forEach(function (l) {
+        ctx.beginPath();
+        for (var t = 0; t <= 1.0001; t += .02) { var p = pt(l, t, time); t === 0 ? ctx.moveTo(p[0], p[1]) : ctx.lineTo(p[0], p[1]); }
+        ctx.strokeStyle = 'rgba(226, 126, 66,' + l.a + ')'; ctx.lineWidth = 1.1; ctx.shadowColor = 'rgba(232, 120, 60, .9)'; ctx.shadowBlur = 6; ctx.stroke(); ctx.shadowBlur = 0;
+        l.dots.forEach(function (d, k) {
+          var t = (d + time * (.05 + k * .02)) % 1, p = pt(l, t, time);
+          ctx.beginPath(); ctx.arc(p[0], p[1], 2, 0, 6.28);
+          ctx.fillStyle = 'rgba(255, 214, 180,' + (.9 * Math.sin(t * 3.14)) + ')'; ctx.fill();
+        });
+      });
+      ctx.globalCompositeOperation = 'source-over';
+      if (!reduceM) requestAnimationFrame(draw);
+    }
+    resize(); window.addEventListener('resize', resize);
+    requestAnimationFrame(draw);
   }
 
   var form = document.getElementById('contact-form');
