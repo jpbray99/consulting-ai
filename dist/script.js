@@ -1,19 +1,4 @@
 (function () {
-  // Tick marks along the instrument arc (60 degrees, one sixth of a circle: a sextant).
-  var ticks = document.querySelector('.instrument .ticks');
-  if (ticks) {
-    var cx = 60, cy = 330, r = 280;
-    for (var i = 0; i <= 12; i++) {
-      var a = (i * 5) * Math.PI / 180;
-      var len = i % 3 === 0 ? 16 : 8;
-      var x1 = cx + r * Math.cos(a), y1 = cy - r * Math.sin(a);
-      var x2 = cx + (r - len) * Math.cos(a), y2 = cy - (r - len) * Math.sin(a);
-      var l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-      l.setAttribute('x1', x1); l.setAttribute('y1', y1); l.setAttribute('x2', x2); l.setAttribute('y2', y2);
-      ticks.appendChild(l);
-    }
-  }
-
   var fr = {
     skip: 'Aller au contenu',
     nav1: 'Ce que nous faisons', nav2: 'Nos réalisations', nav3: 'Notre méthode',
@@ -22,7 +7,8 @@
     heroTitle: 'Une IA bâtie selon la façon dont votre entreprise <em>travaille vraiment.</em>',
     heroLede: "Nous créons les applications internes que vous auriez aimé avoir et automatisons les processus qui ralentissent votre équipe. En production en quelques semaines, pas en quelques trimestres. Ensuite, nous l'opérons et l'améliorons.",
     heroCta: 'Réserver un appel de 30 minutes', heroLink: 'Voir ce que nous avons bâti',
-    figA: "Trouver le travail qui vaut la peine d'être automatisé.", figB: 'Le bâtir sur mesure.', figC: 'Garder le cap.',
+    appTitle: 'Comptes fournisseurs', appTag: 'Bâti pour vous', appLabel: 'Factures cette semaine', appSaved: 'Heures économisées ce mois-ci',
+    flag: "<b>Signalée pour révision.</b> La facture de Northshore dépasse le bon de commande de 240 $. Envoyée à Marie pour approbation.",
     band: "Trop spécifique pour un logiciel standard. Trop petit pour un intégrateur mondial. C'est notre terrain.",
     svcEyebrow: 'Ce que nous faisons', svcTitle: "Quatre façons de mettre l'IA au travail.",
     s1t: 'Applications internes', s1p: "L'outil que votre équipe réclame : un portail client, un tableau de bord des opérations, un assistant qui connaît vos documents. Bâti sur vos données, utilisé par vos gens.",
@@ -68,6 +54,7 @@
     t.textContent = lang === 'fr' ? 'EN' : 'FR';
     t.setAttribute('aria-label', lang === 'fr' ? 'English' : 'Français');
     try { localStorage.setItem('lang', lang); } catch (e) {}
+    if (rows) paint();
   }
   var saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
@@ -76,6 +63,46 @@
   document.getElementById('lang-toggle').addEventListener('click', function () {
     setLang(document.documentElement.lang === 'fr' ? 'en' : 'fr');
   });
+
+
+  // Hero demo: invoices move through the automated flow; one gets flagged for a human.
+  var labels = {
+    en: { read: 'Reading', check: 'Checking vs PO', ready: 'Ready to approve', done: 'Approved', flag: 'Needs review' },
+    fr: { read: 'Lecture', check: 'Vérif. vs BC', ready: 'Prête à approuver', done: 'Approuvée', flag: 'À réviser' }
+  };
+  var paths = [['read','check','ready','done'], ['read','check','ready','done'], ['read','check','ready','done'], ['read','check','flag']];
+  var rows = document.querySelectorAll('#rows li');
+  var flagEl = document.querySelector('.flag');
+  var hoursEl = document.getElementById('hours');
+  var tick = 0;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function state(i, t) {
+    var p = paths[i], k = t - i * 2;
+    if (k < 0) return null;
+    return p[Math.min(k, p.length - 1)];
+  }
+  function paint() {
+    var L = labels[document.documentElement.lang === 'fr' ? 'fr' : 'en'];
+    var flagged = false;
+    rows.forEach(function (row, i) {
+      var st = reduce ? paths[i][paths[i].length - 1] : state(i, tick);
+      var pill = row.querySelector('.pill');
+      pill.className = 'pill' + (st ? ' s-' + st : '');
+      pill.textContent = st ? L[st] : '';
+      row.classList.toggle('active', !!st && st !== 'done' && st !== 'flag');
+      if (st === 'flag') flagged = true;
+    });
+    flagEl.classList.toggle('show', flagged);
+  }
+  paint();
+  if (!reduce) {
+    setInterval(function () {
+      tick = (tick + 1) % 14;
+      if (tick === 9) hoursEl.textContent = '127';
+      if (tick === 0) hoursEl.textContent = '126';
+      paint();
+    }, 900);
+  }
 
   var form = document.getElementById('contact-form');
   form.addEventListener('submit', function (e) {

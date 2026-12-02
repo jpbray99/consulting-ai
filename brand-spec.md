@@ -22,8 +22,8 @@ circle) on two arms.
 
 ## Identity
 - Palette: paper #f4f1ea, paper-2 #ebe6db, navy ink #14213d, brass #b0813e, soft brass #d9b98a.
-- Type: Fraunces (serif display, consulting gravitas), Inter (text).
+- Type: Plus Jakarta Sans (headings, bold), Inter (text). JP rejected the serif 2026-12-02.
 - Voice: plain, confident, short sentences. No jargon ("agents", "LLM", "GenAI") in headlines.
   Consulting vibe without the deck-speak. Never use em-dashes.
-- Visuals: line-drawn instrument motifs, thin rules, numbered sections. No robots, no glowing brains,
+- Visuals: concrete product mocks (hero = invoice-approval app with a human-review flag; JP found the abstract sextant drawing boring 12-02), thin rules, numbered sections. No robots, no glowing brains,
   no purple gradients, no stock team photos.

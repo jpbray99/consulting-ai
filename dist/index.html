@@ -10,7 +10,7 @@
 <meta property="og:description" content="AI built around how your company works. Internal apps and process automation, live in weeks.">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -46,22 +46,24 @@
           <a class="link" href="#proof" data-i18n="heroLink">See what we have built</a>
         </div>
       </div>
-      <figure class="hero-figure" aria-hidden="true">
-        <svg viewBox="0 0 400 400" class="instrument">
-          <circle cx="200" cy="200" r="170" class="ring"/>
-          <circle cx="200" cy="200" r="120" class="ring faint"/>
-          <path d="M60 330 L340 330" class="line"/>
-          <path d="M60 330 L200 87.5" class="line"/>
-          <path d="M340 330 A280 280 0 0 0 200 87.5" class="arc"/>
-          <g class="ticks"></g>
-          <circle cx="60" cy="330" r="7" class="pivot"/>
-          <circle cx="290" cy="150" r="4" class="star"/>
-        </svg>
-        <figcaption>
-          <span data-i18n="figA">Find the work worth automating.</span>
-          <span data-i18n="figB">Build it to fit.</span>
-          <span data-i18n="figC">Keep it on course.</span>
-        </figcaption>
+      <figure class="hero-figure" aria-label="Example: an invoice approval app we could build">
+        <div class="app">
+          <div class="app-bar"><span class="dots"><i></i><i></i><i></i></span><span data-i18n="appTitle">Accounts payable</span><span class="app-tag" data-i18n="appTag">Built for you</span></div>
+          <div class="app-head">
+            <div><p class="app-label" data-i18n="appLabel">Invoices this week</p><p class="app-big">42</p></div>
+            <div class="app-saved"><p class="app-label" data-i18n="appSaved">Hours saved this month</p><p class="app-big brass" id="hours">126</p></div>
+          </div>
+          <ul class="rows" id="rows">
+            <li><span class="v">Laurentide Steel</span><span class="amt">$4,280.00</span><span class="pill" data-s="0"></span></li>
+            <li><span class="v">Riverside Logistics</span><span class="amt">$1,915.40</span><span class="pill" data-s="1"></span></li>
+            <li><span class="v">Maple Office Supply</span><span class="amt">$612.75</span><span class="pill" data-s="2"></span></li>
+            <li><span class="v">Northshore Packaging</span><span class="amt">$2,340.00</span><span class="pill" data-s="3"></span></li>
+          </ul>
+        </div>
+        <div class="flag">
+          <span class="flag-dot"></span>
+          <p data-i18n="flag"><b>Flagged for review.</b> Northshore's invoice is $240 over the purchase order. Sent to Marie to approve.</p>
+        </div>
       </figure>
     </div>
   </section>
