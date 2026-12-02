@@ -14,7 +14,7 @@ workflows, custom in-house apps, software cost review, and team adoption. Moved 
 - Static site in `dist/`. Brand and copy rules: `brand-spec.md`. Browser QA log: `QA.md`.
 - Hosted on GitHub Pages: every push to main deploys `dist/` via `.github/workflows/pages.yml`. OpenAI Sites dropped 2026-10-09 (JP).
 - Repo: `jpbray99/consulting-ai` (public, because Pages on the free plan requires it; keep secrets out). Commit and push to main after every change.
-- The contact form opens a mailto to hello@sorellpartners.com, which does not work until the domain
+- 2026-12-02: site replaced with JP's supplied package (sorell-website-package.zip: Manrope/DM Sans, css/ js/ assets/, EN only, no FR toggle). Contact is a mailto to hello@sorellpartners.com, which does not work until the domain
   and a mailbox exist.
 - Cartier/Skechers logos were removed 2026-12-02. Do not name Cartier until the client approves.
 

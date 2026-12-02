@@ -1,199 +1,153 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sorell | Independent AI implementation partner</title>
-<meta name="description" content="Sorell designs, builds and integrates AI systems that improve how businesses work: custom business applications, intelligent workflows, AI systems and integration.">
-<meta name="theme-color" content="#0b0b0b">
-<meta property="og:title" content="Sorell | We build what AI makes possible.">
-<meta property="og:description" content="Independent AI implementation partner. Custom business applications, intelligent workflows, AI systems and integration.">
-<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080909">
+  <meta name="description" content="SORELL is an independent AI implementation partner. We design, build and integrate AI systems that improve how businesses work.">
+  <title>SORELL | We build what AI makes possible</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
-
-<header class="header">
-  <div class="wrap header-inner">
-    <a class="logo" href="#" aria-label="Sorell home">
-      <svg class="mark" viewBox="0 0 40 52" aria-hidden="true"><rect x="2" y="18" width="14" height="32"/><rect x="16" y="2" width="14" height="32"/></svg>
-      <span class="wordmark">SORELL</span>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="SORELL home">
+      <svg class="brand-mark" viewBox="0 0 48 58" aria-hidden="true"><path d="M4 20h17v34H4zM20 4h17v34H20z"/></svg>
+      <span>SORELL</span>
     </a>
-    <nav aria-label="Main">
-      <a href="#approach" data-i18n="nav1">Approach</a>
-      <a href="#capabilities" data-i18n="nav2">Capabilities</a>
-      <a href="#work" data-i18n="nav3">Selected Work</a>
-      <a href="#contact" data-i18n="nav4">Contact</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#approach">Approach</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#work">Selected work</a>
+      <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
     </nav>
-    <button class="lang" type="button" id="lang-toggle" aria-label="Français">FR</button>
-  </div>
-</header>
+  </header>
 
-<main id="main">
-  <section class="hero">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <canvas class="streams" id="streams" aria-hidden="true"></canvas>
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow" data-i18n="heroEyebrow">Independent AI implementation partner</p>
-        <h1 data-i18n="heroTitle">We build what AI makes possible<span class="dot">.</span></h1>
-        <p class="lede" data-i18n="heroLede">We design, build and integrate AI systems that improve how businesses work.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-light" href="#contact"><span data-i18n="heroCta">Start a conversation</span> <span aria-hidden="true">&rarr;</span></a>
-          <a class="btn btn-ghost" href="#work" data-i18n="heroLink">Explore our work</a>
-        </div>
-      </div>
-      <figure class="tablet-wrap" aria-label="Example: a store insights dashboard">
-        <div class="tablet">
-          <div class="screen">
-            <aside class="ds-side" aria-hidden="true">
-              <svg class="ds-logo" viewBox="0 0 40 52"><rect x="2" y="18" width="14" height="32"/><rect x="16" y="2" width="14" height="32"/></svg>
-              <span class="ds-ico on"></span><span class="ds-ico"></span><span class="ds-ico"></span><span class="ds-ico"></span>
-            </aside>
-            <div class="ds-main">
-              <div class="ds-top"><b data-i18n="dsTitle">Store Insights</b><span class="ds-range" data-i18n="dsRange">Last 30 days</span></div>
-              <div class="kpis">
-                <div class="kpi"><span data-i18n="k1">Visitors</span><b id="k-visitors">38,421</b><i>+12%</i></div>
-                <div class="kpi"><span data-i18n="k2">Conversion</span><b>37%</b><i>+4.8pp</i></div>
-                <div class="kpi"><span data-i18n="k3">Dwell time</span><b>8:11</b><i>+18%</i></div>
-              </div>
-              <div class="ds-row">
-                <div class="panel"><span class="panel-t" data-i18n="dsFoot">Footfall (hourly)</span><div class="bars" id="bars"></div></div>
-                <div class="panel"><span class="panel-t" data-i18n="dsHeat">Heatmap</span>
-                  <svg class="plan" viewBox="0 0 120 90"><path d="M8 10h70v18h34v52H40V62H8z"/><path d="M40 62V40h38M78 28v34M60 10v30"/>
-                    <circle cx="28" cy="30" r="9" class="hot"/><circle cx="66" cy="52" r="11" class="hot"/><circle cx="94" cy="46" r="7" class="hot"/><circle cx="52" cy="22" r="5" class="hot"/></svg>
-                </div>
-              </div>
-            </div>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span> INDEPENDENT AI IMPLEMENTATION PARTNER</div>
+          <h1 id="hero-title">We build what AI makes <em>possible.</em></h1>
+          <p class="hero-lede">We design, build and integrate AI systems that improve how businesses work.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#contact">Start a conversation <span>↗</span></a>
+            <a class="text-link" href="#work">Explore our work <span>↘</span></a>
           </div>
+          <div class="hero-note"><span class="pulse-dot"></span> From opportunity to production.</div>
         </div>
-      </figure>
-    </div>
-    <div class="wrap pillars">
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 28 10 16 16 4 10z"/><path d="M4 16l12 6 12-6M4 22l12 6 12-6"/></svg><p><b data-i18n="p1t">Custom applications</b><span data-i18n="p1s">AI-powered tools built for your business</span></p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18 3 7 18h8l-2 11 12-16h-8z"/></svg><p><b data-i18n="p2t">Intelligent workflows</b><span data-i18n="p2s">Automate and streamline operations</span></p></div>
-      <div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 28 9.5v13L16 29 4 22.5v-13z"/><path d="M4 9.5 16 16l12-6.5M16 16v13"/></svg><p><b data-i18n="p3t">AI systems &amp; integration</b><span data-i18n="p3s">From edge devices to enterprise systems</span></p></div>
-    </div>
-  </section>
-
-  <section id="capabilities" class="section wrap">
-    <div class="section-head">
-      <p class="eyebrow" data-i18n="capEyebrow">Capabilities</p>
-      <h2 data-i18n="capTitle">Too specific for off-the-shelf software. Too small for a global integrator.</h2>
-    </div>
-    <div class="caps">
-      <article>
-        <span class="num">01</span>
-        <h3 data-i18n="c1t">Custom business applications</h3>
-        <p data-i18n="c1p">The tool your team keeps asking for: a client portal, an operations dashboard, an assistant that knows your documents. Built on your data, used by your people.</p>
-      </article>
-      <article>
-        <span class="num">02</span>
-        <h3 data-i18n="c2t">Intelligent workflows</h3>
-        <p data-i18n="c2p">Invoices, intake, reporting, onboarding, reconciliations. AI reads, checks and routes the work. Your team reviews and approves.</p>
-      </article>
-      <article>
-        <span class="num">03</span>
-        <h3 data-i18n="c3t">AI systems &amp; integration</h3>
-        <p data-i18n="c3p">AI connected to the systems you already run, built to respect privacy rules such as Quebec's Law 25, then hosted, monitored and improved every month.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section demo-section">
-    <div class="wrap demo-grid">
-      <div>
-        <p class="eyebrow" data-i18n="demoEyebrow">What it looks like</p>
-        <h2 data-i18n="demoTitle">The work moves. Your people stay in control.</h2>
-        <p class="muted" data-i18n="demoP">An example of an approval flow we build for finance teams and accounting firms: AI reads every invoice and checks it against the purchase order. Anything unusual goes to a person.</p>
-      </div>
-      <figure class="demo" aria-label="Example: an invoice approval app">
-        <div class="app">
-          <div class="app-bar"><span class="dots"><i></i><i></i><i></i></span><span data-i18n="appTitle">Accounts payable</span><span class="app-tag" data-i18n="appTag">Built for you</span></div>
-          <div class="app-head">
-            <div><p class="app-label" data-i18n="appLabel">Invoices this week</p><p class="app-big">42</p></div>
-            <div class="app-saved"><p class="app-label" data-i18n="appSaved">Hours saved this month</p><p class="app-big copper" id="hours">126</p></div>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="visual-frame">
+            <img src="assets/retail-analytics-tablet.webp" alt="Retail professional reviewing analytics on a tablet in a modern store" fetchpriority="high">
+            <div class="visual-caption"><span>APPLIED AI</span><span>BUILT FOR REAL OPERATIONS</span></div>
           </div>
-          <ul class="rows" id="rows">
-            <li><span class="v">Laurentide Steel</span><span class="amt">$4,280.00</span><span class="pill"></span></li>
-            <li><span class="v">Riverside Logistics</span><span class="amt">$1,915.40</span><span class="pill"></span></li>
-            <li><span class="v">Maple Office Supply</span><span class="amt">$612.75</span><span class="pill"></span></li>
-            <li><span class="v">Northshore Packaging</span><span class="amt">$2,340.00</span><span class="pill"></span></li>
-          </ul>
+          <div class="visual-index">01 <span>/</span> 03</div>
         </div>
-        <div class="flag"><span class="flag-dot"></span><p data-i18n="flag"><b>Flagged for review.</b> Northshore's invoice is $240 over the purchase order. Sent to Marie to approve.</p></div>
-      </figure>
-    </div>
-  </section>
-
-  <section id="work" class="section wrap">
-    <div class="work">
-      <div>
-        <p class="eyebrow" data-i18n="workEyebrow">Selected work</p>
-        <h2 data-i18n="workTitle">An AI platform running in a luxury flagship on Fifth Avenue.</h2>
       </div>
-      <div>
-        <p class="muted" data-i18n="workP">Our founder built an edge video-analytics platform for retail: devices in store, AI models deployed remotely, live insight for head office. It went from idea to a live luxury flagship with one founder and AI doing the engineering. That is how we build for you.</p>
-        <dl class="stats">
-          <div><dt>30+</dt><dd data-i18n="st1d">countries served by the founder's analytics business</dd></div>
-          <div><dt data-i18n="st2">Weeks</dt><dd data-i18n="st2d">from first call to a working system</dd></div>
-        </dl>
+      <div class="hero-bottom">
+        <span>Custom business applications</span><i></i><span>Intelligent workflows</span><i></i><span>AI systems &amp; integration</span>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="approach" class="section approach">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="apEyebrow">Approach</p>
-        <h2 data-i18n="apTitle">Small scope. Fixed price. Then we stay.</h2>
+    <section class="intro section-pad" id="approach">
+      <div class="section-kicker">01 / THE PARTNERSHIP</div>
+      <div class="intro-grid">
+        <h2>Technology should move your business <span>forward.</span></h2>
+        <div class="intro-copy">
+          <p class="large-copy">We work alongside ambitious businesses to turn emerging technology into practical tools, intelligent systems and measurable operational improvements.</p>
+          <p>We bring business understanding and hands-on engineering together. From the first opportunity to a live deployment, our focus stays on building something your team can use.</p>
+          <a class="underlined-link" href="#contact">Talk to our team <span>↗</span></a>
+        </div>
       </div>
-      <ol class="steps">
-        <li><span class="step-n">01</span><h3 data-i18n="a1t">Find</h3><p data-i18n="a1p">One working session to map where time goes and pick the first thing worth building. You leave with a scope and a fixed price.</p></li>
-        <li><span class="step-n">02</span><h3 data-i18n="a2t">Build</h3><p data-i18n="a2p">Two to six weeks. Working software every week, on your real data, tested by your team.</p></li>
-        <li><span class="step-n">03</span><h3 data-i18n="a3t">Run</h3><p data-i18n="a3p">We host, monitor and improve it every month, and pick the next opportunity together.</p></li>
-      </ol>
-    </div>
-  </section>
+    </section>
 
-  <section class="section wrap faq">
-    <p class="eyebrow" data-i18n="faqEyebrow">Questions</p>
-    <details><summary data-i18n="q1">We are not a tech company. Is this for us?</summary><p data-i18n="q1a">Yes. That is exactly who we build for. You know how your business works; we bring the technology.</p></details>
-    <details><summary data-i18n="q2">Do you do our accounting or legal work?</summary><p data-i18n="q2a">No. We automate the processes around that work, for firms and in-house teams. Professional judgment stays with your people.</p></details>
-    <details><summary data-i18n="q3">Where does our data go?</summary><p data-i18n="q3a">We design around your privacy obligations from day one, including Quebec's Law 25, and keep data in Canada when it needs to stay there.</p></details>
-    <details><summary data-i18n="q4">What does it cost?</summary><p data-i18n="q4a">A fixed price for the build, agreed before we start, then a monthly fee to run and improve it. No hourly billing.</p></details>
-  </section>
-
-  <section id="contact" class="contact">
-    <div class="wrap contact-inner">
-      <div>
-        <p class="eyebrow" data-i18n="ctEyebrow">Contact</p>
-        <h2 data-i18n="ctTitle">Tell us the process that costs you the most time.</h2>
-        <p class="muted-light" data-i18n="ctP">A 30-minute conversation, no slides. We will tell you honestly whether AI can fix it and what it would take.</p>
+    <section class="capabilities section-pad" id="capabilities">
+      <div class="section-heading">
+        <div class="section-kicker">02 / WHAT WE DO</div>
+        <h2>From idea to <span>implementation.</span></h2>
+        <p>Focused expertise across the systems, software and workflows shaping modern business.</p>
       </div>
-      <form class="contact-form" id="contact-form">
-        <label for="name" data-i18n="fName">Name</label>
-        <input id="name" name="name" autocomplete="name" required>
-        <label for="company" data-i18n="fCompany">Company</label>
-        <input id="company" name="company" autocomplete="organization" required>
-        <label for="msg" data-i18n="fMsg">What would you like to automate or build?</label>
-        <textarea id="msg" name="msg" rows="4" required></textarea>
-        <button class="btn btn-light" type="submit"><span data-i18n="fSend">Start a conversation</span> <span aria-hidden="true">&rarr;</span></button>
-      </form>
-    </div>
-  </section>
-</main>
+      <div class="capability-grid">
+        <article class="capability-card">
+          <div class="card-top"><span>01</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="8" width="34" height="25" rx="2"/><path d="M17 40h14M24 33v7M13 15h22M13 21h13"/></svg></div>
+          <h3>Applied AI</h3>
+          <p>Custom internal applications, intelligent assistants, knowledge systems and business tools designed around the way your company works.</p>
+          <div class="card-tags"><span>Custom apps</span><span>AI assistants</span><span>Knowledge systems</span></div>
+        </article>
+        <article class="capability-card">
+          <div class="card-top"><span>02</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 13h12l5 9h15M8 35h12l5-9h15"/><circle cx="8" cy="13" r="3"/><circle cx="8" cy="35" r="3"/><circle cx="40" cy="22" r="3"/><path d="M32 16l8 6-8 6"/></svg></div>
+          <h3>Intelligent operations</h3>
+          <p>Automate repetitive work, connect disconnected processes and give teams more time for decisions that matter.</p>
+          <div class="card-tags"><span>Workflow automation</span><span>Document processing</span><span>Operations</span></div>
+        </article>
+        <article class="capability-card">
+          <div class="card-top"><span>03</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l17 9v20l-17 9-17-9V14z"/><path d="M7 14l17 10 17-10M24 24v19"/></svg></div>
+          <h3>AI engineering</h3>
+          <p>Production-grade AI systems, enterprise integrations, computer vision and edge deployments built for real-world environments.</p>
+          <div class="card-tags"><span>AI integration</span><span>Computer vision</span><span>Edge AI</span></div>
+        </article>
+      </div>
+    </section>
 
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <a class="logo" href="#"><svg class="mark" viewBox="0 0 40 52" aria-hidden="true"><rect x="2" y="18" width="14" height="32"/><rect x="16" y="2" width="14" height="32"/></svg><span class="wordmark">SORELL</span></a>
-    <p data-i18n="foot">Independent AI implementation partner. Quebec, Canada.</p>
-    <span>&copy; 2026 Sorell</span>
-  </div>
-</footer>
-<script src="script.js"></script>
+    <section class="statement-band" aria-label="Our philosophy">
+      <div class="statement-art" aria-hidden="true"></div>
+      <div class="statement-content">
+        <div class="section-kicker">BUILT AROUND YOUR BUSINESS</div>
+        <p>Less theatre.<br><span>More working technology.</span></p>
+      </div>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-kicker">03 / SELECTED WORK</div>
+      <div class="work-heading"><h2>Built for the <span>real world.</span></h2><p>We work where software meets operations. In stores, across teams and inside the systems businesses rely on every day.</p></div>
+      <article class="case-study">
+        <div class="case-image">
+          <img src="assets/retail-analytics-tablet.webp" alt="Retail analytics dashboard being used in a store" loading="lazy">
+          <div class="case-image-label">FIELD APPLICATION / RETAIL</div>
+        </div>
+        <div class="case-info">
+          <div class="case-meta"><span>ENTERPRISE RETAIL</span><span>01 / 01</span></div>
+          <h3>Bringing intelligence to physical spaces.</h3>
+          <p>We engineered an edge-based retail analytics solution that turns in-store activity into actionable operational insight, without relying on continuous video transfer.</p>
+          <div class="case-capabilities"><span>Edge AI</span><span>Computer vision</span><span>Retail analytics</span></div>
+          <a class="underlined-link" href="#contact">Discuss an implementation <span>↗</span></a>
+        </div>
+      </article>
+      <p class="case-footnote">Client references and detailed project information are available subject to permission and confidentiality.</p>
+    </section>
+
+    <section class="approach section-pad" id="method">
+      <div class="section-kicker">04 / HOW WE WORK</div>
+      <div class="approach-header"><h2>Small teams.<br><span>Serious execution.</span></h2><p>Work directly with experienced people who understand the business problem and know how to build the technology behind the solution.</p></div>
+      <div class="steps">
+        <div class="step"><span>01</span><h3>Understand</h3><p>Find the friction, opportunity and outcome worth pursuing.</p></div>
+        <div class="step"><span>02</span><h3>Design</h3><p>Shape the right solution, architecture and implementation plan.</p></div>
+        <div class="step"><span>03</span><h3>Build</h3><p>Develop, integrate and test against real business needs.</p></div>
+        <div class="step"><span>04</span><h3>Deploy</h3><p>Put the solution into production and support adoption.</p></div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="contact-art" aria-hidden="true"></div>
+      <div class="section-kicker">05 / START A CONVERSATION</div>
+      <div class="contact-grid">
+        <h2>Have a business challenge worth <span>solving?</span></h2>
+        <div class="contact-copy"><p>Tell us what you want to improve, automate or build. We'll help you work out what makes sense and how to put it into practice.</p><a class="button button-light" href="mailto:hello@sorellpartners.com?subject=Let's%20talk%20about%20AI">Start a conversation <span>↗</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top" aria-label="SORELL home"><svg class="brand-mark" viewBox="0 0 48 58" aria-hidden="true"><path d="M4 20h17v34H4zM20 4h17v34H20z"/></svg><span>SORELL</span></a>
+    <p>We build what AI makes possible.</p>
+    <div class="footer-right"><a href="#top">Back to top ↑</a><span>© <span id="year"></span> SORELL</span></div>
+  </footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
