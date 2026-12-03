@@ -16,7 +16,9 @@
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
-  const revealItems = document.querySelectorAll('.reveal');
+  // Hero is above the fold: show it right away instead of waiting on the observer.
+  document.querySelectorAll('.hero .reveal').forEach(el => el.classList.add('visible'));
+  const revealItems = document.querySelectorAll('.reveal:not(.hero .reveal)');
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
@@ -105,9 +107,14 @@
     'solving?': 'relevé ?',
     'Tell us what you want to improve, automate or build. We\'ll help you work out what makes sense and how to put it into practice.': 'Dites-nous ce que vous voulez améliorer, automatiser ou bâtir. Nous vous aiderons à déterminer ce qui a du sens et comment le mettre en pratique.',
     'We build what AI makes possible.': 'Nous bâtissons ce que l’IA rend possible.',
-    'Back to top ↑': 'Haut de page ↑'
+    'Back to top ↑': 'Haut de page ↑',
+    'Custom applications': 'Applications sur mesure',
+    'AI-powered tools built for your business': 'Des outils propulsés par l’IA, conçus pour votre entreprise',
+    'Automate and optimize operations': 'Automatiser et optimiser vos opérations',
+    'From edge to enterprise': 'De la périphérie à l’entreprise'
   };
   const ATTR = {
+    'Retail professional reviewing store analytics on a tablet': 'Professionnelle du commerce de détail consultant les données de son magasin sur une tablette',
     'Retail professional reviewing analytics on a tablet in a modern store': 'Professionnelle du commerce de détail consultant des données analytiques sur une tablette en magasin',
     'Retail analytics dashboard being used in a store': 'Tableau de bord analytique utilisé en magasin',
     'SORELL is an independent AI implementation partner. We design, build and integrate AI systems that improve how businesses work.': 'SORELL est un partenaire indépendant en implantation IA. Nous concevons, bâtissons et intégrons des systèmes d’IA qui améliorent le fonctionnement des entreprises.',
