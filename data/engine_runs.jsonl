@@ -1,1 +1,2 @@
 {"event":"start","at":"2026-12-15T01:55:16Z","note":"first run, executed by Wren by hand from ENGINE.md"}
+{"event":"end","id":"build-vs-buy-internal-app","status":"published","en_url":"https://sorellpartners.com/insights/custom-internal-app-vs-saas-subscription/","fr_url":"https://sorellpartners.com/fr/insights/application-interne-sur-mesure-ou-abonnement-saas/","sha":"a1e81ca95657adc7c636f74c513401a998d3f795","sources_verified":6,"at":"2026-12-15T02:01:25Z","note":"manual first run; Slack step skipped (no Slack tool in this session)"}

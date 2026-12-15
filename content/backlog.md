@@ -17,7 +17,7 @@ Format: `- [ ] <article-id> | <buyer question> | <reader> | <angle / must cover>
 ## Queue
 
 - [x] 2026-12-14 law-25-employees-chatgpt | [QC] Can your employees use ChatGPT under Quebec Law 25? | CEO, COO, privacy lead (QC) | statute sections; business vs personal plans
-- [~] build-vs-buy-internal-app | When does a custom internal app beat paying for another SaaS subscription? | CEO, CFO | 3 year cost, seats vs ownership, fit, maintenance, when NOT to build
+- [x] 2026-12-14 build-vs-buy-internal-app | When does a custom internal app beat paying for another SaaS subscription? | CEO, CFO | 3 year cost, seats vs ownership, fit, maintenance, when NOT to build
 - [ ] ai-implementation-partner-what-they-do | What does an AI implementation partner actually do for a mid-sized company? | CEO, COO | scope, deliverables, vs strategy consultant or software vendor, run fee
 - [ ] automate-accounts-payable-invoices | How can a mid-sized company automate invoice processing and three-way matching? | CFO, controller | AP steps, exceptions only, approval routing, audit trail, ERP fit
 - [ ] ai-training-for-employees-what-works | What does good AI training for non-technical employees look like? | CEO, HR lead | hands-on with own work, approved tools, data rules, measuring adoption
