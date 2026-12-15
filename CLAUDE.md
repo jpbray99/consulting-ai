@@ -13,10 +13,12 @@ workflows, custom in-house apps, software cost review, and team adoption. Moved 
 ## Website
 - Static site in `dist/`. Brand and copy rules: `brand-spec.md`. Browser QA log: `QA.md`.
 - Hosted on GitHub Pages: every push to main deploys `dist/` via `.github/workflows/pages.yml`. OpenAI Sites dropped 2026-10-09 (JP).
+- **2026-12-14: custom domain https://sorellpartners.com is LIVE** (Cloudflare zone in jp@leapvision.ai's account: 4 GitHub Pages A records + www CNAME, DNS only/grey cloud; Pages custom domain set via `gh api`). Email Routing: hello@sorellpartners.com forwards to jp@leapvision.ai (receive only; no outbound mailbox yet).
+- Site sections (2026-12-14): hero, three services (custom internal apps / workflow automation / AI training), use cases (no client names until written OK), security section with SOC 2 Type II "audit in progress" (Atom Assurance engagement, JP confirmed signed+paid 12-14), bilingual privacy.html + terms.html (entity Technologies LeapVision Inc., Montreal). Opens in browser language.
 - Repo: `jpbray99/consulting-ai` (public, because Pages on the free plan requires it; keep secrets out). Commit and push to main after every change.
 - 2026-12-02: site replaced with JP's supplied package (sorell-website-package.zip: Manrope/DM Sans, css/ js/ assets/, EN only, no FR toggle). Contact is a mailto to hello@sorellpartners.com, which does not work until the domain
   and a mailbox exist.
-- Cartier/Skechers logos were removed 2026-12-02. Do not name Cartier until the client approves.
+- Do not name Cartier, Verizon or Accenture until each approves in writing (JP asking, 12-14).
 
 ## Pipeline
 - CRM brand `consulting-ai`, source `consulting-ai-sdr`. Leads come from the nightly
