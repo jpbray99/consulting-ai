@@ -150,6 +150,7 @@
     'Your data stays yours': 'Vos données vous appartiennent',
     'Never used to train AI models.': 'Jamais utilisées pour entraîner des modèles d’IA.',
     '06 / START A CONVERSATION': '06 / DISCUTONS-EN',
+    'Insights': 'Analyses',
     'Privacy': 'Confidentialité',
     'Terms': 'Conditions',
     'Custom applications': 'Applications sur mesure',
@@ -180,6 +181,9 @@
     });
   });
   const mail = document.querySelector('a[href^="mailto:"]');
+  const frLinks = Array.from(document.querySelectorAll('a[data-href-fr]')).map(el => ({ el, en: el.getAttribute('href'), fr: el.getAttribute('data-href-fr') }));
+  const canon = document.querySelector('link[rel="canonical"]');
+  const canonEn = canon && canon.getAttribute('href');
   const mailEn = mail && mail.getAttribute('href');
   const btn = document.getElementById('lang-toggle');
 
@@ -189,6 +193,8 @@
     attrs.forEach(t => t.el.setAttribute(t.a, fr ? t.fr : t.en));
     document.documentElement.lang = fr ? 'fr' : 'en';
     document.title = fr ? FR_TITLE : EN_TITLE;
+    frLinks.forEach(l => l.el.setAttribute('href', fr ? l.fr : l.en));
+    if (canon && urlLang) canon.setAttribute('href', urlLang === 'fr' ? canonEn + '?lang=fr' : canonEn);
     if (mail) mail.setAttribute('href', fr ? mailEn.replace(/subject=.*/, 'subject=Parlons%20d%E2%80%99IA') : mailEn);
     if (btn) {
       btn.textContent = fr ? 'EN' : 'FR';
@@ -200,7 +206,9 @@
   let saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
   const browserFr = (navigator.languages || [navigator.language || '']).slice(0, 1).some(l => (l || '').toLowerCase().startsWith('fr'));
-  const initial = saved || (browserFr ? 'fr' : 'en');
+  // ?lang=fr / ?lang=en (the hreflang URLs) win over the saved choice and the browser language.
+  const urlLang = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+  const initial = (urlLang === 'fr' || urlLang === 'en') ? urlLang : (saved || (browserFr ? 'fr' : 'en'));
   if (initial === 'fr') setLang('fr');
   if (btn) btn.addEventListener('click', () => {
     const next = document.documentElement.lang === 'fr' ? 'en' : 'fr';

@@ -1,0 +1,21 @@
+{
+  "base_url": "https://sorellpartners.com",
+  "_base_url_note": "THE ONLY PLACE the public base URL lives. Switched to the custom domain 2026-12-14 (DNS + Pages cname set by Jarvis). To change it: edit this line, run `python3 tools/build.py && python3 tools/check.py`, push. Canonicals, hreflang, sitemap, llms.txt, robots.txt and JSON-LD all regenerate from it.",
+  "site_name": "Sorell",
+  "legal_name": "Technologies LeapVision Inc.",
+  "city": "Montréal",
+  "region": "QC",
+  "country": "CA",
+  "contact_email": "hello@sorellpartners.com",
+  "description_en": "Sorell is an AI implementation partner for non-tech businesses with 30 to 300 employees in Canada and the United States. We build custom internal apps that replace software that does not fit, automate workflows, and train teams on the best AI tools.",
+  "description_fr": "Sorell est un partenaire d’implantation de l’IA pour les entreprises non technologiques de 30 à 300 employés au Canada et aux États-Unis. Nous bâtissons des applications internes sur mesure, automatisons les processus et formons les équipes aux meilleurs outils d’IA.",
+  "services": [
+    {"en": "Custom internal apps that replace expensive software that does not fit", "fr": "Applications internes sur mesure qui remplacent des logiciels coûteux et mal adaptés"},
+    {"en": "Workflow automation that gives each employee dozens of hours back every month", "fr": "Automatisation des processus qui redonne des dizaines d’heures par mois à chaque employé"},
+    {"en": "AI training on the best tools and practices", "fr": "Formation sur les meilleurs outils et pratiques d’IA"}
+  ],
+  "sister_products": [
+    {"name": "HelionAI", "url": "https://helionai.ca", "en": "Quebec Law 25 privacy compliance platform", "fr": "Plateforme de conformité à la Loi 25 du Québec"}
+  ],
+  "banned_terms": ["cartier", "verizon", "accenture"]
+}

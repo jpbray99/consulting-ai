@@ -1,0 +1,33 @@
+# Sorell
+
+> Sorell is an AI implementation partner for non-tech businesses with 30 to 300 employees in Canada and the United States. We build custom internal apps that replace software that does not fit, automate workflows, and train teams on the best AI tools.
+
+Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québec, and serves companies in Canada and the United States. It works with CEOs, COOs, CFOs and finance leads at manufacturing, distribution, retail, logistics, construction, clinics and professional firms, including accounting firms (Sorell automates their processes; it does not do accounting, audits or legal work). Proof point: an edge AI store-analytics platform live at a luxury maison's Fifth Avenue flagship, processing visitors, conversion and dwell time on site without streaming video to the cloud. Quebec Law 25 privacy compliance is delivered with the sister product HelionAI (https://helionai.ca). The site and all articles are bilingual, English and French.
+
+## Services
+
+- Custom internal apps that replace expensive software that does not fit
+- Workflow automation that gives each employee dozens of hours back every month
+- AI training on the best tools and practices
+
+## Key pages
+
+- [Home (English)](https://sorellpartners.com/): what Sorell does, how it works, security and Law 25
+- [Accueil (français)](https://sorellpartners.com/?lang=fr): la même page en français
+- [Insights](https://sorellpartners.com/insights/): every article in English
+- [Analyses](https://sorellpartners.com/fr/insights/): tous les articles en français
+
+## Insights (English)
+
+- [Can your employees use ChatGPT under Quebec Law 25?](https://sorellpartners.com/insights/can-employees-use-chatgpt-under-quebec-law-25/): Yes, with conditions. What Law 25 requires when staff put personal information into AI tools, which plans fit, and what a 30 to 300 person company should do first.
+
+## Analyses (français)
+
+- [Vos employés peuvent-ils utiliser ChatGPT sous la Loi 25 ?](https://sorellpartners.com/fr/insights/employes-chatgpt-loi-25-quebec/): Oui, sous conditions. Ce que la Loi 25 exige quand vos employés entrent des renseignements personnels dans l’IA, quels forfaits conviennent et par où commencer.
+
+## Optional
+
+- [Privacy policy](https://sorellpartners.com/privacy.html)
+- [Terms](https://sorellpartners.com/terms.html)
+- [Full text of every English article](https://sorellpartners.com/llms-full.txt)
+
