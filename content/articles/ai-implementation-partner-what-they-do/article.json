@@ -1,0 +1,51 @@
+{
+  "status": "published",
+  "date_published": "2026-12-15",
+  "date_modified": "2026-12-15",
+  "topic": {"en": "AI implementation", "fr": "Mise en œuvre de l’IA"},
+  "keywords": {
+    "en": ["AI implementation partner", "AI consultant vs vendor", "AI project scope", "AI contract checklist", "mid-sized company AI"],
+    "fr": ["partenaire de mise en œuvre de l’IA", "consultant IA ou éditeur", "portée d’un projet d’IA", "contrat de projet d’IA", "IA entreprise de taille moyenne"]
+  },
+  "en": {
+    "slug": "what-does-an-ai-implementation-partner-do",
+    "title": "What does an AI implementation partner actually do for a mid-sized company?",
+    "description": "What an AI implementation partner delivers, how it differs from a strategy consultant or software vendor, and what to put in the contract before you sign.",
+    "tldr": [
+      "A partner takes one real process from idea to a tool your team uses weekly: select, design, build, connect, train and run.",
+      "A strategy consultant delivers a report and a vendor delivers a product. A partner is accountable for the working result.",
+      "Get in writing: a first deliverable with an acceptance test, ownership of what is built, a run agreement, data terms and an exit plan.",
+      "Hiring a partner does not transfer your privacy responsibility, so ask for a data processing agreement and a list of sub-processors."
+    ],
+    "faq": [
+      {"q": "What does an AI implementation partner do?", "a": "It picks a worthwhile process with your team, designs it on one page, builds or configures the tool, connects it to your existing systems, tests it on your real documents, trains your people and then runs and maintains it. The goal is a tool people use weekly, not a report or a licence."},
+      {"q": "How is an AI implementation partner different from a consultant?", "a": "A strategy consultant usually delivers an assessment and a roadmap, then leaves you to execute. An implementation partner builds the tool, connects it to your systems, trains your staff and stays on to support it, so it is accountable for the working result rather than for advice."},
+      {"q": "Should I hire a partner or buy AI software directly?", "a": "Buy directly when an off-the-shelf product already fits your process and your team can set it up. Hire a partner when the process is specific to your business, needs several systems connected, or when adoption is the real risk. Many companies do both, with the partner configuring the purchased tools."},
+      {"q": "What should an AI project contract include?", "a": "A defined first deliverable with an acceptance test, ownership of code and documentation in your own accounts, a run agreement with monthly costs, data handling terms naming every AI provider involved, and an exit plan so another team could take over if needed."},
+      {"q": "Does hiring a partner affect my privacy obligations?", "a": "Your responsibility stays with you. Canadian guidance covers information transferred to a third party for processing, and the GDPR requires a contract with processors. Ask for a data processing agreement and sub-processor list, and have counsel review. This is practical guidance, not legal advice."}
+    ]
+  },
+  "fr": {
+    "slug": "que-fait-un-partenaire-de-mise-en-oeuvre-de-lia",
+    "title": "Que fait un partenaire de mise en œuvre de l’IA pour une entreprise ?",
+    "description": "Ce que livre un partenaire de mise en œuvre de l’IA, en quoi il diffère d’un consultant ou d’un éditeur de logiciels et quoi exiger au contrat avant de signer.",
+    "tldr": [
+      "Un partenaire mène un vrai processus de l’idée à un outil que votre équipe utilise chaque semaine : choisir, concevoir, bâtir, relier, former et exploiter.",
+      "Un consultant en stratégie livre un rapport et un éditeur livre un produit. Un partenaire répond du résultat qui fonctionne.",
+      "Exigez par écrit : un premier livrable avec critère d’acceptation, la propriété de ce qui est bâti, une entente d’exploitation, des conditions sur les données et un plan de sortie.",
+      "Engager un partenaire ne transfère pas votre responsabilité en matière de vie privée : demandez une entente de traitement des données et la liste des sous-traitants."
+    ],
+    "faq": [
+      {"q": "Que fait un partenaire de mise en œuvre de l’IA ?", "a": "Il choisit avec votre équipe un processus qui en vaut la peine, le décrit sur une page, bâtit ou configure l’outil, le relie à vos systèmes, le teste sur vos vrais documents, forme vos gens, puis l’exploite et l’entretient. L’objectif est un outil utilisé chaque semaine, pas un rapport ni une licence."},
+      {"q": "En quoi un partenaire de mise en œuvre diffère-t-il d’un consultant ?", "a": "Un consultant en stratégie livre habituellement un diagnostic et une feuille de route, puis vous laisse exécuter. Un partenaire de mise en œuvre bâtit l’outil, le relie à vos systèmes, forme votre personnel et reste pour le soutenir : il répond du résultat qui fonctionne, pas seulement de conseils."},
+      {"q": "Dois-je engager un partenaire ou acheter directement un logiciel d’IA ?", "a": "Achetez directement quand un produit standard convient déjà à votre processus et que votre équipe peut le configurer. Engagez un partenaire quand le processus est propre à votre entreprise, exige de relier plusieurs systèmes ou quand l’adoption est le vrai risque. Beaucoup d’entreprises font les deux : le partenaire configure alors les outils achetés."},
+      {"q": "Que doit contenir le contrat d’un projet d’IA ?", "a": "Un premier livrable défini avec critère d’acceptation, la propriété du code et de la documentation dans vos propres comptes, une entente d’exploitation avec les coûts mensuels, des conditions sur les données nommant chaque fournisseur d’IA concerné et un plan de sortie pour qu’une autre équipe puisse prendre le relais."},
+      {"q": "Engager un partenaire change-t-il mes obligations en matière de vie privée ?", "a": "La responsabilité reste la vôtre. Les repères canadiens visent les renseignements transmis à un tiers pour traitement et le RGPD exige un contrat avec les sous-traitants. Demandez une entente de traitement des données et la liste des sous-traitants, puis faites réviser par un conseiller juridique. Ce sont des repères pratiques, pas un avis juridique."}
+    ]
+  },
+  "sources": [
+    {"lang": "en", "title": "PIPEDA Fair Information Principle 1: Accountability", "publisher": "Office of the Privacy Commissioner of Canada", "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_accountability/", "quote": "including any personal information you transfer to a third party for processing"},
+    {"lang": "fr", "title": "Principe 1 de la LPRPDE : Responsabilité", "publisher": "Commissariat à la protection de la vie privée du Canada", "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/lois-sur-la-protection-des-renseignements-personnels-au-canada/la-loi-sur-la-protection-des-renseignements-personnels-et-les-documents-electroniques-lprpde/p_principle/principles/p_responsabilite/", "quote": "pratiques appropriées à l'intention des tiers qui fournissent des services"},
+    {"lang": "both", "title": "Art. 28 GDPR: Processor", "publisher": "gdpr-info.eu (text of Regulation (EU) 2016/679)", "url": "https://gdpr-info.eu/art-28-gdpr/", "quote": "Processing by a processor shall be governed by a contract or other legal act"}
+  ]
+}
