@@ -20,10 +20,12 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 ## Insights (English)
 
 - [Can your employees use ChatGPT under Quebec Law 25?](https://sorellpartners.com/insights/can-employees-use-chatgpt-under-quebec-law-25/): Yes, with conditions. What Law 25 requires when staff put personal information into AI tools, which plans fit, and what a 30 to 300 person company should do first.
+- [When does a custom internal app beat another SaaS subscription?](https://sorellpartners.com/insights/custom-internal-app-vs-saas-subscription/): A practical build vs buy test for 30 to 300 person companies: when a custom internal app wins, when SaaS stays the right call, and how to compare cost honestly.
 
 ## Analyses (français)
 
 - [Vos employés peuvent-ils utiliser ChatGPT sous la Loi 25 ?](https://sorellpartners.com/fr/insights/employes-chatgpt-loi-25-quebec/): Oui, sous conditions. Ce que la Loi 25 exige quand vos employés entrent des renseignements personnels dans l’IA, quels forfaits conviennent et par où commencer.
+- [Application interne sur mesure ou abonnement SaaS : que choisir ?](https://sorellpartners.com/fr/insights/application-interne-sur-mesure-ou-abonnement-saas/): Bâtir ou acheter dans une entreprise de 30 à 300 employés : quand l’application sur mesure gagne, quand le SaaS reste préférable et comment comparer les coûts.
 
 ## Optional
 

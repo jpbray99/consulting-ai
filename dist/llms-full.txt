@@ -20,10 +20,12 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 ## Insights (English)
 
 - [Can your employees use ChatGPT under Quebec Law 25?](https://sorellpartners.com/insights/can-employees-use-chatgpt-under-quebec-law-25/): Yes, with conditions. What Law 25 requires when staff put personal information into AI tools, which plans fit, and what a 30 to 300 person company should do first.
+- [When does a custom internal app beat another SaaS subscription?](https://sorellpartners.com/insights/custom-internal-app-vs-saas-subscription/): A practical build vs buy test for 30 to 300 person companies: when a custom internal app wins, when SaaS stays the right call, and how to compare cost honestly.
 
 ## Analyses (français)
 
 - [Vos employés peuvent-ils utiliser ChatGPT sous la Loi 25 ?](https://sorellpartners.com/fr/insights/employes-chatgpt-loi-25-quebec/): Oui, sous conditions. Ce que la Loi 25 exige quand vos employés entrent des renseignements personnels dans l’IA, quels forfaits conviennent et par où commencer.
+- [Application interne sur mesure ou abonnement SaaS : que choisir ?](https://sorellpartners.com/fr/insights/application-interne-sur-mesure-ou-abonnement-saas/): Bâtir ou acheter dans une entreprise de 30 à 300 employés : quand l’application sur mesure gagne, quand le SaaS reste préférable et comment comparer les coûts.
 
 ## Optional
 
@@ -138,4 +140,119 @@ Sources:
 - How your data is used to improve model performance: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
 - Enterprise privacy at OpenAI: https://openai.com/enterprise-privacy/
 - Enterprise data protection in Microsoft 365 Copilot and Microsoft 365 Copilot Chat: https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection
+
+## When does a custom internal app beat another SaaS subscription?
+
+URL: https://sorellpartners.com/insights/custom-internal-app-vs-saas-subscription/
+Published: 2026-12-14  Updated: 2026-12-14
+
+Short answer:
+- Build when the process is specific to how you make money, the software you pay for forces workarounds, and the workflow is stable enough to describe on one page.
+- Keep buying commodity software: payroll, the general ledger, tax filing, email, e-signature and payments.
+- Compare over three years and count the hidden cost: hours spent on workarounds, double entry and manual reporting.
+- Control build risk with code you own, a clear run and maintenance agreement, role-based access and privacy designed in from the start.
+
+A custom internal app beats another SaaS subscription when the process is specific to how your company makes money, the software you pay for forces workarounds like spreadsheets and double entry, and the workflow is stable enough to describe on one page. Keep buying when the process is a commodity, such as payroll, the general ledger or email, or when the off-the-shelf product already fits the way you work.
+
+This guide is for CEOs and CFOs at companies with 30 to 300 employees who are looking at a growing stack of subscriptions and wondering whether some of it should be replaced. It gives you a way to decide, a way to compare cost honestly, and the cases where building is the wrong answer.
+
+### What does "build" mean for a mid-sized company today?
+
+Building no longer means hiring a development team for a year. A custom internal app is usually a focused tool for one team or one process: a quoting tool for sales, an intake and tracking tool for client files, an approvals app for purchasing, a dashboard that pulls from three systems into one view. It sits on top of the systems you keep, such as your accounting software or ERP, and reads and writes to them.
+
+AI-assisted development has changed the economics. A small senior team working with AI coding tools can build and ship a focused internal app in weeks rather than months, which puts custom software within reach of companies that would never have considered it. That does not make every build a good idea. It makes the decision worth taking seriously instead of defaulting to another subscription.
+
+### When does buying SaaS remain the right choice?
+
+Buy when the problem is the same for every company and the rules change without you. Some categories should almost never be built in-house by a mid-sized business:
+
+- Payroll and source deductions. Rates and remittance rules change every year, and the vendor's whole job is keeping up.
+
+- The general ledger and tax filing. Accountants, auditors and tax software expect standard systems. Build around your ledger, not instead of it.
+
+- Email, calendars and document storage. Commodity tools with security teams far larger than yours.
+
+- E-signature and payments. Regulated, integrated with banks and courts, and cheap to rent.
+
+- Anything you would use exactly as it comes. If the product fits your process out of the box and your team likes it, the subscription is doing its job.
+
+### What are the signs your software no longer fits?
+
+Software that does not fit rarely fails loudly. It leaks time. Look for these signals:
+
+- A critical step lives in a spreadsheet that one person maintains and everyone fears losing.
+
+- Staff type the same information into two or three systems because they do not talk to each other.
+
+- You pay for a platform with dozens of modules and use two of them.
+
+- You pay for seats for people who only need to view a status or approve one thing.
+
+- The team has a list of "the system cannot do that" workarounds that new hires have to learn.
+
+- Reporting means exporting from several tools and rebuilding the same file every month.
+
+Two or more of these on a process that matters to revenue or client service is a strong case for a custom app.
+
+### How do you compare the real cost of building and buying?
+
+Compare over three years, not one, and count the costs that do not appear on an invoice.
+
+ | | Cost line | Buy (SaaS) | Build (custom internal app)
+
+ | Upfront | Implementation, configuration, data migration | Fixed build fee, data connection to your systems
+
+ | Recurring | Price per seat times seats times months, plus price increases at renewal | Hosting plus a monthly run and support fee
+
+ | Hidden | Hours spent on workarounds, double entry and manual reports | Your team's time defining the process and testing
+
+ | Change | You wait for the vendor's roadmap | You pay to change it, but it changes when you need it to
+
+ | Exit | Export what the vendor allows | You own the code and the data
+
+The line most companies forget is the hidden one. Estimate it honestly: how many people touch the workaround, how many hours a week each, and what that time costs you. For example, in a hypothetical 80-person distributor where six people each spend a few hours a week re-keying orders between two systems, the workaround alone can outweigh the subscription it was meant to support. Run the same arithmetic on your own numbers before you decide.
+
+### What are the risks of building, and how do you control them?
+
+A custom app swaps vendor risk for ownership risk. Each one has a known control:
+
+- Key-person risk. Insist that the code lives in a repository you own, with documentation, so any competent developer can take it over.
+
+- Maintenance. Agree up front who hosts, monitors and updates the app, and what that costs each month. An app nobody maintains becomes the next spreadsheet.
+
+- Security. Use your existing single sign-on, keep access by role, log changes, and host in Canada or the US as your clients require.
+
+- Privacy. A system you build is held to the same privacy law as one you buy. The GDPR, which reaches you if you serve customers or employ staff in Europe, requires appropriate technical and organisational measures built in from the design stage. In Canada, PIPEDA requires you to protect personal information in a way that is appropriate to how sensitive it is, and US state laws such as the CCPA in California add their own duties. If you operate in Quebec, its private sector act also requires a privacy impact assessment before you acquire or develop such a system. Design for these from the first week; retrofitting costs more.
+
+- AI components. If the app uses AI, call business-grade APIs whose terms state that your data is not used to train models by default, and send only the fields the task needs. Our guide on letting employees use ChatGPT with client data covers the rest.
+
+- Scope creep. Start with one team and one process. A first app that tries to replace your ERP will fail.
+
+### What does a good first internal app look like?
+
+The best first project is small, painful and measurable. It replaces one spreadsheet or one poorly fitting tool for one team, it has an owner on your side who knows the process, and it has a before-and-after measure you can check: hours spent, errors caught, days from request to approval, or subscriptions cancelled. If it works, the next app costs less, because the data connections and access rules already exist.
+
+Good first apps for a mid-sized company include quote builders for custom work, client or job intake with status tracking, purchase approvals with budget checks, and a single operations dashboard that replaces a monthly reporting scramble.
+
+### How does Sorell approach build versus buy?
+
+We start by trying to talk you out of building. If an existing product fits, we tell you which one and help your team use it well. When a custom app is the better answer, we build it at a fixed price, connect it to the systems you keep, hand you the code, and run it for a monthly fee so it stays maintained. We design each app for whichever of GDPR, CCPA, PIPEDA and Law 25 applies to you.
+
+FAQ:
+Q: Is it cheaper to build a custom app than to pay for SaaS?
+A: Sometimes. Building costs more upfront and less every month, and it removes per-seat fees and workaround time. It is usually cheaper over three years when many people need light access, the subscription is mostly unused modules, or staff spend hours re-keying data. For commodity tools that already fit, buying stays cheaper.
+Q: What should a mid-sized company never build itself?
+A: Payroll, the general ledger and tax filing, email and calendars, document storage, e-signature and payments. These are the same for every company, depend on rules and integrations that change constantly, and are cheap to rent from vendors whose whole job is keeping them current. Build around them, not instead of them.
+Q: How long does it take to build a custom internal app?
+A: A focused internal app for one team or one process can now be built and shipped in weeks rather than months, because small senior teams use AI coding tools. The time depends mostly on how clearly the process is defined and how many existing systems the app must connect to.
+Q: Who owns the code of a custom internal app?
+A: You should. Make code ownership, a repository in your name and documentation part of the contract, so any competent developer can take the app over. Agree separately who hosts, monitors and updates it, and what that costs each month, so the app does not decay into the next spreadsheet.
+Q: Does a custom app create extra privacy obligations?
+A: No more than software you buy. The same laws apply to both, such as the GDPR for European customers or staff, PIPEDA in Canada and state laws like the CCPA in the US. The difference is that with a custom app you control what data is collected and where it is hosted, so design privacy in from the start.
+
+Sources:
+- Art. 25 GDPR: Data protection by design and by default: https://gdpr-info.eu/art-25-gdpr/
+- PIPEDA Fair Information Principle 7: Safeguards: https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_safeguards/
+- Act respecting the protection of personal information in the private sector (CQLR c P-39.1): https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1
+- Enterprise privacy at OpenAI: https://openai.com/enterprise-privacy/
 

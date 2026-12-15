@@ -14,8 +14,13 @@ and /fr/insights/, then reads it back live.
 - Three services: (1) custom internal apps that replace expensive software that does not fit; (2) workflow automation that gives each employee dozens of hours back every month; (3) AI training on the best tools and practices.
 - Proof point, exact framing only: "an edge AI store-analytics platform at a luxury maison's Fifth Avenue flagship" (visitors, conversion, dwell time, processed on site without streaming video to the cloud).
 - Readers: CEOs, COOs, CFOs and finance leads at manufacturing, distribution, retail, logistics, construction, clinics and professional firms, including accounting firms (we automate their processes; we do NOT do accounting, audits or legal work).
-- Quebec Law 25 compliance: sister product HelionAI (https://helionai.ca). SOC 2 Type II: audit in progress (never say "certified" or "compliant").
+- Market: Canada AND the United States. Privacy and security are covered as GDPR (clients with European customers or staff), CCPA, PIPEDA and Quebec Law 25 together, never Law 25 alone; Law 25 compliance work goes through sister product HelionAI (https://helionai.ca). SOC 2 Type II: audit in progress (never say "certified" or "compliant"); same for GDPR.
 - Contact: hello@sorellpartners.com (the template renders the CTA; do not add phone numbers or booking links).
+
+## Topic mix (JP 2026-12-14: "stop only focusing on quebec and law 25")
+- At least 8 in 10 articles are about the three services (custom internal apps replacing expensive software, workflow automation, AI training) for Canadian and US mid-market readers. Examples and laws should work for a reader in Ohio as well as Ontario.
+- Quebec-only topics (tagged `[QC]` in the backlog) are at most 1 in 10, and never two within 10 days: if the next `[ ]` item is `[QC]` and a `[QC]` article was published in the last 10 days, skip to the next non-`[QC]` item.
+- In a non-Quebec article, mention Quebec or Law 25 at most once, as one example among GDPR, CCPA and PIPEDA, or not at all.
 
 ## Hard rules (each one is a gate in tools/check.py or a judgment the gates cannot make)
 1. Never name Cartier, Verizon or Accenture, in any language, anywhere (G2 fails the build).
@@ -24,7 +29,7 @@ and /fr/insights/, then reads it back live.
 4. Every source in article.json has a verbatim `quote` (5+ words) copied from the page; the gate fetches the page and fails if the quote is not there (G6). Prefer statutes (legisquebec.gouv.qc.ca, laws-lois.justice.gc.ca), regulators (cai.gouv.qc.ca, priv.gc.ca, canada.ca, statcan.gc.ca), standards bodies, and vendors' own official docs for vendor facts. No PDFs (unverifiable). If a site blocks the fetch, pick another source; do not weaken the gate.
 5. Hypothetical examples are allowed only when labelled as such ("for example, a hypothetical 80-person distributor..."). Never imply a real client.
 6. Legal topics: explain what the law says with section numbers, add "practical guidance, not legal advice" once, never promise compliance.
-7. Write for the reader, not for Sorell: at most one short "How does Sorell help?" section at the end. Specific, useful, plain language. Canadian spelling in English.
+7. Write for the reader, not for Sorell: at most one short "How does Sorell help?" section at the end. Specific, useful, plain language for Canadian and US readers.
 8. French is first-class: write it as a Quebec French article (OQLF vocabulary: courriel, logiciel, entreprise, renseignements personnels), not a literal translation. FR slug in French.
 
 ## Steps

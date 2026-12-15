@@ -66,7 +66,7 @@ UI = {
         "index_title": "Analyses | Sorell",
         "index_h1": "Analyses",
         "index_lede": "Des réponses claires pour les PDG, directeurs des opérations et responsables des finances qui veulent mettre l’IA au travail dans une entreprise de 30 à 300 employés : applications sur mesure, automatisation, formation, confidentialité et sécurité.",
-        "index_desc": "Des réponses concrètes sur l’IA pour les PME du Canada et des États-Unis : applications internes sur mesure, automatisation des processus, formation et Loi 25.",
+        "index_desc": "Des réponses concrètes sur l’IA pour les PME du Canada et des États-Unis : applications internes sur mesure, automatisation des processus, formation, confidentialité et sécurité.",
         "tagline": "Nous bâtissons ce que l’IA rend possible.", "privacy": "Confidentialité", "terms": "Conditions",
         "switch": "EN", "switch_label": "Read in English", "crumb_home": "Sorell",
         "months": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
@@ -243,10 +243,10 @@ def about_blurb(cfg, lang):
     if lang == "fr":
         return ("Sorell est un partenaire d’implantation de l’IA établi à Montréal pour les entreprises non technologiques de 30 à 300 employés au Canada et aux États-Unis. "
                 "Nous bâtissons des applications internes sur mesure qui remplacent des logiciels coûteux, automatisons les processus répétitifs et formons les équipes aux meilleurs outils d’IA. "
-                'Pour la conformité à la Loi 25, nous travaillons avec notre produit apparenté <a href="https://helionai.ca">HelionAI</a>.')
+                "Nos systèmes sont conçus pour le RGPD, le CCPA, la LPRPDE et la Loi 25 du Québec; pour la conformité à la Loi 25, nous travaillons avec notre produit apparenté <a href=\"https://helionai.ca\">HelionAI</a>.")
     return ("Sorell is a Montreal-based AI implementation partner for non-tech businesses with 30 to 300 employees in Canada and the United States. "
             "We build custom internal apps that replace expensive software that does not fit, automate repetitive workflows, and train teams on the best AI tools. "
-            'For Quebec Law 25 compliance we work with our sister product <a href="https://helionai.ca">HelionAI</a>.')
+            "We design for GDPR, CCPA, PIPEDA and Quebec Law 25; for Law 25 compliance we work with our sister product <a href=\"https://helionai.ca\">HelionAI</a>.")
 
 
 def reading_minutes(a, lang):

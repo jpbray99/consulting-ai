@@ -1,0 +1,54 @@
+{
+  "status": "published",
+  "date_published": "2026-12-14",
+  "date_modified": "2026-12-14",
+  "topic": {"en": "Custom internal apps", "fr": "Applications internes sur mesure"},
+  "keywords": {
+    "en": ["build vs buy software", "custom internal app", "SaaS subscription costs", "replace spreadsheets", "total cost of ownership"],
+    "fr": ["bâtir ou acheter un logiciel", "application interne sur mesure", "coût des abonnements SaaS", "remplacer les chiffriers", "coût total de possession"]
+  },
+  "en": {
+    "slug": "custom-internal-app-vs-saas-subscription",
+    "title": "When does a custom internal app beat another SaaS subscription?",
+    "description": "A practical build vs buy test for 30 to 300 person companies: when a custom internal app wins, when SaaS stays the right call, and how to compare cost honestly.",
+    "tldr": [
+      "Build when the process is specific to how you make money, the software you pay for forces workarounds, and the workflow is stable enough to describe on one page.",
+      "Keep buying commodity software: payroll, the general ledger, tax filing, email, e-signature and payments.",
+      "Compare over three years and count the hidden cost: hours spent on workarounds, double entry and manual reporting.",
+      "Control build risk with code you own, a clear run and maintenance agreement, role-based access and privacy designed in from the start."
+    ],
+    "faq": [
+      {"q": "Is it cheaper to build a custom app than to pay for SaaS?", "a": "Sometimes. Building costs more upfront and less every month, and it removes per-seat fees and workaround time. It is usually cheaper over three years when many people need light access, the subscription is mostly unused modules, or staff spend hours re-keying data. For commodity tools that already fit, buying stays cheaper."},
+      {"q": "What should a mid-sized company never build itself?", "a": "Payroll, the general ledger and tax filing, email and calendars, document storage, e-signature and payments. These are the same for every company, depend on rules and integrations that change constantly, and are cheap to rent from vendors whose whole job is keeping them current. Build around them, not instead of them."},
+      {"q": "How long does it take to build a custom internal app?", "a": "A focused internal app for one team or one process can now be built and shipped in weeks rather than months, because small senior teams use AI coding tools. The time depends mostly on how clearly the process is defined and how many existing systems the app must connect to."},
+      {"q": "Who owns the code of a custom internal app?", "a": "You should. Make code ownership, a repository in your name and documentation part of the contract, so any competent developer can take the app over. Agree separately who hosts, monitors and updates it, and what that costs each month, so the app does not decay into the next spreadsheet."},
+      {"q": "Does a custom app create extra privacy obligations?", "a": "No more than software you buy. The same laws apply to both, such as the GDPR for European customers or staff, PIPEDA in Canada and state laws like the CCPA in the US. The difference is that with a custom app you control what data is collected and where it is hosted, so design privacy in from the start."}
+    ]
+  },
+  "fr": {
+    "slug": "application-interne-sur-mesure-ou-abonnement-saas",
+    "title": "Application interne sur mesure ou abonnement SaaS : que choisir ?",
+    "description": "Bâtir ou acheter dans une entreprise de 30 à 300 employés : quand l’application sur mesure gagne, quand le SaaS reste préférable et comment comparer les coûts.",
+    "tldr": [
+      "Bâtissez quand le processus est propre à la façon dont vous gagnez de l’argent, que le logiciel actuel impose des contournements et que le processus tient sur une page.",
+      "Continuez d’acheter les logiciels génériques : paie, grand livre, déclarations fiscales, courriel, signature électronique et paiements.",
+      "Comparez sur trois ans et comptez le coût caché : les heures perdues en contournements, en double saisie et en rapports manuels.",
+      "Maîtrisez le risque avec un code qui vous appartient, une entente claire d’exploitation et d’entretien, des accès par rôle et une vie privée intégrée dès la conception."
+    ],
+    "faq": [
+      {"q": "Est-ce moins cher de bâtir une application sur mesure que de payer un logiciel SaaS ?", "a": "Parfois. Bâtir coûte plus cher au départ et moins cher chaque mois, et élimine les frais par licence et le temps perdu en contournements. C’est généralement moins cher sur trois ans quand beaucoup de gens ont besoin d’un accès léger, que l’abonnement comprend surtout des modules inutilisés ou que des employés passent des heures à ressaisir des données. Pour les outils génériques qui conviennent déjà, acheter reste moins cher."},
+      {"q": "Qu’est-ce qu’une entreprise de taille moyenne ne devrait jamais bâtir elle-même ?", "a": "La paie, le grand livre et les déclarations fiscales, le courriel et les calendriers, le stockage de documents, la signature électronique et les paiements. Ces outils sont les mêmes pour toutes les entreprises, dépendent de règles et d’intégrations qui changent constamment et se louent à faible coût auprès de fournisseurs dont c’est le métier. Bâtissez autour d’eux, pas à leur place."},
+      {"q": "Combien de temps faut-il pour bâtir une application interne sur mesure ?", "a": "Une application interne ciblée pour une équipe ou un processus peut maintenant être bâtie et livrée en quelques semaines plutôt qu’en quelques mois, parce que de petites équipes d’expérience utilisent des outils de programmation par IA. Le délai dépend surtout de la clarté du processus et du nombre de systèmes existants à connecter."},
+      {"q": "À qui appartient le code d’une application interne sur mesure ?", "a": "À vous, idéalement. Inscrivez dans le contrat la propriété du code, un dépôt à votre nom et la documentation, pour que n’importe quel développeur compétent puisse reprendre l’application. Convenez séparément de qui l’héberge, la surveille et la met à jour, et de ce que cela coûte chaque mois, pour qu’elle ne devienne pas le prochain chiffrier."},
+      {"q": "Une application sur mesure crée-t-elle des obligations supplémentaires en matière de vie privée ?", "a": "Pas plus qu’un logiciel acheté. Les mêmes lois s’appliquent aux deux, comme le RGPD pour les clients ou employés en Europe, la LPRPDE au Canada et des lois d’État comme le CCPA aux États-Unis. La différence : avec une application sur mesure, vous contrôlez les données recueillies et leur lieu d’hébergement, alors intégrez la vie privée dès la conception."}
+    ]
+  },
+  "sources": [
+    {"lang": "both", "title": "Art. 25 GDPR: Data protection by design and by default", "publisher": "gdpr-info.eu (text of Regulation (EU) 2016/679)", "url": "https://gdpr-info.eu/art-25-gdpr/", "quote": "implement appropriate technical and organisational measures, such as pseudonymisation"},
+    {"lang": "en", "title": "PIPEDA Fair Information Principle 7: Safeguards", "publisher": "Office of the Privacy Commissioner of Canada", "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_safeguards/", "quote": "Protect personal information in a way that is appropriate to how sensitive it is."},
+    {"lang": "fr", "title": "Principe 7 de la LPRPDE : Mesures de sécurité", "publisher": "Commissariat à la protection de la vie privée du Canada", "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/lois-sur-la-protection-des-renseignements-personnels-au-canada/la-loi-sur-la-protection-des-renseignements-personnels-et-les-documents-electroniques-lprpde/p_principle/principles/p_securite/", "quote": "Protéger les renseignements personnels d'une manière qui correspond à leur degré de sensibilité."},
+    {"lang": "en", "title": "Act respecting the protection of personal information in the private sector (CQLR c P-39.1)", "publisher": "LegisQuébec", "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1", "quote": "Any person carrying on an enterprise must conduct a privacy impact assessment for any project to acquire, develop or overhaul an information system"},
+    {"lang": "fr", "title": "Loi sur la protection des renseignements personnels dans le secteur privé (RLRQ c P-39.1)", "publisher": "LégisQuébec", "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1", "quote": "Toute personne qui exploite une entreprise doit procéder à une évaluation des facteurs relatifs à la vie privée de tout projet d’acquisition, de développement et de refonte de système d’information"},
+    {"lang": "both", "title": "Enterprise privacy at OpenAI", "publisher": "OpenAI", "url": "https://openai.com/enterprise-privacy/", "quote": "We do not train our models on your data by default"}
+  ]
+}

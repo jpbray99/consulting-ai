@@ -1,0 +1,76 @@
+<p class="answer">A custom internal app beats another SaaS subscription when the process is specific to how your company makes money, the software you pay for forces workarounds like spreadsheets and double entry, and the workflow is stable enough to describe on one page. Keep buying when the process is a commodity, such as payroll, the general ledger or email, or when the off-the-shelf product already fits the way you work.</p>
+
+<p>This guide is for CEOs and CFOs at companies with 30 to 300 employees who are looking at a growing stack of subscriptions and wondering whether some of it should be replaced. It gives you a way to decide, a way to compare cost honestly, and the cases where building is the wrong answer.</p>
+
+<h2>What does "build" mean for a mid-sized company today?</h2>
+
+<p>Building no longer means hiring a development team for a year. A custom internal app is usually a focused tool for one team or one process: a quoting tool for sales, an intake and tracking tool for client files, an approvals app for purchasing, a dashboard that pulls from three systems into one view. It sits on top of the systems you keep, such as your accounting software or ERP, and reads and writes to them.</p>
+
+<p>AI-assisted development has changed the economics. A small senior team working with AI coding tools can build and ship a focused internal app in weeks rather than months, which puts custom software within reach of companies that would never have considered it. That does not make every build a good idea. It makes the decision worth taking seriously instead of defaulting to another subscription.</p>
+
+<h2>When does buying SaaS remain the right choice?</h2>
+
+<p>Buy when the problem is the same for every company and the rules change without you. Some categories should almost never be built in-house by a mid-sized business:</p>
+
+<ul>
+<li><strong>Payroll and source deductions.</strong> Rates and remittance rules change every year, and the vendor's whole job is keeping up.</li>
+<li><strong>The general ledger and tax filing.</strong> Accountants, auditors and tax software expect standard systems. Build around your ledger, not instead of it.</li>
+<li><strong>Email, calendars and document storage.</strong> Commodity tools with security teams far larger than yours.</li>
+<li><strong>E-signature and payments.</strong> Regulated, integrated with banks and courts, and cheap to rent.</li>
+<li><strong>Anything you would use exactly as it comes.</strong> If the product fits your process out of the box and your team likes it, the subscription is doing its job.</li>
+</ul>
+
+<h2>What are the signs your software no longer fits?</h2>
+
+<p>Software that does not fit rarely fails loudly. It leaks time. Look for these signals:</p>
+
+<ul>
+<li>A critical step lives in a spreadsheet that one person maintains and everyone fears losing.</li>
+<li>Staff type the same information into two or three systems because they do not talk to each other.</li>
+<li>You pay for a platform with dozens of modules and use two of them.</li>
+<li>You pay for seats for people who only need to view a status or approve one thing.</li>
+<li>The team has a list of "the system cannot do that" workarounds that new hires have to learn.</li>
+<li>Reporting means exporting from several tools and rebuilding the same file every month.</li>
+</ul>
+
+<p>Two or more of these on a process that matters to revenue or client service is a strong case for a custom app.</p>
+
+<h2>How do you compare the real cost of building and buying?</h2>
+
+<p>Compare over three years, not one, and count the costs that do not appear on an invoice.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Cost line</th><th>Buy (SaaS)</th><th>Build (custom internal app)</th></tr></thead>
+<tbody>
+<tr><td>Upfront</td><td>Implementation, configuration, data migration</td><td>Fixed build fee, data connection to your systems</td></tr>
+<tr><td>Recurring</td><td>Price per seat times seats times months, plus price increases at renewal</td><td>Hosting plus a monthly run and support fee</td></tr>
+<tr><td>Hidden</td><td>Hours spent on workarounds, double entry and manual reports</td><td>Your team's time defining the process and testing</td></tr>
+<tr><td>Change</td><td>You wait for the vendor's roadmap</td><td>You pay to change it, but it changes when you need it to</td></tr>
+<tr><td>Exit</td><td>Export what the vendor allows</td><td>You own the code and the data</td></tr>
+</tbody>
+</table></div>
+
+<p>The line most companies forget is the hidden one. Estimate it honestly: how many people touch the workaround, how many hours a week each, and what that time costs you. For example, in a hypothetical 80-person distributor where six people each spend a few hours a week re-keying orders between two systems, the workaround alone can outweigh the subscription it was meant to support. Run the same arithmetic on your own numbers before you decide.</p>
+
+<h2>What are the risks of building, and how do you control them?</h2>
+
+<p>A custom app swaps vendor risk for ownership risk. Each one has a known control:</p>
+
+<ul>
+<li><strong>Key-person risk.</strong> Insist that the code lives in a repository you own, with documentation, so any competent developer can take it over.</li>
+<li><strong>Maintenance.</strong> Agree up front who hosts, monitors and updates the app, and what that costs each month. An app nobody maintains becomes the next spreadsheet.</li>
+<li><strong>Security.</strong> Use your existing single sign-on, keep access by role, log changes, and host in Canada or the US as your clients require.</li>
+<li><strong>Privacy.</strong> A system you build is held to the same privacy law as one you buy. The GDPR, which reaches you if you serve customers or employ staff in Europe, requires <a href="https://gdpr-info.eu/art-25-gdpr/">appropriate technical and organisational measures</a> built in from the design stage. In Canada, PIPEDA requires you to <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_safeguards/">protect personal information in a way that is appropriate to how sensitive it is</a>, and US state laws such as the CCPA in California add their own duties. If you operate in Quebec, its private sector act also requires a <a href="https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1">privacy impact assessment</a> before you acquire or develop such a system. Design for these from the first week; retrofitting costs more.</li>
+<li><strong>AI components.</strong> If the app uses AI, call business-grade APIs whose terms state that <a href="https://openai.com/enterprise-privacy/">your data is not used to train models by default</a>, and send only the fields the task needs. Our guide on <a href="../can-employees-use-chatgpt-under-quebec-law-25/">letting employees use ChatGPT with client data</a> covers the rest.</li>
+<li><strong>Scope creep.</strong> Start with one team and one process. A first app that tries to replace your ERP will fail.</li>
+</ul>
+
+<h2>What does a good first internal app look like?</h2>
+
+<p>The best first project is small, painful and measurable. It replaces one spreadsheet or one poorly fitting tool for one team, it has an owner on your side who knows the process, and it has a before-and-after measure you can check: hours spent, errors caught, days from request to approval, or subscriptions cancelled. If it works, the next app costs less, because the data connections and access rules already exist.</p>
+
+<p>Good first apps for a mid-sized company include quote builders for custom work, client or job intake with status tracking, purchase approvals with budget checks, and a single operations dashboard that replaces a monthly reporting scramble.</p>
+
+<h2>How does Sorell approach build versus buy?</h2>
+
+<p>We start by trying to talk you out of building. If an existing product fits, we tell you which one and help your team use it well. When a custom app is the better answer, we build it at a fixed price, connect it to the systems you keep, hand you the code, and run it for a monthly fee so it stays maintained. We design each app for whichever of GDPR, CCPA, PIPEDA and Law 25 applies to you.</p>
