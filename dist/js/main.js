@@ -108,6 +108,26 @@
     'Tell us what you want to improve, automate or build. We\'ll help you work out what makes sense and how to put it into practice.': 'Dites-nous ce que vous voulez améliorer, automatiser ou bâtir. Nous vous aiderons à déterminer ce qui a du sens et comment le mettre en pratique.',
     'We build what AI makes possible.': 'Nous bâtissons ce que l’IA rend possible.',
     'Back to top ↑': 'Haut de page ↑',
+    'Custom internal apps': 'Applications internes sur mesure',
+    'Replace software that doesn’t fit': 'Remplacez les logiciels mal adaptés',
+    'Dozens of hours saved per employee': 'Des dizaines d’heures sauvées par employé',
+    'AI training & adoption': 'Formation et adoption de l’IA',
+    'The best tools, used the right way': 'Les meilleurs outils, bien utilisés',
+    'Replace expensive software that was never built for you with an app shaped around how your team actually works. You own it, and you stop paying for seats and features you don’t use.': 'Remplacez des logiciels coûteux qui n’ont jamais été pensés pour vous par une application conçue selon la façon dont votre équipe travaille vraiment. Elle vous appartient, et vous cessez de payer pour des licences et des fonctions inutilisées.',
+    'Replace costly software': 'Remplacer les logiciels coûteux',
+    'Internal tools': 'Outils internes',
+    'Built on your data': 'Bâtie sur vos données',
+    'Workflow automation': 'Automatisation des processus',
+    'Automate the repetitive work that eats your team’s week: data entry, document handling, approvals and reporting. Each employee gets dozens of hours back every month.': 'Automatisez le travail répétitif qui gruge la semaine de votre équipe : saisie de données, traitement de documents, approbations et rapports. Chaque employé récupère des dizaines d’heures par mois.',
+    'Approvals': 'Approbations',
+    'Reporting': 'Rapports',
+    'AI training': 'Formation IA',
+    'Teach your team the best AI tools and how to use them well. Hands-on sessions, practical playbooks and best practices for quality, security and privacy.': 'Formez votre équipe aux meilleurs outils d’IA et à leur bon usage. Ateliers pratiques, guides concrets et meilleures pratiques en qualité, sécurité et confidentialité.',
+    'Hands-on sessions': 'Ateliers pratiques',
+    'Playbooks': 'Guides pratiques',
+    'Best practices': 'Meilleures pratiques',
+    'Privacy': 'Confidentialité',
+    'Terms': 'Conditions',
     'Custom applications': 'Applications sur mesure',
     'AI-powered tools built for your business': 'Des outils propulsés par l’IA, conçus pour votre entreprise',
     'Automate and optimize operations': 'Automatiser et optimiser vos opérations',
@@ -151,12 +171,16 @@
       btn.setAttribute('lang', fr ? 'en' : 'fr');
       btn.setAttribute('aria-label', fr ? 'Read in English' : 'Lire en français');
     }
-    try { localStorage.setItem('lang', lang); } catch (e) {}
   }
 
   let saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
-  const initial = saved || ((navigator.language || '').toLowerCase().startsWith('fr') ? 'fr' : 'en');
+  const browserFr = (navigator.languages || [navigator.language || '']).slice(0, 1).some(l => (l || '').toLowerCase().startsWith('fr'));
+  const initial = saved || (browserFr ? 'fr' : 'en');
   if (initial === 'fr') setLang('fr');
-  if (btn) btn.addEventListener('click', () => setLang(document.documentElement.lang === 'fr' ? 'en' : 'fr'));
+  if (btn) btn.addEventListener('click', () => {
+    const next = document.documentElement.lang === 'fr' ? 'en' : 'fr';
+    setLang(next);
+    try { localStorage.setItem('lang', next); } catch (e) {}
+  });
 })();
