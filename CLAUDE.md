@@ -23,7 +23,7 @@ workflows, custom in-house apps, software cost review, and team adoption. Moved 
 ## Insights (SEO/GEO/AEO content engine, Wren, 2026-12-14)
 - Articles live at /insights/<slug>/ (EN) and /fr/insights/<slug>/ (FR), one URL per language with real hreflang. Source: `content/articles/<id>/` (article.json + en.html + fr.html). Never hand-edit generated files under dist/insights, dist/fr, sitemap.xml, llms*.txt, robots.txt or the `<!-- seo:start -->` block in dist/index.html.
 - Base URL lives ONLY in `site.config.json`. Pipeline: `python3 tools/build.py && python3 tools/check.py` (gates: no dashes, no banned names, answer-first, quote-verified sources), push, `python3 tools/verify_live.py`, `python3 tools/indexnow.py`.
-- Daily routine: `content/ENGINE.md` (scheduled task `sorell-daily-insight`), topics in `content/backlog.md`, run log `data/engine_runs.jsonl`.
+- Daily routine: `content/ENGINE.md` (scheduled task `sorell-daily-insight-2`), topics in `content/backlog.md`, run log `data/engine_runs.jsonl`.
 
 ## Pipeline
 - CRM brand `consulting-ai`, source `consulting-ai-sdr`. Leads come from the nightly

@@ -1,6 +1,6 @@
 # Sorell daily Insights engine (routine prompt, canonical copy)
 
-This file IS the routine. The scheduled task `sorell-daily-insight` only says "read and follow
+This file IS the routine. The scheduled task `sorell-daily-insight-2` only says "read and follow
 this file", so the instructions live in git and a scheduler re-registration can never overwrite them
 (memory `reference-scheduler-silent-deregistration`). Owner: Wren (group CMO). Approved by JP
 2026-12-14: daily SEO/GEO/AEO articles, published without further approval. Publishing is not gated.
@@ -34,7 +34,7 @@ and /fr/insights/, then reads it back live.
 
 ## Steps
 
-0. `cd /Users/jpbray/Documents/Claude/consulting-ai && pwd`. Append `{"event":"start","at":"<ISO now>"}` to `data/engine_runs.jsonl` and overwrite `/Users/jpbray/.claude/scheduled-tasks/sorell-daily-insight/.last_run.json` with the same line. Run `memory_pressure | tail -1` (under 20% free: write the draft only, no headless browser, log `held-memory`). `git pull --ff-only` (other sessions edit this repo; never discard their work).
+0. `cd /Users/jpbray/Documents/Claude/consulting-ai && pwd`. Append `{"event":"start","at":"<ISO now>"}` to `data/engine_runs.jsonl` and overwrite `/Users/jpbray/.claude/scheduled-tasks/sorell-daily-insight-2/.last_run.json` with the same line. Run `memory_pressure | tail -1` (under 20% free: write the draft only, no headless browser, log `held-memory`). `git pull --ff-only` (other sessions edit this repo; never discard their work).
 1. Topic: open `content/backlog.md`, take the first `- [ ]` line, change it to `- [~]`. Read every `content/articles/*/article.json` title first: if the topic is already answered by a published article, mark it `[!] <date> duplicate of <id>` and take the next. If the queue is empty, add three new buyer questions for the ICP (same format) that no article answers, then take the first.
 2. Research (bounded: at most ~12 fetches). Use WebSearch/WebFetch or `curl -sL -A "Mozilla/5.0 ..."` to find 2 to 6 sources. For each, copy one verbatim sentence fragment that supports your claim into the source's `quote`.
 3. Write `content/articles/<article-id>/` with three files. Copy the structure of `content/articles/law-25-employees-chatgpt/` exactly:
