@@ -49,8 +49,8 @@ UI = {
         "about_h": "About Sorell",
         "index_title": "Insights | Sorell",
         "index_h1": "Insights",
-        "index_lede": "Plain answers for CEOs, COOs and finance leaders on putting AI to work in a 30 to 300 person business: custom apps, workflow automation, training and Quebec Law 25.",
-        "index_desc": "Practical answers on AI for mid-sized businesses in Canada and the US: custom internal apps, workflow automation, AI training and Quebec Law 25.",
+        "index_lede": "Plain answers for CEOs, COOs and finance leaders on putting AI to work in a 30 to 300 person business: custom apps, workflow automation, training, and privacy and security.",
+        "index_desc": "Practical answers on AI for mid-sized businesses in Canada and the US: custom internal apps, workflow automation, AI training, and privacy and security.",
         "tagline": "We build what AI makes possible.", "privacy": "Privacy", "terms": "Terms",
         "switch": "FR", "switch_label": "Lire en français", "crumb_home": "Sorell",
         "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
@@ -65,7 +65,7 @@ UI = {
         "about_h": "À propos de Sorell",
         "index_title": "Analyses | Sorell",
         "index_h1": "Analyses",
-        "index_lede": "Des réponses claires pour les PDG, directeurs des opérations et responsables des finances qui veulent mettre l’IA au travail dans une entreprise de 30 à 300 employés : applications sur mesure, automatisation, formation et Loi 25.",
+        "index_lede": "Des réponses claires pour les PDG, directeurs des opérations et responsables des finances qui veulent mettre l’IA au travail dans une entreprise de 30 à 300 employés : applications sur mesure, automatisation, formation, confidentialité et sécurité.",
         "index_desc": "Des réponses concrètes sur l’IA pour les PME du Canada et des États-Unis : applications internes sur mesure, automatisation des processus, formation et Loi 25.",
         "tagline": "Nous bâtissons ce que l’IA rend possible.", "privacy": "Confidentialité", "terms": "Conditions",
         "switch": "EN", "switch_label": "Read in English", "crumb_home": "Sorell",
@@ -157,7 +157,7 @@ def org_node(cfg, lang):
         "slogan": UI[lang]["tagline"],
         "address": {"@type": "PostalAddress", "addressLocality": cfg["city"], "addressRegion": cfg["region"], "addressCountry": cfg["country"]},
         "areaServed": [{"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}],
-        "knowsAbout": ["AI implementation", "Custom internal applications", "Workflow automation", "AI training", "Quebec Law 25", "Edge AI", "Computer vision"],
+        "knowsAbout": ["AI implementation", "Custom internal applications", "Workflow automation", "AI training", "GDPR", "CCPA", "PIPEDA", "Quebec Law 25", "Edge AI", "Computer vision"],
         "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": s[lang]}} for s in cfg["services"]],
         "availableLanguage": ["en", "fr"],
         "email": cfg["contact_email"],
@@ -446,11 +446,11 @@ def llms(cfg, articles, full=False):
            "It works with CEOs, COOs, CFOs and finance leads at manufacturing, distribution, retail, logistics, construction, clinics and professional firms, "
            "including accounting firms (Sorell automates their processes; it does not do accounting, audits or legal work). "
            "Proof point: an edge AI store-analytics platform live at a luxury maison's Fifth Avenue flagship, processing visitors, conversion and dwell time on site without streaming video to the cloud. "
-           "Quebec Law 25 privacy compliance is delivered with the sister product HelionAI (https://helionai.ca). The site and all articles are bilingual, English and French.", "",
+           "Privacy work covers GDPR, CCPA, PIPEDA and Quebec Law 25; Law 25 compliance is delivered with the sister product HelionAI (https://helionai.ca). The site and all articles are bilingual, English and French.", "",
            "## Services", ""]
     out += [f"- {s['en']}" for s in cfg["services"]]
     out += ["", "## Key pages", "",
-            f"- [Home (English)]({base}/): what Sorell does, how it works, security and Law 25",
+            f"- [Home (English)]({base}/): what Sorell does, how it works, security and privacy",
             f"- [Accueil (français)]({base}/?lang=fr): la même page en français",
             f"- [Insights]({base}/{index_path('en')}): every article in English",
             f"- [Analyses]({base}/{index_path('fr')}): tous les articles en français",

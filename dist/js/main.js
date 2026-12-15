@@ -142,11 +142,11 @@
     '05 / SECURITY & PRIVACY': '05 / SÉCURITÉ ET CONFIDENTIALITÉ',
     'Security your IT team can': 'Une sécurité que votre équipe TI peut',
     'sign off on.': 'approuver.',
-    'SOC 2 Type II is an independent audit of how a company protects customer data, tested over months rather than on a single day. Our SOC 2 Type II audit is in progress.': 'SOC 2 Type II est un audit indépendant de la façon dont une entreprise protège les données de ses clients, vérifié sur plusieurs mois plutôt qu’en une seule journée. Notre audit SOC 2 Type II est en cours.',
-    'Quebec Law 25 by design': 'Loi 25 intégrée dès la conception',
-    'Privacy built into every system we deliver.': 'La confidentialité intégrée à chaque système que nous livrons.',
-    'Canadian hosting available': 'Hébergement au Canada offert',
-    'Your data can stay in Canada.': 'Vos données peuvent rester au Canada.',
+    'SOC 2 Type II is an independent audit of how a company protects customer data, tested over months rather than on a single day. Our SOC 2 Type II audit is in progress. We build to GDPR requirements for companies with customers or staff in Europe.': 'SOC 2 Type II est un audit indépendant de la façon dont une entreprise protège les données de ses clients, vérifié sur plusieurs mois plutôt qu’en une seule journée. Notre audit SOC 2 Type II est en cours. Nous bâtissons selon les exigences du RGPD pour les entreprises qui ont des clients ou des employés en Europe.',
+    'Privacy by design': 'Confidentialité dès la conception',
+    'GDPR, CCPA, PIPEDA and Quebec Law 25.': 'RGPD, CCPA, LPRPDE et Loi 25 du Québec.',
+    'Hosting where you need it': 'Hébergement selon vos besoins',
+    'Canada, the United States or the EU.': 'Au Canada, aux États-Unis ou dans l’UE.',
     'Your data stays yours': 'Vos données vous appartiennent',
     'Never used to train AI models.': 'Jamais utilisées pour entraîner des modèles d’IA.',
     '06 / START A CONVERSATION': '06 / DISCUTONS-EN',
@@ -159,6 +159,8 @@
     'From edge to enterprise': 'De la périphérie à l’entreprise'
   };
   const ATTR = {
+    'SOC 2 Type II audit in progress': 'Audit SOC 2 Type II en cours',
+    'GDPR aligned': 'Conforme aux principes du RGPD',
     'Retail professional reviewing store analytics on a tablet': 'Professionnelle du commerce de détail consultant les données de son magasin sur une tablette',
     'Retail professional reviewing analytics on a tablet in a modern store': 'Professionnelle du commerce de détail consultant des données analytiques sur une tablette en magasin',
     'Retail analytics dashboard being used in a store': 'Tableau de bord analytique utilisé en magasin',

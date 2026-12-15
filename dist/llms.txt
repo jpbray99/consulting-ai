@@ -2,7 +2,7 @@
 
 > Sorell is an AI implementation partner for non-tech businesses with 30 to 300 employees in Canada and the United States. We build custom internal apps that replace software that does not fit, automate workflows, and train teams on the best AI tools.
 
-Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québec, and serves companies in Canada and the United States. It works with CEOs, COOs, CFOs and finance leads at manufacturing, distribution, retail, logistics, construction, clinics and professional firms, including accounting firms (Sorell automates their processes; it does not do accounting, audits or legal work). Proof point: an edge AI store-analytics platform live at a luxury maison's Fifth Avenue flagship, processing visitors, conversion and dwell time on site without streaming video to the cloud. Quebec Law 25 privacy compliance is delivered with the sister product HelionAI (https://helionai.ca). The site and all articles are bilingual, English and French.
+Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québec, and serves companies in Canada and the United States. It works with CEOs, COOs, CFOs and finance leads at manufacturing, distribution, retail, logistics, construction, clinics and professional firms, including accounting firms (Sorell automates their processes; it does not do accounting, audits or legal work). Proof point: an edge AI store-analytics platform live at a luxury maison's Fifth Avenue flagship, processing visitors, conversion and dwell time on site without streaming video to the cloud. Privacy work covers GDPR, CCPA, PIPEDA and Quebec Law 25; Law 25 compliance is delivered with the sister product HelionAI (https://helionai.ca). The site and all articles are bilingual, English and French.
 
 ## Services
 
@@ -12,7 +12,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Key pages
 
-- [Home (English)](https://sorellpartners.com/): what Sorell does, how it works, security and Law 25
+- [Home (English)](https://sorellpartners.com/): what Sorell does, how it works, security and privacy
 - [Accueil (français)](https://sorellpartners.com/?lang=fr): la même page en français
 - [Insights](https://sorellpartners.com/insights/): every article in English
 - [Analyses](https://sorellpartners.com/fr/insights/): tous les articles en français
