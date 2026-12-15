@@ -142,7 +142,7 @@
     '05 / SECURITY & PRIVACY': '05 / SÉCURITÉ ET CONFIDENTIALITÉ',
     'Security your IT team can': 'Une sécurité que votre équipe TI peut',
     'sign off on.': 'approuver.',
-    'SOC 2 Type II is an independent audit of how a company protects customer data, tested over months rather than on a single day. Koverhoop Technologies Inc. holds a SOC 2 Type II report. We build to GDPR requirements for companies with customers or staff in Europe.': 'SOC 2 Type II est un audit indépendant de la façon dont une entreprise protège les données de ses clients, vérifié sur plusieurs mois plutôt qu’en une seule journée. Koverhoop Technologies Inc. détient un rapport SOC 2 Type II. Nous bâtissons selon les exigences du RGPD pour les entreprises qui ont des clients ou des employés en Europe.',
+    'SOC 2 Type II is an independent audit of how a company protects customer data, tested over months rather than on a single day. We hold a SOC 2 Type II report. We build to GDPR requirements for companies with customers or staff in Europe.': 'SOC 2 Type II est un audit indépendant de la façon dont une entreprise protège les données de ses clients, vérifié sur plusieurs mois plutôt qu’en une seule journée. Nous détenons un rapport SOC 2 Type II. Nous bâtissons selon les exigences du RGPD pour les entreprises qui ont des clients ou des employés en Europe.',
     'Privacy by design': 'Confidentialité dès la conception',
     'GDPR, CCPA, PIPEDA and Quebec Law 25.': 'RGPD, CCPA, LPRPDE et Loi 25 du Québec.',
     'Hosting where you need it': 'Hébergement selon vos besoins',
