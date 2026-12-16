@@ -1,0 +1,99 @@
+<p class="answer">A mid-sized company can automate invoice processing by capturing every invoice in one inbox, using AI to read the header and line items, matching each invoice against its purchase order and receipt, and routing approvals by rule. People handle only the exceptions: mismatches, missing purchase orders, new vendors and bank detail changes. The accounting system stays in place and receives invoices that are already checked.</p>
+
+<p>This guide is for CFOs and controllers at companies with 30 to 300 employees whose accounts payable team still opens email attachments, types invoices into the ledger and chases approvals by email. It explains what to automate, how matching works, what must stay with people and how to start without replacing your ERP.</p>
+
+<h2>What does manual invoice processing actually involve?</h2>
+
+<p>Accounts payable looks like one task, but it is a chain of small ones. An invoice arrives by email, mail or a vendor portal. Someone keys in the vendor, the invoice number, the dates, the amounts and the taxes. Someone finds the purchase order and checks whether the goods arrived. The invoice is coded to an account and a cost center, sent to a manager for approval, entered in the ledger, scheduled for payment and filed.</p>
+
+<p>Each step is simple. The cost comes from volume, from waiting and from the errors that slip through when a person repeats the same checks hundreds of times a month: a duplicate invoice paid twice, a price that drifted above the purchase order, an approval that sat in an inbox past the early payment date.</p>
+
+<h2>Which steps of accounts payable can be automated?</h2>
+
+<p>Almost every step can be prepared by software. Fewer should be decided by it. A useful way to plan the project is to split each step into the part the system does and the part a person keeps.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Step</th><th>What the automation does</th><th>What stays with a person</th></tr></thead>
+<tbody>
+<tr><td>Capture</td><td>Collects invoices from a shared mailbox, scans and portals into one queue</td><td>Nothing, once vendors know the address</td></tr>
+<tr><td>Data extraction</td><td>Reads vendor, invoice number, dates, totals, taxes and line items</td><td>Corrects fields flagged as low confidence</td></tr>
+<tr><td>Validation</td><td>Checks arithmetic, tax numbers, duplicates and the vendor master</td><td>Reviews suspected duplicates and unknown vendors</td></tr>
+<tr><td>Matching</td><td>Compares the invoice with the purchase order and receipt within tolerances</td><td>Resolves price and quantity differences</td></tr>
+<tr><td>Coding</td><td>Suggests the account and cost center from past invoices</td><td>Confirms coding on non purchase order invoices</td></tr>
+<tr><td>Approval</td><td>Routes by amount, department and vendor; reminds and escalates</td><td>Approves or rejects</td></tr>
+<tr><td>Posting</td><td>Writes the approved invoice into the ledger or ERP</td><td>Reviews the batch at period end</td></tr>
+<tr><td>Payment</td><td>Prepares the payment proposal by due date</td><td>Releases the payment</td></tr>
+</tbody>
+</table></div>
+
+<p>The first technical step is reading the document. Invoice models from the large cloud providers are built for this: Microsoft, for example, describes its invoice model as using optical character recognition to extract key fields and line items from invoices of various formats and quality, including phone-captured images, scanned documents and digital PDFs, and notes that <a href="https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice">accurate extraction of key data from invoices is typically the first and one of the most critical steps</a> in invoice automation. Everything after that step depends on it, which is why the checks around extraction matter as much as the model.</p>
+
+<h2>How does three-way matching work?</h2>
+
+<p>Matching is the control that stops you from paying for something you did not order or did not receive. There are two common levels, and most ERPs describe them the same way. In <a href="https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching">Microsoft's documentation for Dynamics 365 Finance</a>:</p>
+
+<ul>
+<li><strong>Two-way matching</strong> compares the price on the invoice with the price on the purchase order.</li>
+<li><strong>Three-way matching</strong> does the same and also compares the quantity on the invoice with the quantity on the product receipts.</li>
+</ul>
+
+<p>In practice an exact match is rare. Freight gets added, a partial shipment arrives, a unit price is rounded differently. That is why matching always runs with tolerances: how far the price or the quantity may differ before a person has to look. Setting those tolerances is a finance decision, not a software one. Tight tolerances catch more errors and create more exceptions; loose ones do the reverse. Start tight on your largest vendors and adjust with a month of real data.</p>
+
+<p>Matching needs three things to exist in a usable form: purchase orders in the system before the invoice arrives, receipts recorded when goods come in, and vendor item codes that can be mapped to yours. If receiving is still a signature on a paper packing slip, fix that first. Otherwise the automation has nothing to match against.</p>
+
+<h2>What does exception-only processing look like in practice?</h2>
+
+<p>The goal is not to remove people from accounts payable. It is to change what they look at. In an exception-only process, an invoice that passes every check moves to approval or posting without anyone retyping it. An invoice that fails a check lands in a queue with the reason stated in plain words: "quantity billed is higher than quantity received", "no purchase order found", "possible duplicate of an invoice from last month", "vendor bank details differ from the vendor master".</p>
+
+<p>For example, take a hypothetical 120-person distributor that receives several hundred vendor invoices a month. Before automation, two clerks key every invoice and a controller reviews a sample. After automation, clean invoices that match their purchase order and receipt flow through, and the clerks spend their day on the exception queue, on vendor calls and on the period-end review. The share of invoices that flow through untouched depends entirely on your own data quality, so measure it during a pilot instead of trusting a vendor's promise.</p>
+
+<p>Three design rules make the exception queue work:</p>
+
+<ul>
+<li><strong>Every exception has a reason and an owner.</strong> A mismatch goes to the buyer, a missing receipt to the warehouse, an unknown vendor to finance.</li>
+<li><strong>The evidence is on one screen.</strong> The invoice image, the extracted fields, the purchase order and the receipt side by side.</li>
+<li><strong>Corrections teach the system.</strong> When a clerk fixes a vendor name or a coding suggestion, the next invoice from that vendor should arrive right.</li>
+</ul>
+
+<h2>What controls and audit trail do you need?</h2>
+
+<p>Automating accounts payable concentrates risk as well as work, so the controls belong in the design from the first day.</p>
+
+<ul>
+<li><strong>Segregation of duties.</strong> The person who adds a vendor should not be the person who approves its invoices or releases its payments. Enforce this with roles, not habit.</li>
+<li><strong>Vendor bank detail changes.</strong> Fraudsters impersonate real vendors and ask for payment to a new account. The FBI's Internet Crime Complaint Center advises companies to <a href="https://www.ic3.gov/CrimeInfo/BEC">use secondary channels or two-factor authentication to verify requests for changes in account information</a>. Build that in: a bank detail change puts the vendor on hold until someone confirms it by calling a number already on file.</li>
+<li><strong>Duplicate detection.</strong> Check vendor, invoice number, amount and date together, and flag near matches, because duplicates often arrive with one character changed.</li>
+<li><strong>Approval limits.</strong> Route by amount and department, with a second approver above a threshold your board or owner sets.</li>
+<li><strong>A complete log.</strong> For every invoice, record who or what did each step and when: received, extracted, corrected, matched, approved, posted, paid. Auditors ask for exactly this.</li>
+<li><strong>Retention.</strong> Keep the original invoice image with the ledger entry. In the US, the IRS says you must generally keep records that support an item on your return <a href="https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records">until the period of limitations for that tax return runs out</a>. Canada has its own retention rules, so confirm the period with your accountant. This is practical guidance, not tax or legal advice.</li>
+</ul>
+
+<h2>Does this require replacing your ERP or accounting system?</h2>
+
+<p>No. Your ledger is a commodity you should keep, as we explain in our guide on <a href="../custom-internal-app-vs-saas-subscription/">when a custom internal app beats another SaaS subscription</a>. The automation sits in front of it. It reads purchase orders, receipts and the vendor master from your system, and writes approved invoices back through the import function or API the system already offers.</p>
+
+<p>You have three ways to get there:</p>
+
+<ul>
+<li><strong>Turn on what you already own.</strong> Many ERPs include invoice capture and matching modules that were never configured. Check this first.</li>
+<li><strong>Buy an accounts payable automation product.</strong> A good fit when your process is standard and the product connects cleanly to your ledger.</li>
+<li><strong>Build a focused internal workflow.</strong> The right choice when your approvals, cost allocation or receiving process do not fit a packaged product, or when per-user pricing makes it expensive to give every approver access.</li>
+</ul>
+
+<h2>How do you start, and what should you measure?</h2>
+
+<p>Start small and measure before you build. A workable sequence:</p>
+
+<ol>
+<li><strong>Baseline one month.</strong> Count invoices, the share with a purchase order, the days from receipt to approval, and the errors you know about (duplicates, late fees, overpayments).</li>
+<li><strong>Clean the vendor master.</strong> Remove duplicates and confirm bank details. Matching and fraud checks depend on it.</li>
+<li><strong>Pilot on your largest vendors.</strong> A small number of vendors usually sends most of the volume, and their invoices have purchase orders.</li>
+<li><strong>Run in parallel.</strong> For a few weeks, compare what the automation extracted and matched with what your clerks entered. Fix the rules before you rely on it.</li>
+<li><strong>Extend.</strong> Add the invoices without purchase orders, then the smaller vendors.</li>
+</ol>
+
+<p>Track four measures from the first week: the share of invoices that flow through without a touch, field-level extraction accuracy, days from receipt to approval, and the number of exceptions by reason. The last one tells you where the upstream process needs fixing, which is often worth more than the automation itself.</p>
+
+<h2>How does Sorell help?</h2>
+
+<p>We map your accounts payable process with your controller, tell you when a module you already own or a packaged product is the better answer, and build the workflow when it is not: capture, extraction, matching, approvals and an exception queue connected to the ledger you keep. You set the tolerances and approval limits; people release every payment. Our overview of <a href="../what-does-an-ai-implementation-partner-do/">what an AI implementation partner does</a> describes how these projects run.</p>

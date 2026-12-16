@@ -1,0 +1,56 @@
+{
+  "status": "published",
+  "date_published": "2026-12-16",
+  "date_modified": "2026-12-16",
+  "topic": {"en": "Workflow automation", "fr": "Automatisation des processus"},
+  "keywords": {
+    "en": ["accounts payable automation", "invoice processing automation", "three-way matching", "invoice approval workflow", "AP exception handling"],
+    "fr": ["automatisation des comptes fournisseurs", "traitement automatisé des factures", "rapprochement à trois facteurs", "approbation des factures", "gestion des exceptions"]
+  },
+  "en": {
+    "slug": "automate-invoice-processing-three-way-matching",
+    "title": "How can a mid-sized company automate invoice processing and matching?",
+    "description": "A practical guide for CFOs and controllers: which accounts payable steps to automate, how three-way matching works, and which controls must stay with people.",
+    "tldr": [
+      "Automate capture, data extraction, matching, approval routing and posting. Keep people on exceptions, vendor bank detail changes and payment release.",
+      "Three-way matching compares the invoice with the purchase order and the receipt. Software applies the tolerances you set; it does not decide them.",
+      "Send only the invoices that fail a check to a person, with the reason attached, so the team reviews exceptions instead of every document.",
+      "Keep the general ledger or ERP you have. The automation sits in front of it, writes approved invoices into it and leaves an audit trail for every step."
+    ],
+    "faq": [
+      {"q": "What is three-way matching in accounts payable?", "a": "Three-way matching is a control that compares three documents before a vendor invoice is paid: the purchase order (what you agreed to buy and at what price), the receipt (what actually arrived) and the invoice (what the vendor is billing). If price and quantity agree within the tolerance your company sets, the invoice can move to approval or payment. If they do not, a person reviews the difference."},
+      {"q": "Can AI read invoices accurately enough to trust?", "a": "Modern document AI reads typed invoices in many layouts well, including scans and phone photos, but it is not perfect. Treat extraction as a first pass with checks around it: confidence scores per field, arithmetic checks on totals and taxes, a match against your vendor list and purchase orders, and human review whenever a check fails. Measure field-level accuracy on your own invoices before you rely on it."},
+      {"q": "Do we need to replace our accounting system to automate accounts payable?", "a": "No. In most mid-sized companies the automation sits in front of the accounting system or ERP you already use. It collects invoices, reads them, matches them and routes approvals, then writes the approved invoice into your ledger through the system's import or API. Your chart of accounts, vendor master and payment process stay where they are."},
+      {"q": "Which accounts payable steps should stay with a person?", "a": "Keep people on anything that fails a check, on setting tolerances and approval limits, on adding vendors and changing vendor bank details, and on releasing payments. Automation should prepare the work and show its evidence. A change of banking details in particular should be confirmed through a second channel, such as a call to a known number, before any payment goes out."},
+      {"q": "What about invoices that have no purchase order?", "a": "Many invoices, such as rent, utilities, professional fees and subscriptions, have no purchase order, so there is nothing to match. Automate them differently: extract the data, suggest the account and cost center from past coding, check for duplicates and route the invoice to the budget owner for approval. Recurring invoices can be compared with the contract amount or the previous months."},
+      {"q": "How long does an accounts payable automation project take?", "a": "A focused first version for one entity and your main invoice sources can usually be built and tested in weeks rather than months. The time depends mostly on how clean your vendor and purchase order data is, how your accounting system accepts data, and how quickly your team can agree on tolerances and approval rules."}
+    ]
+  },
+  "fr": {
+    "slug": "automatiser-traitement-factures-rapprochement-trois-facteurs",
+    "title": "Comment automatiser le traitement des factures fournisseurs ?",
+    "description": "Guide pratique pour les chefs des finances et contrôleurs : quelles étapes automatiser, comment fonctionne le rapprochement à trois facteurs et quels contrôles garder.",
+    "tldr": [
+      "Automatisez la capture, l’extraction des données, le rapprochement, l’acheminement des approbations et l’écriture. Gardez des personnes sur les exceptions, les changements de coordonnées bancaires et la libération des paiements.",
+      "Le rapprochement à trois facteurs compare la facture avec le bon de commande et la réception. Le logiciel applique les tolérances que vous fixez; il ne les décide pas.",
+      "N’envoyez à une personne que les factures qui échouent à un contrôle, avec la raison, pour que l’équipe traite les exceptions plutôt que chaque document.",
+      "Gardez votre grand livre ou votre ERP. L’automatisation se place devant lui, y inscrit les factures approuvées et laisse une piste d’audit pour chaque étape."
+    ],
+    "faq": [
+      {"q": "Qu’est-ce que le rapprochement à trois facteurs dans les comptes fournisseurs ?", "a": "Le rapprochement à trois facteurs est un contrôle qui compare trois documents avant de payer une facture fournisseur : le bon de commande (ce que vous avez convenu d’acheter et à quel prix), la réception (ce qui est réellement arrivé) et la facture (ce que le fournisseur réclame). Si le prix et la quantité concordent dans la tolérance fixée par votre entreprise, la facture passe à l’approbation ou au paiement. Sinon, une personne examine l’écart."},
+      {"q": "L’IA lit-elle les factures assez bien pour qu’on s’y fie ?", "a": "L’IA documentaire actuelle lit bien les factures dactylographiées de nombreux formats, y compris les documents numérisés et les photos prises au téléphone, mais elle n’est pas parfaite. Traitez l’extraction comme un premier passage entouré de contrôles : un indice de confiance par champ, des vérifications arithmétiques des totaux et des taxes, une comparaison avec votre liste de fournisseurs et vos bons de commande, et une révision humaine dès qu’un contrôle échoue. Mesurez l’exactitude champ par champ sur vos propres factures avant de vous y fier."},
+      {"q": "Faut-il remplacer notre logiciel comptable pour automatiser les comptes fournisseurs ?", "a": "Non. Dans la plupart des entreprises de taille moyenne, l’automatisation se place devant le logiciel comptable ou l’ERP déjà en place. Elle recueille les factures, les lit, les rapproche et achemine les approbations, puis inscrit la facture approuvée dans votre grand livre par la fonction d’importation ou l’API du système. Votre plan comptable, votre fichier fournisseurs et votre processus de paiement restent où ils sont."},
+      {"q": "Quelles étapes des comptes fournisseurs doivent rester entre les mains d’une personne ?", "a": "Gardez des personnes sur tout ce qui échoue à un contrôle, sur le choix des tolérances et des limites d’approbation, sur l’ajout de fournisseurs et la modification de leurs coordonnées bancaires, et sur la libération des paiements. L’automatisation prépare le travail et montre ses preuves. Un changement de coordonnées bancaires, en particulier, devrait être confirmé par un second canal, comme un appel à un numéro connu, avant tout paiement."},
+      {"q": "Que faire des factures sans bon de commande ?", "a": "Beaucoup de factures, comme le loyer, les services publics, les honoraires professionnels et les abonnements, n’ont pas de bon de commande, donc rien à rapprocher. Automatisez-les autrement : extrayez les données, proposez le compte et le centre de coûts d’après les imputations passées, vérifiez les doublons et acheminez la facture au responsable du budget pour approbation. Les factures récurrentes peuvent être comparées au montant du contrat ou aux mois précédents."},
+      {"q": "Combien de temps prend un projet d’automatisation des comptes fournisseurs ?", "a": "Une première version ciblée, pour une entité et vos principales sources de factures, peut généralement être bâtie et testée en quelques semaines plutôt qu’en quelques mois. Le délai dépend surtout de la qualité de vos données de fournisseurs et de bons de commande, de la façon dont votre logiciel comptable reçoit les données et de la rapidité avec laquelle votre équipe s’entend sur les tolérances et les règles d’approbation."}
+    ]
+  },
+  "sources": [
+    {"lang": "en", "title": "Accounts payable invoice matching overview (Dynamics 365 Finance)", "publisher": "Microsoft Learn", "url": "https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching", "quote": "Also match the quantity information on the invoice to the quantity information on the product receipts"},
+    {"lang": "fr", "title": "Vue d’ensemble du rapprochement de factures de comptes fournisseurs (Dynamics 365 Finance)", "publisher": "Microsoft Learn", "url": "https://learn.microsoft.com/fr-ca/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching", "quote": "Rapprochez également les informations de quantité de la facture avec celles des accusés de réception de marchandises"},
+    {"lang": "en", "title": "Document Intelligence invoice model", "publisher": "Microsoft Learn (Azure AI services)", "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/invoice", "quote": "Accurate extraction of key data from invoices is typically the first and one of the most critical steps in the invoice automation process"},
+    {"lang": "fr", "title": "Modèle de facture Document Intelligence", "publisher": "Microsoft Learn (services Azure AI)", "url": "https://learn.microsoft.com/fr-ca/azure/ai-services/document-intelligence/prebuilt/invoice", "quote": "analyser et extraire les champs clés et les éléments de ligne des factures de vente"},
+    {"lang": "both", "title": "Business Email Compromise (BEC)", "publisher": "FBI Internet Crime Complaint Center (IC3)", "url": "https://www.ic3.gov/CrimeInfo/BEC", "quote": "Use secondary channels or two-factor authentication to verify requests for changes in account information"},
+    {"lang": "both", "title": "How long should I keep records?", "publisher": "Internal Revenue Service (IRS)", "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records", "quote": "until the period of limitations for that tax return runs out"}
+  ]
+}

@@ -1,0 +1,99 @@
+<p class="answer">Une entreprise de taille moyenne peut automatiser le traitement des factures en les recevant toutes dans une seule boîte, en confiant à l’IA la lecture de l’en-tête et des lignes, en rapprochant chaque facture de son bon de commande et de sa réception, et en acheminant les approbations selon des règles. Les personnes ne traitent que les exceptions : écarts, bons de commande manquants, nouveaux fournisseurs et changements de coordonnées bancaires. Le logiciel comptable reste en place et reçoit des factures déjà vérifiées.</p>
+
+<p>Ce guide s’adresse aux chefs des finances et aux contrôleurs d’entreprises de 30 à 300 employés dont l’équipe des comptes fournisseurs ouvre encore des pièces jointes, saisit les factures à la main dans le grand livre et court après les approbations par courriel. Il explique quoi automatiser, comment fonctionne le rapprochement, ce qui doit rester entre les mains de personnes et comment commencer sans remplacer votre ERP.</p>
+
+<h2>En quoi consiste réellement le traitement manuel des factures ?</h2>
+
+<p>Les comptes fournisseurs ressemblent à une seule tâche, mais c’est une chaîne de petites tâches. Une facture arrive par courriel, par la poste ou par le portail d’un fournisseur. Quelqu’un saisit le fournisseur, le numéro de facture, les dates, les montants et les taxes. Quelqu’un trouve le bon de commande et vérifie si la marchandise est arrivée. La facture est imputée à un compte et à un centre de coûts, envoyée à un gestionnaire pour approbation, inscrite au grand livre, planifiée pour paiement et classée.</p>
+
+<p>Chaque étape est simple. Le coût vient du volume, de l’attente et des erreurs qui passent quand une personne répète les mêmes vérifications des centaines de fois par mois : une facture payée en double, un prix qui a glissé au-dessus du bon de commande, une approbation restée dans une boîte de réception après la date d’escompte.</p>
+
+<h2>Quelles étapes des comptes fournisseurs peut-on automatiser ?</h2>
+
+<p>Presque toutes les étapes peuvent être préparées par un logiciel. Moins nombreuses sont celles qu’il devrait décider. Une bonne façon de planifier le projet consiste à séparer, pour chaque étape, ce que fait le système et ce que garde une personne.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Étape</th><th>Ce que fait l’automatisation</th><th>Ce qui reste à une personne</th></tr></thead>
+<tbody>
+<tr><td>Capture</td><td>Rassemble dans une seule file les factures d’une boîte partagée, des numérisations et des portails</td><td>Rien, une fois que les fournisseurs connaissent l’adresse</td></tr>
+<tr><td>Extraction des données</td><td>Lit le fournisseur, le numéro de facture, les dates, les totaux, les taxes et les lignes</td><td>Corrige les champs signalés comme peu fiables</td></tr>
+<tr><td>Validation</td><td>Vérifie les calculs, les numéros de taxes, les doublons et le fichier fournisseurs</td><td>Examine les doublons soupçonnés et les fournisseurs inconnus</td></tr>
+<tr><td>Rapprochement</td><td>Compare la facture au bon de commande et à la réception, selon les tolérances</td><td>Règle les écarts de prix et de quantité</td></tr>
+<tr><td>Imputation</td><td>Propose le compte et le centre de coûts d’après les factures passées</td><td>Confirme l’imputation des factures sans bon de commande</td></tr>
+<tr><td>Approbation</td><td>Achemine selon le montant, le service et le fournisseur; relance et escalade</td><td>Approuve ou refuse</td></tr>
+<tr><td>Écriture</td><td>Inscrit la facture approuvée dans le grand livre ou l’ERP</td><td>Révise le lot en fin de période</td></tr>
+<tr><td>Paiement</td><td>Prépare la proposition de paiement selon les échéances</td><td>Libère le paiement</td></tr>
+</tbody>
+</table></div>
+
+<p>La première étape technique est la lecture du document. Les modèles de facture des grands fournisseurs infonuagiques sont conçus pour cela : Microsoft, par exemple, décrit son modèle de facture comme utilisant la reconnaissance optique de caractères pour <a href="https://learn.microsoft.com/fr-ca/azure/ai-services/document-intelligence/prebuilt/invoice">analyser et extraire les champs clés et les éléments de ligne</a> de factures de formats et de qualités variés, y compris les images prises au téléphone, les documents numérisés et les PDF numériques. Tout le reste de la chaîne dépend de cette étape, et c’est pourquoi les contrôles qui entourent l’extraction comptent autant que le modèle lui-même.</p>
+
+<h2>Comment fonctionne le rapprochement à trois facteurs ?</h2>
+
+<p>Le rapprochement est le contrôle qui vous évite de payer ce que vous n’avez pas commandé ou pas reçu. Il existe deux niveaux courants, et la plupart des ERP les décrivent de la même façon. Dans la <a href="https://learn.microsoft.com/fr-ca/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching">documentation de Microsoft pour Dynamics 365 Finance</a> :</p>
+
+<ul>
+<li><strong>Le rapprochement à deux facteurs</strong> compare le prix de la facture avec celui du bon de commande.</li>
+<li><strong>Le rapprochement à trois facteurs</strong> fait de même et compare aussi la quantité facturée avec la quantité inscrite sur les accusés de réception de marchandises.</li>
+</ul>
+
+<p>En pratique, la concordance parfaite est rare. Des frais de transport s’ajoutent, une livraison partielle arrive, un prix unitaire est arrondi autrement. C’est pourquoi le rapprochement fonctionne toujours avec des tolérances : de combien le prix ou la quantité peuvent différer avant qu’une personne doive regarder. Fixer ces tolérances est une décision de finances, pas une décision de logiciel. Des tolérances serrées attrapent plus d’erreurs et créent plus d’exceptions; des tolérances larges font l’inverse. Commencez serré avec vos plus gros fournisseurs et ajustez après un mois de données réelles.</p>
+
+<p>Le rapprochement exige trois choses sous une forme utilisable : des bons de commande inscrits dans le système avant l’arrivée de la facture, des réceptions enregistrées à l’arrivée de la marchandise et des codes d’articles du fournisseur qu’on peut associer aux vôtres. Si la réception se résume encore à une signature sur un bordereau papier, réglez cela d’abord. Autrement, l’automatisation n’a rien à quoi comparer la facture.</p>
+
+<h2>À quoi ressemble le traitement par exception au quotidien ?</h2>
+
+<p>Le but n’est pas de retirer les personnes des comptes fournisseurs. C’est de changer ce qu’elles regardent. Dans un processus par exception, une facture qui réussit tous les contrôles passe à l’approbation ou à l’écriture sans que personne la ressaisisse. Une facture qui échoue à un contrôle arrive dans une file avec la raison écrite en clair : « quantité facturée supérieure à la quantité reçue », « aucun bon de commande trouvé », « doublon possible d’une facture du mois dernier », « coordonnées bancaires différentes de celles du fichier fournisseurs ».</p>
+
+<p>Par exemple, prenons un distributeur hypothétique de 120 employés qui reçoit quelques centaines de factures fournisseurs par mois. Avant l’automatisation, deux commis saisissent chaque facture et un contrôleur en révise un échantillon. Après, les factures conformes à leur bon de commande et à leur réception passent directement, et les commis consacrent leur journée à la file d’exceptions, aux appels aux fournisseurs et à la révision de fin de période. La part des factures qui passent sans intervention dépend entièrement de la qualité de vos propres données : mesurez-la pendant un projet pilote au lieu de vous fier à la promesse d’un fournisseur.</p>
+
+<p>Trois règles de conception font fonctionner la file d’exceptions :</p>
+
+<ul>
+<li><strong>Chaque exception a une raison et un responsable.</strong> Un écart va à l’acheteur, une réception manquante à l’entrepôt, un fournisseur inconnu aux finances.</li>
+<li><strong>La preuve tient sur un seul écran.</strong> L’image de la facture, les champs extraits, le bon de commande et la réception côte à côte.</li>
+<li><strong>Les corrections instruisent le système.</strong> Quand un commis corrige un nom de fournisseur ou une imputation proposée, la prochaine facture de ce fournisseur devrait arriver juste.</li>
+</ul>
+
+<h2>Quels contrôles et quelle piste d’audit faut-il prévoir ?</h2>
+
+<p>Automatiser les comptes fournisseurs concentre le risque autant que le travail. Les contrôles doivent donc faire partie de la conception dès le premier jour.</p>
+
+<ul>
+<li><strong>Séparation des tâches.</strong> La personne qui ajoute un fournisseur ne devrait pas être celle qui approuve ses factures ou libère ses paiements. Imposez-le par des rôles, pas par l’habitude.</li>
+<li><strong>Changements de coordonnées bancaires.</strong> Des fraudeurs se font passer pour de vrais fournisseurs et demandent un paiement dans un nouveau compte. Le centre de plaintes du FBI sur la criminalité en ligne recommande de <a href="https://www.ic3.gov/CrimeInfo/BEC">vérifier par un second canal ou par une authentification à deux facteurs toute demande de changement de renseignements de compte</a> (page en anglais). Intégrez cette règle : un changement de coordonnées bancaires met le fournisseur en attente jusqu’à ce que quelqu’un le confirme en appelant un numéro déjà au dossier.</li>
+<li><strong>Détection des doublons.</strong> Vérifiez ensemble le fournisseur, le numéro de facture, le montant et la date, et signalez les quasi-doublons, car ils arrivent souvent avec un seul caractère de différence.</li>
+<li><strong>Limites d’approbation.</strong> Acheminez selon le montant et le service, avec un second approbateur au-delà d’un seuil fixé par votre conseil ou votre propriétaire.</li>
+<li><strong>Un journal complet.</strong> Pour chaque facture, consignez qui ou quoi a fait chaque étape et quand : reçue, extraite, corrigée, rapprochée, approuvée, inscrite, payée. C’est exactement ce que demandent les auditeurs.</li>
+<li><strong>Conservation.</strong> Gardez l’image de la facture originale avec l’écriture au grand livre. Aux États-Unis, l’IRS indique qu’il faut en général conserver les pièces justificatives d’un élément de la déclaration <a href="https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records">jusqu’à l’expiration du délai de prescription applicable à cette déclaration</a> (page en anglais). Le Canada a ses propres règles de conservation : confirmez la période avec votre comptable. Il s’agit de conseils pratiques, pas d’un avis fiscal ou juridique.</li>
+</ul>
+
+<h2>Faut-il remplacer votre ERP ou votre logiciel comptable ?</h2>
+
+<p>Non. Votre grand livre est un outil générique que vous devriez garder, comme nous l’expliquons dans notre guide sur <a href="../application-interne-sur-mesure-ou-abonnement-saas/">le choix entre une application interne sur mesure et un abonnement SaaS</a>. L’automatisation se place devant lui. Elle lit les bons de commande, les réceptions et le fichier fournisseurs dans votre système, puis y inscrit les factures approuvées par la fonction d’importation ou l’API qu’il offre déjà.</p>
+
+<p>Trois chemins sont possibles :</p>
+
+<ul>
+<li><strong>Activer ce que vous possédez déjà.</strong> Beaucoup d’ERP comprennent des modules de capture et de rapprochement de factures qui n’ont jamais été configurés. Vérifiez cela en premier.</li>
+<li><strong>Acheter un produit d’automatisation des comptes fournisseurs.</strong> Un bon choix quand votre processus est standard et que le produit se connecte proprement à votre grand livre.</li>
+<li><strong>Bâtir un flux de travail interne ciblé.</strong> Le bon choix quand vos approbations, votre répartition des coûts ou votre réception n’entrent pas dans un produit standard, ou quand la tarification par utilisateur rend coûteux l’accès de chaque approbateur.</li>
+</ul>
+
+<h2>Par où commencer et quoi mesurer ?</h2>
+
+<p>Commencez petit et mesurez avant de bâtir. Une séquence qui fonctionne :</p>
+
+<ol>
+<li><strong>Établissez un mois de référence.</strong> Comptez les factures, la part qui a un bon de commande, les jours entre la réception et l’approbation, et les erreurs connues (doublons, frais de retard, trop-payés).</li>
+<li><strong>Nettoyez le fichier fournisseurs.</strong> Éliminez les doublons et confirmez les coordonnées bancaires. Le rapprochement et les contrôles antifraude en dépendent.</li>
+<li><strong>Faites un pilote avec vos plus gros fournisseurs.</strong> Un petit nombre de fournisseurs envoie habituellement la majeure partie du volume, et leurs factures ont des bons de commande.</li>
+<li><strong>Roulez en parallèle.</strong> Pendant quelques semaines, comparez ce que l’automatisation a extrait et rapproché avec ce que vos commis ont saisi. Corrigez les règles avant de vous y fier.</li>
+<li><strong>Étendez.</strong> Ajoutez les factures sans bon de commande, puis les plus petits fournisseurs.</li>
+</ol>
+
+<p>Suivez quatre mesures dès la première semaine : la part des factures qui passent sans intervention, l’exactitude de l’extraction champ par champ, les jours entre la réception et l’approbation, et le nombre d’exceptions par raison. La dernière vous montre où le processus en amont doit être corrigé, ce qui vaut souvent plus que l’automatisation elle-même.</p>
+
+<h2>Comment Sorell peut-elle aider ?</h2>
+
+<p>Nous cartographions votre processus de comptes fournisseurs avec votre contrôleur, nous vous disons quand un module que vous possédez déjà ou un produit standard est la meilleure réponse, et nous bâtissons le flux de travail quand ce n’est pas le cas : capture, extraction, rapprochement, approbations et file d’exceptions reliés au grand livre que vous gardez. Vous fixez les tolérances et les limites d’approbation; des personnes libèrent chaque paiement. Notre article sur <a href="../que-fait-un-partenaire-de-mise-en-oeuvre-de-lia/">ce que fait un partenaire de mise en œuvre de l’IA</a> décrit le déroulement de ces projets.</p>
