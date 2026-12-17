@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [What does good AI training for non-technical employees look like?](https://sorellpartners.com/insights/ai-training-for-non-technical-employees/): A practical guide for CEOs and HR leads: how to train non-technical staff on AI with their own work, approved tools, clear data rules and adoption you can measure.
 - [How can a mid-sized company automate invoice processing and matching?](https://sorellpartners.com/insights/automate-invoice-processing-three-way-matching/): A practical guide for CFOs and controllers: which accounts payable steps to automate, how three-way matching works, and which controls must stay with people.
 - [What does an AI implementation partner actually do for a mid-sized company?](https://sorellpartners.com/insights/what-does-an-ai-implementation-partner-do/): What an AI implementation partner delivers, how it differs from a strategy consultant or software vendor, and what to put in the contract before you sign.
 - [Can your employees use ChatGPT under Quebec Law 25?](https://sorellpartners.com/insights/can-employees-use-chatgpt-under-quebec-law-25/): Yes, with conditions. What Law 25 requires when staff put personal information into AI tools, which plans fit, and what a 30 to 300 person company should do first.
@@ -26,6 +27,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Former des employés non techniques à l’IA : qu’est-ce qui fonctionne ?](https://sorellpartners.com/fr/insights/formation-ia-employes-non-techniques/): Guide pour PDG et responsables RH : former le personnel à l’IA sur son propre travail, avec des outils approuvés, des règles claires et une adoption mesurable.
 - [Comment automatiser le traitement des factures fournisseurs ?](https://sorellpartners.com/fr/insights/automatiser-traitement-factures-rapprochement-trois-facteurs/): Guide pratique pour les chefs des finances et contrôleurs : quelles étapes automatiser, comment fonctionne le rapprochement à trois facteurs et quels contrôles garder.
 - [Que fait un partenaire de mise en œuvre de l’IA pour une entreprise ?](https://sorellpartners.com/fr/insights/que-fait-un-partenaire-de-mise-en-oeuvre-de-lia/): Ce que livre un partenaire de mise en œuvre de l’IA, en quoi il diffère d’un consultant ou d’un éditeur de logiciels et quoi exiger au contrat avant de signer.
 - [Vos employés peuvent-ils utiliser ChatGPT sous la Loi 25 ?](https://sorellpartners.com/fr/insights/employes-chatgpt-loi-25-quebec/): Oui, sous conditions. Ce que la Loi 25 exige quand vos employés entrent des renseignements personnels dans l’IA, quels forfaits conviennent et par où commencer.
@@ -39,6 +41,123 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## What does good AI training for non-technical employees look like?
+
+URL: https://sorellpartners.com/insights/ai-training-for-non-technical-employees/
+Published: 2026-12-17  Updated: 2026-12-17
+
+Short answer:
+- Good AI training is built around each team's real tasks, not a generic tour of features. People practice on the work they will do on Monday.
+- Train on the approved business tool only, and teach the data rules in the same session: what may go in, what never goes in, and where to ask.
+- Teach verification as a core skill. Employees should check facts, figures and names before anything leaves the building.
+- Measure adoption after training: who uses the tool, for which tasks, and how much time it saves. Follow up with short refreshers, not one big course.
+
+Good AI training for non-technical employees is hands-on, built around each team's own tasks, and done in the business tool the company has approved. It teaches the data rules in the same session, makes checking the output a core skill, and is followed by short refreshers. Success is measured by what people do afterwards: regular use on real work and time saved, not course completion.
+
+This guide is for CEOs, COOs and HR leads at companies with 30 to 300 employees in Canada and the US. Many have bought licenses for ChatGPT or Microsoft Copilot, run a lunch-and-learn, and then watched usage fade. The problem is rarely the tool. It is usually the training: too generic, too abstract and disconnected from the work people do every day.
+
+### Why does most AI training fail to change how people work?
+
+Most first attempts at AI training share the same pattern. A presenter shows impressive demos on invented examples. Employees nod, go back to their desks, and face a blank prompt box with no idea how it applies to a supplier dispute, a quote, a month-end schedule or a pile of job applications. A few enthusiasts keep going. Everyone else stops within weeks.
+
+Three gaps explain most of it:
+
+- No connection to real tasks. People learn a tool when it removes a chore they recognize. Demos on someone else's work do not transfer.
+
+- No clear rules. When employees do not know what they are allowed to paste in, the careful ones avoid the tool and the careless ones take risks.
+
+- No follow-up. A one-time session cannot answer the questions that only appear after a week of real use.
+
+### What should AI training for non-technical staff actually cover?
+
+A useful program fits on one page. For each team, it covers five things.
+
+- Their own top tasks. Before the session, ask each team for the repetitive work that eats their week: drafting replies, summarizing long documents, preparing reports, comparing quotes, writing job descriptions, cleaning up meeting notes. The session is built around these.
+
+- A few plain habits for asking. Say who the result is for, give the context and an example, ask for a specific format, then push back on the first draft. This is all most staff need instead of a course on "prompt engineering".
+
+- Checking the output. AI tools can produce confident, wrong answers. Employees should verify names, figures, dates, legal or technical statements and anything that goes to a customer.
+
+- The data rules. What may go into the approved tool, what never goes in without approval, and whom to ask.
+
+- Where to get help. A named champion in the team and a place to share examples that worked.
+
+### Why train on the approved business tool rather than any AI tool?
+
+Training is where habits form, so it should happen in the tool you want people to keep using, under your company's account. The business versions of the main assistants come with data terms and admin controls that personal accounts do not. OpenAI states for its business products that "by default, we do not use your business data for training our models". Microsoft states for Microsoft 365 Copilot that prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Read the current terms of whichever product you license; they change, and they differ between plans.
+
+Training on the approved tool has a second benefit: it gives employees who were quietly using personal accounts a better alternative instead of a ban. If you are still choosing a tool, settle that decision first, then train. Our guide on whether employees can use ChatGPT at work covers how personal and business plans differ.
+
+### Which data rules should every employee leave the session knowing?
+
+Keep the rules short enough to remember. A simple three-level version works for most mid-sized companies:
+
+ | | Level | Examples | Rule
+
+ | Fine to use | Public information, your own drafts, general questions, internal documents with no personal or confidential content | Use the approved tool freely
+
+ | Ask first | Internal financials, contracts, pricing, supplier terms, employee information | Only in the approved tool, and only for an approved use
+
+ | Never | Passwords, payment card data, health information, customer personal information outside an approved workflow | Do not paste it into any AI tool
+
+Regulators expect organizations to make deliberate choices here. The Office of the Privacy Commissioner of Canada says organizations using generative AI should "only use generative AI tools that respect privacy laws and best practices". US companies face similar expectations under state privacy laws such as the CCPA, and companies with European customers or staff under GDPR. This is practical guidance, not legal advice: confirm the rules that apply to your sector with counsel.
+
+### How should the training sessions be structured?
+
+A format that works for non-technical teams:
+
+- Small groups by team. Finance with finance, sales with sales. The examples stay relevant and people are more willing to ask basic questions.
+
+- Bring real work. Each participant brings one task they did last week. They redo it with the tool during the session, and compare the result with what they sent.
+
+- Show failure on purpose. Ask the tool a question it gets wrong, so people see what a confident mistake looks like and practice catching it.
+
+- Leave with a starter kit. A handful of saved prompts for the team's most common tasks, the one-page data rules and the champion's name.
+
+- Follow up. Short check-ins over the next weeks where people share what worked, what did not and what they would like the tool to do next.
+
+Managers should attend their own team's session. When a manager uses the tool openly, people stop treating it as cheating.
+
+### How do you measure whether AI training worked?
+
+Attendance and satisfaction scores tell you little. Measure behaviour:
+
+- Active use. Most business tools have usage reports. In Microsoft 365, the Copilot usage report shows enabled users and active users; Microsoft defines "active users" as the enabled users in your organization who tried a Copilot feature in the period. Watch the trend by team, not just the total.
+
+- Tasks, not logins. Ask each team which tasks they now do with AI. A list of real use cases is a better signal than a usage chart.
+
+- Time on a few common tasks. Time two or three recurring tasks before training and again a month later. For example, a hypothetical 120-person distributor could time how long its customer service team takes to draft a reply to a delayed-order complaint.
+
+- Quality and incidents. Track errors caught in review and any data rule breaches. Both should be discussed openly, not punished by default.
+
+When usage drops in one team, go back and look at its tasks. It usually means the training did not connect to the work, or that the work needs a workflow rather than a chat window.
+
+### When is training not enough?
+
+Training makes individuals faster. It does not change a process that runs across several people and systems. When the same task is done hundreds of times a month, such as entering invoices, routing requests or re-keying orders from emails, a chat assistant helps less than an automated workflow with checks and an exception queue. Our article on automating invoice processing shows what that looks like for accounts payable. Good training is often how you find these candidates: employees who use AI daily are the first to spot the work that should be automated outright.
+
+### How does Sorell help?
+
+We run hands-on AI training for non-technical teams on the tools you have approved, built around each team's real tasks, with one-page data rules and a starter kit of prompts. We follow up over the next weeks, measure adoption with you, and point out the processes where automation or a custom internal app would save more than training alone.
+
+FAQ:
+Q: How long should AI training for employees take?
+A: Short and repeated beats long and once. A practical pattern is a hands-on working session for each team on its own tasks, followed by short follow-ups over the next weeks where people bring real examples, share what worked and fix what did not. A single long lecture tends to be forgotten before anyone uses the tool on real work.
+Q: Should we train employees on ChatGPT or Microsoft Copilot?
+A: Train on the tool your company has actually approved and licensed, in its business version, so employees practice in the same place where your data terms and admin controls apply. The skills transfer between tools: writing a clear request, giving context, checking the answer and protecting confidential data. Training on a personal account teaches the wrong habits.
+Q: What data rules should AI training cover?
+A: Employees should leave the session knowing three things: which tool is approved, what kind of information may go into it, and what never goes in without approval, such as customer personal information, health or financial details, passwords and confidential contracts. Give them a one-page summary and a named person to ask when a case is unclear.
+Q: How do you measure whether AI training worked?
+A: Look at behaviour, not attendance. Track how many licensed employees actually use the approved tool each week, which tasks they use it for, and the time saved on a few common tasks measured before and after. Ask managers for examples of real work done with AI. If usage drops after a few weeks, the training did not connect to daily work.
+Q: Do non-technical employees need to learn prompt engineering?
+A: Not as a separate discipline. Non-technical staff need a few plain habits: say who the answer is for, give the relevant context and examples, ask for a specific format, and then question and correct the first draft. These habits are best learned on the employee's own documents and emails, where the quality of the result is easy to judge.
+
+Sources:
+- Principles for responsible, trustworthy and privacy-protective generative AI technologies: https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/
+- Enterprise privacy at OpenAI: https://openai.com/enterprise-privacy/
+- Data, privacy, and security for Microsoft 365 Copilot: https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy
+- Microsoft 365 Copilot usage report: https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage
 
 ## How can a mid-sized company automate invoice processing and matching?
 

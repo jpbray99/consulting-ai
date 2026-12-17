@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [What does good AI training for non-technical employees look like?](https://sorellpartners.com/insights/ai-training-for-non-technical-employees/): A practical guide for CEOs and HR leads: how to train non-technical staff on AI with their own work, approved tools, clear data rules and adoption you can measure.
 - [How can a mid-sized company automate invoice processing and matching?](https://sorellpartners.com/insights/automate-invoice-processing-three-way-matching/): A practical guide for CFOs and controllers: which accounts payable steps to automate, how three-way matching works, and which controls must stay with people.
 - [What does an AI implementation partner actually do for a mid-sized company?](https://sorellpartners.com/insights/what-does-an-ai-implementation-partner-do/): What an AI implementation partner delivers, how it differs from a strategy consultant or software vendor, and what to put in the contract before you sign.
 - [Can your employees use ChatGPT under Quebec Law 25?](https://sorellpartners.com/insights/can-employees-use-chatgpt-under-quebec-law-25/): Yes, with conditions. What Law 25 requires when staff put personal information into AI tools, which plans fit, and what a 30 to 300 person company should do first.
@@ -26,6 +27,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Former des employés non techniques à l’IA : qu’est-ce qui fonctionne ?](https://sorellpartners.com/fr/insights/formation-ia-employes-non-techniques/): Guide pour PDG et responsables RH : former le personnel à l’IA sur son propre travail, avec des outils approuvés, des règles claires et une adoption mesurable.
 - [Comment automatiser le traitement des factures fournisseurs ?](https://sorellpartners.com/fr/insights/automatiser-traitement-factures-rapprochement-trois-facteurs/): Guide pratique pour les chefs des finances et contrôleurs : quelles étapes automatiser, comment fonctionne le rapprochement à trois facteurs et quels contrôles garder.
 - [Que fait un partenaire de mise en œuvre de l’IA pour une entreprise ?](https://sorellpartners.com/fr/insights/que-fait-un-partenaire-de-mise-en-oeuvre-de-lia/): Ce que livre un partenaire de mise en œuvre de l’IA, en quoi il diffère d’un consultant ou d’un éditeur de logiciels et quoi exiger au contrat avant de signer.
 - [Vos employés peuvent-ils utiliser ChatGPT sous la Loi 25 ?](https://sorellpartners.com/fr/insights/employes-chatgpt-loi-25-quebec/): Oui, sous conditions. Ce que la Loi 25 exige quand vos employés entrent des renseignements personnels dans l’IA, quels forfaits conviennent et par où commencer.

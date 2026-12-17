@@ -1,0 +1,142 @@
+{
+  "status": "published",
+  "date_published": "2026-12-17",
+  "date_modified": "2026-12-17",
+  "topic": {
+    "en": "AI training",
+    "fr": "Formation en IA"
+  },
+  "keywords": {
+    "en": [
+      "AI training for employees",
+      "generative AI training",
+      "ChatGPT training for staff",
+      "AI adoption",
+      "AI upskilling non-technical teams"
+    ],
+    "fr": [
+      "formation en IA pour les employés",
+      "formation à l'IA générative",
+      "formation ChatGPT",
+      "adoption de l'IA",
+      "montée en compétences en IA"
+    ]
+  },
+  "en": {
+    "slug": "ai-training-for-non-technical-employees",
+    "title": "What does good AI training for non-technical employees look like?",
+    "description": "A practical guide for CEOs and HR leads: how to train non-technical staff on AI with their own work, approved tools, clear data rules and adoption you can measure.",
+    "tldr": [
+      "Good AI training is built around each team's real tasks, not a generic tour of features. People practice on the work they will do on Monday.",
+      "Train on the approved business tool only, and teach the data rules in the same session: what may go in, what never goes in, and where to ask.",
+      "Teach verification as a core skill. Employees should check facts, figures and names before anything leaves the building.",
+      "Measure adoption after training: who uses the tool, for which tasks, and how much time it saves. Follow up with short refreshers, not one big course."
+    ],
+    "faq": [
+      {
+        "q": "How long should AI training for employees take?",
+        "a": "Short and repeated beats long and once. A practical pattern is a hands-on working session for each team on its own tasks, followed by short follow-ups over the next weeks where people bring real examples, share what worked and fix what did not. A single long lecture tends to be forgotten before anyone uses the tool on real work."
+      },
+      {
+        "q": "Should we train employees on ChatGPT or Microsoft Copilot?",
+        "a": "Train on the tool your company has actually approved and licensed, in its business version, so employees practice in the same place where your data terms and admin controls apply. The skills transfer between tools: writing a clear request, giving context, checking the answer and protecting confidential data. Training on a personal account teaches the wrong habits."
+      },
+      {
+        "q": "What data rules should AI training cover?",
+        "a": "Employees should leave the session knowing three things: which tool is approved, what kind of information may go into it, and what never goes in without approval, such as customer personal information, health or financial details, passwords and confidential contracts. Give them a one-page summary and a named person to ask when a case is unclear."
+      },
+      {
+        "q": "How do you measure whether AI training worked?",
+        "a": "Look at behaviour, not attendance. Track how many licensed employees actually use the approved tool each week, which tasks they use it for, and the time saved on a few common tasks measured before and after. Ask managers for examples of real work done with AI. If usage drops after a few weeks, the training did not connect to daily work."
+      },
+      {
+        "q": "Do non-technical employees need to learn prompt engineering?",
+        "a": "Not as a separate discipline. Non-technical staff need a few plain habits: say who the answer is for, give the relevant context and examples, ask for a specific format, and then question and correct the first draft. These habits are best learned on the employee's own documents and emails, where the quality of the result is easy to judge."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "formation-ia-employes-non-techniques",
+    "title": "Former des employés non techniques à l’IA : qu’est-ce qui fonctionne ?",
+    "description": "Guide pour PDG et responsables RH : former le personnel à l’IA sur son propre travail, avec des outils approuvés, des règles claires et une adoption mesurable.",
+    "tldr": [
+      "Une bonne formation en IA part des vraies tâches de chaque équipe, pas d’un survol général des fonctions. Les gens s’exercent sur le travail qu’ils feront lundi.",
+      "Formez uniquement sur l’outil d’entreprise approuvé et enseignez les règles sur les données dans la même séance : ce qui peut y entrer, ce qui n’y entre jamais et à qui poser la question.",
+      "Enseignez la vérification comme une compétence de base. Les employés vérifient les faits, les chiffres et les noms avant que quoi que ce soit sorte de l’entreprise.",
+      "Mesurez l’adoption après la formation : qui utilise l’outil, pour quelles tâches et combien de temps il fait gagner. Prévoyez de courts rappels plutôt qu’un seul gros cours."
+    ],
+    "faq": [
+      {
+        "q": "Combien de temps devrait durer une formation en IA pour les employés ?",
+        "a": "Court et répété vaut mieux que long et unique. Une approche pratique consiste à tenir une séance de travail concrète pour chaque équipe, sur ses propres tâches, puis de courts suivis dans les semaines suivantes où chacun apporte de vrais exemples, partage ce qui a fonctionné et corrige ce qui n’a pas marché. Un long exposé unique est souvent oublié avant que quiconque utilise l’outil sur du vrai travail."
+      },
+      {
+        "q": "Faut-il former les employés sur ChatGPT ou sur Microsoft Copilot ?",
+        "a": "Formez-les sur l’outil que votre entreprise a réellement approuvé et sous licence, dans sa version entreprise, pour qu’ils s’exercent là où s’appliquent vos conditions d’utilisation des données et vos contrôles d’administration. Les compétences se transfèrent d’un outil à l’autre : formuler une demande claire, donner du contexte, vérifier la réponse et protéger les renseignements confidentiels. Former sur un compte personnel enseigne les mauvaises habitudes."
+      },
+      {
+        "q": "Quelles règles sur les données une formation en IA doit-elle couvrir ?",
+        "a": "Les employés devraient repartir en sachant trois choses : quel outil est approuvé, quel type d’information peut y entrer et ce qui n’y entre jamais sans autorisation, comme les renseignements personnels des clients, les données de santé ou financières, les mots de passe et les contrats confidentiels. Remettez-leur un résumé d’une page et le nom d’une personne à qui s’adresser quand un cas n’est pas clair."
+      },
+      {
+        "q": "Comment savoir si la formation en IA a fonctionné ?",
+        "a": "Regardez les comportements, pas la présence. Suivez combien d’employés titulaires d’une licence utilisent vraiment l’outil approuvé chaque semaine, pour quelles tâches, et le temps gagné sur quelques tâches courantes mesurées avant et après. Demandez aux gestionnaires des exemples de vrai travail fait avec l’IA. Si l’utilisation baisse après quelques semaines, la formation n’a pas rejoint le travail quotidien."
+      },
+      {
+        "q": "Les employés non techniques doivent-ils apprendre l’ingénierie des requêtes ?",
+        "a": "Pas comme une discipline à part. Le personnel non technique a besoin de quelques habitudes simples : préciser à qui s’adresse la réponse, fournir le contexte et des exemples, demander un format précis, puis questionner et corriger la première version. Ces habitudes s’apprennent mieux sur les propres documents et courriels de l’employé, où la qualité du résultat est facile à juger."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "both",
+      "title": "Principles for responsible, trustworthy and privacy-protective generative AI technologies",
+      "publisher": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/",
+      "quote": "Only use generative AI tools that respect privacy laws and best practices"
+    },
+    {
+      "lang": "en",
+      "title": "Enterprise privacy at OpenAI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/enterprise-privacy/",
+      "quote": "By default, we do not use your business data for training our models"
+    },
+    {
+      "lang": "fr",
+      "title": "Confidentialité pour les entreprises chez OpenAI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/fr-FR/enterprise-privacy/",
+      "quote": "Par défaut, nous n’entraînons pas nos modèles sur vos données"
+    },
+    {
+      "lang": "en",
+      "title": "Data, privacy, and security for Microsoft 365 Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "quote": "Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs"
+    },
+    {
+      "lang": "fr",
+      "title": "Données, confidentialité et sécurité pour Microsoft 365 Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/fr-ca/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "quote": "Les requêtes, les réponses et les données accessibles via Microsoft Graph ne sont pas utilisées pour former les LLM de base"
+    },
+    {
+      "lang": "en",
+      "title": "Microsoft 365 Copilot usage report",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage",
+      "quote": "Active Users shows the total number of enabled users in your organization"
+    },
+    {
+      "lang": "fr",
+      "title": "Rapport d’utilisation de Microsoft 365 Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/fr-ca/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage",
+      "quote": "Le taux d’utilisateurs actifs affiche le nombre d’utilisateurs actifs dans votre organisation divisé par le nombre d’utilisateurs activés"
+    }
+  ]
+}
