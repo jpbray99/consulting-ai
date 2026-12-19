@@ -21,7 +21,7 @@ Format: `- [ ] <article-id> | <buyer question> | <reader> | <angle / must cover>
 - [x] 2026-12-15 ai-implementation-partner-what-they-do | What does an AI implementation partner actually do for a mid-sized company? | CEO, COO | published
 - [x] 2026-12-16 automate-accounts-payable-invoices | How can a mid-sized company automate invoice processing and three-way matching? | CFO, controller | AP steps, exceptions only, approval routing, audit trail, ERP fit
 - [x] 2026-12-17 ai-training-for-employees-what-works | What does good AI training for non-technical employees look like? | CEO, HR lead | hands-on with own work, approved tools, data rules, measuring adoption
-- [ ] replace-spreadsheets-internal-app | When should a company replace a critical spreadsheet with an internal app? | COO, CFO | signs, risks of spreadsheet processes, what the app adds
+- [~] replace-spreadsheets-internal-app | When should a company replace a critical spreadsheet with an internal app? | COO, CFO | signs, risks of spreadsheet processes, what the app adds
 - [ ] distribution-order-entry-automation | How can a distributor automate order entry from emails and PDFs? | COO, sales ops | email and PDF parsing, ERP push, exception queue, accuracy checks
 - [ ] choose-first-ai-project | How do you choose your first AI project? | CEO | frequency x time x error cost, owner, measurable, small scope
 - [ ] chatgpt-business-vs-copilot | ChatGPT Business or Microsoft 365 Copilot: which should a mid-sized company roll out? | CEO, IT lead | data terms, M365 integration, admin controls, official pricing pages

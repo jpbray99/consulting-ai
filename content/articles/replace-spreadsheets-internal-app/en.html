@@ -1,0 +1,99 @@
+<p class="answer">Replace a critical spreadsheet with an internal app when several people edit it, a mistake in it would cost you money or a client, and the process around it is stable. Keep the spreadsheet when one person uses it for analysis, the logic still changes every week, or a shared file with locked cells and a change history already solves the problem.</p>
+
+<p>This guide is for COOs and CFOs at companies with 30 to 300 employees. Most of them run at least one process on a file that began as a quick fix: the job schedule, the pricing sheet, the commission calculation, the purchase log. It covers how to tell which files have become a risk, what to try first, and how to move without breaking the operation.</p>
+
+<h2>Which spreadsheets are actually critical?</h2>
+
+<p>Most spreadsheets are fine. A budget model, a one-time analysis or a personal checklist belongs in a spreadsheet, because the freedom to change anything is the point. A spreadsheet becomes critical when the company would stop, misbill or miss a commitment without it.</p>
+
+<p>A simple test: if this file disappeared on Monday morning, who would call you, and how soon? If the answer is a customer, a supplier or the payroll team before noon, you are not looking at a spreadsheet any more. You are looking at a business system that nobody designed.</p>
+
+<h2>What are the signs a spreadsheet has outgrown its job?</h2>
+
+<p>Look for these signs on each critical file:</p>
+
+<ul>
+<li><strong>Several people edit it.</strong> They wait for each other, overwrite each other, or keep private copies that drift apart.</li>
+<li><strong>One person understands it.</strong> The formulas, the hidden tabs and the macro all live in one employee's head.</li>
+<li><strong>It is fed by hand.</strong> Someone copies data out of your ERP, accounting software or email, then types the results back in.</li>
+<li><strong>It carries approvals.</strong> A cell colour or a set of initials stands for "approved", and nobody can prove who set it.</li>
+<li><strong>It holds data not everyone should see.</strong> Salaries, margins or customer details share a file with information the whole team needs.</li>
+<li><strong>There are several versions.</strong> Meetings start with a discussion of whose numbers are right.</li>
+<li><strong>It is slow or close to its limits.</strong> People delete history to keep the file usable.</li>
+</ul>
+
+<p>One sign is a reason to tidy up the file. Three or more on a process that touches revenue, cash or customers is a reason to plan its replacement.</p>
+
+<h2>How risky is it to run a process on a spreadsheet?</h2>
+
+<p>Errors are normal, not exceptional. Researcher Raymond Panko, who reviewed the field, summarized fifteen years of studies by saying that <a href="https://arxiv.org/abs/0802.3457">spreadsheet errors are both common and non-trivial</a>. The same summary found that only one technique, cell-by-cell inspection, had been shown to be effective at the time. Few operations teams have time to do that.</p>
+
+<p>Spreadsheets also tend to fail silently. The best-known example is public: in 2020, <a href="https://www.bbc.com/news/technology-54423988">nearly 16,000 coronavirus cases went unreported in England</a> because results were loaded into an old Excel file format that held only about 65,000 rows per template. When a template was full, further cases were simply left off. The modern format holds <a href="https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3">1,048,576 rows per worksheet</a>, so you are unlikely to hit that exact limit. The lesson is that nothing in the process noticed the missing records.</p>
+
+<p>Access control is the other weak point. Many teams lock cells with a sheet password and consider the file protected. Microsoft says plainly that <a href="https://support.microsoft.com/en-us/office/protection-and-security-in-excel-be0b34db-8cb6-44dd-a673-0b3e3475ac2d">worksheet level protection is not intended as a security feature</a>. It prevents accidental edits. It does not keep salary or margin data away from someone who can open the file.</p>
+
+<h2>Can you fix the spreadsheet instead?</h2>
+
+<p>Often, yes, and you should try that first because it costs almost nothing. Modern Excel does more than many teams realize:</p>
+
+<ul>
+<li><strong>Keep one shared file.</strong> Store it in SharePoint or OneDrive, have everyone work in that copy, and stop emailing attachments.</li>
+<li><strong>Use the change history.</strong> Show Changes tells you <a href="https://support.microsoft.com/en-us/office/show-changes-that-were-made-in-a-workbook-978ceea7-bbf6-4337-bca7-22e7cc9892e8">who changed a workbook, what they changed, and when</a>, for the past 365 days.</li>
+<li><strong>Restrict what can be typed.</strong> Data validation can <a href="https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249">limit a cell to a list, a date or a whole number</a>.</li>
+<li><strong>Separate inputs from formulas.</strong> Put inputs on one tab, calculations on another, and lock the second.</li>
+<li><strong>Name an owner and a backup.</strong> Have the backup run the process alone once, with the owner out of the room.</li>
+</ul>
+
+<p>If the file is calm after a month of this, leave it alone. If people still keep side copies, retype data or ask who approved what, the problem is no longer the file. You need a system.</p>
+
+<h2>What does an internal app add that a spreadsheet cannot?</h2>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Need</th><th>Well-run spreadsheet</th><th>Internal app</th></tr></thead>
+<tbody>
+<tr><td>Data entry</td><td>Validation rules that a paste can overwrite</td><td>Required fields and checks on every record</td></tr>
+<tr><td>Who sees what</td><td>Mostly the whole file or nothing</td><td>Access by role, down to the record or field</td></tr>
+<tr><td>Approvals</td><td>A colour, a comment or an email</td><td>A named person, a date and a status that cannot be skipped</td></tr>
+<tr><td>History</td><td>Change list with a time limit</td><td>A permanent log, kept as long as you decide</td></tr>
+<tr><td>Other systems</td><td>Exports and copy-paste</td><td>Reads from and writes to your ERP or accounting software</td></tr>
+<tr><td>Follow-up</td><td>Someone remembers to look</td><td>Reminders, alerts and an exception list</td></tr>
+<tr><td>Changing the logic</td><td>Anyone, at any time, without testing</td><td>Deliberate changes, tested before release</td></tr>
+<tr><td>One-off analysis</td><td>Excellent</td><td>Poor: export to a spreadsheet instead</td></tr>
+</tbody>
+</table></div>
+
+<p>The record of who did what matters most in finance. For US public companies, the rules on internal control refer to <a href="https://www.law.cornell.edu/cfr/text/17/240.13a-15">records that in reasonable detail accurately and fairly reflect</a> transactions. Private companies are not bound by that rule, but lenders, auditors and buyers ask questions in the same spirit. "It was in the spreadsheet" is a weak answer.</p>
+
+<h2>How do you decide which spreadsheet to replace first?</h2>
+
+<p>List your critical files and score each from 1 to 3 on four questions:</p>
+
+<ol>
+<li><strong>Cost of an error.</strong> Would a wrong cell mean an annoyance, a rework or a lost customer?</li>
+<li><strong>People involved.</strong> Is it one person, one team or several departments?</li>
+<li><strong>Manual hours.</strong> How much time goes each week into copying, checking and chasing?</li>
+<li><strong>Stability.</strong> Has the process stayed broadly the same for the past year? Stable scores high.</li>
+</ol>
+
+<p>Start with the highest total, with one exception: if stability scores 1, settle the process before you build anything. An app that encodes a moving process gets rebuilt twice.</p>
+
+<p>For example, a hypothetical 90-person manufacturer might compare three files. The production schedule is edited by four people all day, is retyped from the ERP, and causes late shipments when it is wrong. The commission sheet is sensitive but used once a month by one person. The marketing calendar is messy but harmless. The schedule goes first, the commission sheet gets a cleanup and tighter file access, and the calendar stays where it is.</p>
+
+<p>Before you build, check whether software you already pay for has a module that does the job. Our guide on <a href="../custom-internal-app-vs-saas-subscription/">when a custom app beats another SaaS subscription</a> covers that decision.</p>
+
+<h2>How do you move off the spreadsheet without breaking the operation?</h2>
+
+<ol>
+<li><strong>Write down the rules.</strong> Go through the file with its owner and list every input, formula, exception and unwritten habit. This step usually finds rules nobody else knew about.</li>
+<li><strong>Clean the data.</strong> Remove duplicates, fix names and codes, and decide how much history to bring over.</li>
+<li><strong>Build the smallest useful version.</strong> Cover the main path and the common exceptions. Leave the rare cases for a person to handle.</li>
+<li><strong>Run both in parallel.</strong> Process the same real work in the app and the spreadsheet for a full cycle, such as a month-end, and explain every difference.</li>
+<li><strong>Switch, then lock the old file.</strong> Make it read-only on a set date. If the old spreadsheet stays editable, people will keep using it.</li>
+<li><strong>Keep an export button.</strong> Finance will still want to analyze the data in Excel, and they should. The app holds the record and the spreadsheet does the analysis.</li>
+</ol>
+
+<p>The same discipline applies when the spreadsheet is part of a larger paper process, as in our guide to <a href="../automate-invoice-processing-three-way-matching/">automating invoice processing and three-way matching</a>.</p>
+
+<h2>How does Sorell help?</h2>
+
+<p>We review your critical spreadsheets with the people who use them, tell you which ones to leave alone, and replace the risky ones with focused internal apps connected to the systems you keep. If a tidier file is enough, we say so.</p>

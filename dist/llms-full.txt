@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [When should a company replace a critical spreadsheet with an internal app?](https://sorellpartners.com/insights/replace-critical-spreadsheet-with-internal-app/): How to tell when a spreadsheet has become a business risk, what to fix in Excel first, what an internal app adds, and how to switch without disruption.
 - [What does good AI training for non-technical employees look like?](https://sorellpartners.com/insights/ai-training-for-non-technical-employees/): A practical guide for CEOs and HR leads: how to train non-technical staff on AI with their own work, approved tools, clear data rules and adoption you can measure.
 - [How can a mid-sized company automate invoice processing and matching?](https://sorellpartners.com/insights/automate-invoice-processing-three-way-matching/): A practical guide for CFOs and controllers: which accounts payable steps to automate, how three-way matching works, and which controls must stay with people.
 - [What does an AI implementation partner actually do for a mid-sized company?](https://sorellpartners.com/insights/what-does-an-ai-implementation-partner-do/): What an AI implementation partner delivers, how it differs from a strategy consultant or software vendor, and what to put in the contract before you sign.
@@ -27,6 +28,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Quand remplacer un chiffrier critique par une application interne ?](https://sorellpartners.com/fr/insights/remplacer-chiffrier-critique-application-interne/): Comment savoir qu’un chiffrier est devenu un risque, quoi corriger d’abord dans Excel, ce qu’ajoute une application interne et comment faire la transition.
 - [Former des employés non techniques à l’IA : qu’est-ce qui fonctionne ?](https://sorellpartners.com/fr/insights/formation-ia-employes-non-techniques/): Guide pour PDG et responsables RH : former le personnel à l’IA sur son propre travail, avec des outils approuvés, des règles claires et une adoption mesurable.
 - [Comment automatiser le traitement des factures fournisseurs ?](https://sorellpartners.com/fr/insights/automatiser-traitement-factures-rapprochement-trois-facteurs/): Guide pratique pour les chefs des finances et contrôleurs : quelles étapes automatiser, comment fonctionne le rapprochement à trois facteurs et quels contrôles garder.
 - [Que fait un partenaire de mise en œuvre de l’IA pour une entreprise ?](https://sorellpartners.com/fr/insights/que-fait-un-partenaire-de-mise-en-oeuvre-de-lia/): Ce que livre un partenaire de mise en œuvre de l’IA, en quoi il diffère d’un consultant ou d’un éditeur de logiciels et quoi exiger au contrat avant de signer.
@@ -41,6 +43,154 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## When should a company replace a critical spreadsheet with an internal app?
+
+URL: https://sorellpartners.com/insights/replace-critical-spreadsheet-with-internal-app/
+Published: 2026-12-19  Updated: 2026-12-19
+
+Short answer:
+- Replace a spreadsheet when several people edit it, an error would cost money or a client, and the process is stable.
+- Try the cheap fix first: one shared file, change history, validated inputs, locked formulas, a named owner and a backup.
+- An internal app adds what a file cannot enforce: access by role, real approvals, a permanent log and a live link to your other systems.
+- Run the app and the spreadsheet in parallel for one full cycle, explain every difference, then make the old file read-only.
+
+Replace a critical spreadsheet with an internal app when several people edit it, a mistake in it would cost you money or a client, and the process around it is stable. Keep the spreadsheet when one person uses it for analysis, the logic still changes every week, or a shared file with locked cells and a change history already solves the problem.
+
+This guide is for COOs and CFOs at companies with 30 to 300 employees. Most of them run at least one process on a file that began as a quick fix: the job schedule, the pricing sheet, the commission calculation, the purchase log. It covers how to tell which files have become a risk, what to try first, and how to move without breaking the operation.
+
+### Which spreadsheets are actually critical?
+
+Most spreadsheets are fine. A budget model, a one-time analysis or a personal checklist belongs in a spreadsheet, because the freedom to change anything is the point. A spreadsheet becomes critical when the company would stop, misbill or miss a commitment without it.
+
+A simple test: if this file disappeared on Monday morning, who would call you, and how soon? If the answer is a customer, a supplier or the payroll team before noon, you are not looking at a spreadsheet any more. You are looking at a business system that nobody designed.
+
+### What are the signs a spreadsheet has outgrown its job?
+
+Look for these signs on each critical file:
+
+- Several people edit it. They wait for each other, overwrite each other, or keep private copies that drift apart.
+
+- One person understands it. The formulas, the hidden tabs and the macro all live in one employee's head.
+
+- It is fed by hand. Someone copies data out of your ERP, accounting software or email, then types the results back in.
+
+- It carries approvals. A cell colour or a set of initials stands for "approved", and nobody can prove who set it.
+
+- It holds data not everyone should see. Salaries, margins or customer details share a file with information the whole team needs.
+
+- There are several versions. Meetings start with a discussion of whose numbers are right.
+
+- It is slow or close to its limits. People delete history to keep the file usable.
+
+One sign is a reason to tidy up the file. Three or more on a process that touches revenue, cash or customers is a reason to plan its replacement.
+
+### How risky is it to run a process on a spreadsheet?
+
+Errors are normal, not exceptional. Researcher Raymond Panko, who reviewed the field, summarized fifteen years of studies by saying that spreadsheet errors are both common and non-trivial. The same summary found that only one technique, cell-by-cell inspection, had been shown to be effective at the time. Few operations teams have time to do that.
+
+Spreadsheets also tend to fail silently. The best-known example is public: in 2020, nearly 16,000 coronavirus cases went unreported in England because results were loaded into an old Excel file format that held only about 65,000 rows per template. When a template was full, further cases were simply left off. The modern format holds 1,048,576 rows per worksheet, so you are unlikely to hit that exact limit. The lesson is that nothing in the process noticed the missing records.
+
+Access control is the other weak point. Many teams lock cells with a sheet password and consider the file protected. Microsoft says plainly that worksheet level protection is not intended as a security feature. It prevents accidental edits. It does not keep salary or margin data away from someone who can open the file.
+
+### Can you fix the spreadsheet instead?
+
+Often, yes, and you should try that first because it costs almost nothing. Modern Excel does more than many teams realize:
+
+- Keep one shared file. Store it in SharePoint or OneDrive, have everyone work in that copy, and stop emailing attachments.
+
+- Use the change history. Show Changes tells you who changed a workbook, what they changed, and when, for the past 365 days.
+
+- Restrict what can be typed. Data validation can limit a cell to a list, a date or a whole number.
+
+- Separate inputs from formulas. Put inputs on one tab, calculations on another, and lock the second.
+
+- Name an owner and a backup. Have the backup run the process alone once, with the owner out of the room.
+
+If the file is calm after a month of this, leave it alone. If people still keep side copies, retype data or ask who approved what, the problem is no longer the file. You need a system.
+
+### What does an internal app add that a spreadsheet cannot?
+
+ | | Need | Well-run spreadsheet | Internal app
+
+ | Data entry | Validation rules that a paste can overwrite | Required fields and checks on every record
+
+ | Who sees what | Mostly the whole file or nothing | Access by role, down to the record or field
+
+ | Approvals | A colour, a comment or an email | A named person, a date and a status that cannot be skipped
+
+ | History | Change list with a time limit | A permanent log, kept as long as you decide
+
+ | Other systems | Exports and copy-paste | Reads from and writes to your ERP or accounting software
+
+ | Follow-up | Someone remembers to look | Reminders, alerts and an exception list
+
+ | Changing the logic | Anyone, at any time, without testing | Deliberate changes, tested before release
+
+ | One-off analysis | Excellent | Poor: export to a spreadsheet instead
+
+The record of who did what matters most in finance. For US public companies, the rules on internal control refer to records that in reasonable detail accurately and fairly reflect transactions. Private companies are not bound by that rule, but lenders, auditors and buyers ask questions in the same spirit. "It was in the spreadsheet" is a weak answer.
+
+### How do you decide which spreadsheet to replace first?
+
+List your critical files and score each from 1 to 3 on four questions:
+
+- Cost of an error. Would a wrong cell mean an annoyance, a rework or a lost customer?
+
+- People involved. Is it one person, one team or several departments?
+
+- Manual hours. How much time goes each week into copying, checking and chasing?
+
+- Stability. Has the process stayed broadly the same for the past year? Stable scores high.
+
+Start with the highest total, with one exception: if stability scores 1, settle the process before you build anything. An app that encodes a moving process gets rebuilt twice.
+
+For example, a hypothetical 90-person manufacturer might compare three files. The production schedule is edited by four people all day, is retyped from the ERP, and causes late shipments when it is wrong. The commission sheet is sensitive but used once a month by one person. The marketing calendar is messy but harmless. The schedule goes first, the commission sheet gets a cleanup and tighter file access, and the calendar stays where it is.
+
+Before you build, check whether software you already pay for has a module that does the job. Our guide on when a custom app beats another SaaS subscription covers that decision.
+
+### How do you move off the spreadsheet without breaking the operation?
+
+- Write down the rules. Go through the file with its owner and list every input, formula, exception and unwritten habit. This step usually finds rules nobody else knew about.
+
+- Clean the data. Remove duplicates, fix names and codes, and decide how much history to bring over.
+
+- Build the smallest useful version. Cover the main path and the common exceptions. Leave the rare cases for a person to handle.
+
+- Run both in parallel. Process the same real work in the app and the spreadsheet for a full cycle, such as a month-end, and explain every difference.
+
+- Switch, then lock the old file. Make it read-only on a set date. If the old spreadsheet stays editable, people will keep using it.
+
+- Keep an export button. Finance will still want to analyze the data in Excel, and they should. The app holds the record and the spreadsheet does the analysis.
+
+The same discipline applies when the spreadsheet is part of a larger paper process, as in our guide to automating invoice processing and three-way matching.
+
+### How does Sorell help?
+
+We review your critical spreadsheets with the people who use them, tell you which ones to leave alone, and replace the risky ones with focused internal apps connected to the systems you keep. If a tidier file is enough, we say so.
+
+FAQ:
+Q: Is Excel bad for business processes?
+A: No. Excel is excellent for analysis, modelling and one-time work. It becomes a risk when it acts as the official record for a process that several people edit every day, because it does not enforce approvals, limit access by field or connect reliably to your other systems on its own.
+Q: How do I know if a spreadsheet is business critical?
+A: Ask what would happen if the file disappeared on Monday morning. If customers, suppliers or payroll would be affected within hours, it is critical. Other signs are that only one person understands it, that staff retype its data into other systems, and that people argue about which version is right.
+Q: Can password-protecting a sheet keep sensitive data safe?
+A: Not by itself. Microsoft states that worksheet protection is not intended as a security feature: it stops people from changing locked cells. To keep salaries or margins private, encrypt the file or restrict who can open it, or move the data to a system that controls access by role.
+Q: Should we replace the spreadsheet with off-the-shelf software or a custom app?
+A: Check software you already own first, then off-the-shelf products. Choose a custom internal app when the process is specific to how your company works and standard products would force new workarounds. For common needs such as payroll or the general ledger, buy rather than build.
+Q: Can people still use Excel after we move to an internal app?
+A: Yes, and they should for analysis. Give the app an export button so finance and operations can work with the data in Excel. The rule that matters is that corrections are made in the app, which holds the official record, and never in an exported copy.
+Q: What is the biggest mistake when replacing a spreadsheet?
+A: Leaving the old file editable. If both stay open, people drift back to the familiar one and you end up with two sets of numbers. Run both in parallel for one full cycle, explain the differences, then make the spreadsheet read-only on a date everyone knows in advance.
+
+Sources:
+- Spreadsheet Errors: What We Know. What We Think We Can Do: https://arxiv.org/abs/0802.3457
+- Excel: Why using Microsoft's tool caused Covid-19 results to be lost: https://www.bbc.com/news/technology-54423988
+- Excel specifications and limits: https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3
+- Protection and security in Excel: https://support.microsoft.com/en-us/office/protection-and-security-in-excel-be0b34db-8cb6-44dd-a673-0b3e3475ac2d
+- Show changes made in a workbook: https://support.microsoft.com/en-us/office/show-changes-that-were-made-in-a-workbook-978ceea7-bbf6-4337-bca7-22e7cc9892e8
+- Apply data validation to cells: https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249
+- 17 CFR 240.13a-15: Controls and procedures: https://www.law.cornell.edu/cfr/text/17/240.13a-15
 
 ## What does good AI training for non-technical employees look like?
 

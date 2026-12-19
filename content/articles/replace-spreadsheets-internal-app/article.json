@@ -1,0 +1,178 @@
+{
+  "status": "published",
+  "date_published": "2026-12-19",
+  "date_modified": "2026-12-19",
+  "topic": {
+    "en": "Custom internal apps",
+    "fr": "Applications internes sur mesure"
+  },
+  "keywords": {
+    "en": [
+      "replace spreadsheet with app",
+      "critical spreadsheet risk",
+      "internal app",
+      "spreadsheet errors",
+      "Excel process automation"
+    ],
+    "fr": [
+      "remplacer un chiffrier par une application",
+      "risque des chiffriers",
+      "application interne",
+      "erreurs de chiffrier",
+      "automatisation de processus Excel"
+    ]
+  },
+  "en": {
+    "slug": "replace-critical-spreadsheet-with-internal-app",
+    "title": "When should a company replace a critical spreadsheet with an internal app?",
+    "description": "How to tell when a spreadsheet has become a business risk, what to fix in Excel first, what an internal app adds, and how to switch without disruption.",
+    "tldr": [
+      "Replace a spreadsheet when several people edit it, an error would cost money or a client, and the process is stable.",
+      "Try the cheap fix first: one shared file, change history, validated inputs, locked formulas, a named owner and a backup.",
+      "An internal app adds what a file cannot enforce: access by role, real approvals, a permanent log and a live link to your other systems.",
+      "Run the app and the spreadsheet in parallel for one full cycle, explain every difference, then make the old file read-only."
+    ],
+    "faq": [
+      {
+        "q": "Is Excel bad for business processes?",
+        "a": "No. Excel is excellent for analysis, modelling and one-time work. It becomes a risk when it acts as the official record for a process that several people edit every day, because it does not enforce approvals, limit access by field or connect reliably to your other systems on its own."
+      },
+      {
+        "q": "How do I know if a spreadsheet is business critical?",
+        "a": "Ask what would happen if the file disappeared on Monday morning. If customers, suppliers or payroll would be affected within hours, it is critical. Other signs are that only one person understands it, that staff retype its data into other systems, and that people argue about which version is right."
+      },
+      {
+        "q": "Can password-protecting a sheet keep sensitive data safe?",
+        "a": "Not by itself. Microsoft states that worksheet protection is not intended as a security feature: it stops people from changing locked cells. To keep salaries or margins private, encrypt the file or restrict who can open it, or move the data to a system that controls access by role."
+      },
+      {
+        "q": "Should we replace the spreadsheet with off-the-shelf software or a custom app?",
+        "a": "Check software you already own first, then off-the-shelf products. Choose a custom internal app when the process is specific to how your company works and standard products would force new workarounds. For common needs such as payroll or the general ledger, buy rather than build."
+      },
+      {
+        "q": "Can people still use Excel after we move to an internal app?",
+        "a": "Yes, and they should for analysis. Give the app an export button so finance and operations can work with the data in Excel. The rule that matters is that corrections are made in the app, which holds the official record, and never in an exported copy."
+      },
+      {
+        "q": "What is the biggest mistake when replacing a spreadsheet?",
+        "a": "Leaving the old file editable. If both stay open, people drift back to the familiar one and you end up with two sets of numbers. Run both in parallel for one full cycle, explain the differences, then make the spreadsheet read-only on a date everyone knows in advance."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "remplacer-chiffrier-critique-application-interne",
+    "title": "Quand remplacer un chiffrier critique par une application interne ?",
+    "description": "Comment savoir qu’un chiffrier est devenu un risque, quoi corriger d’abord dans Excel, ce qu’ajoute une application interne et comment faire la transition.",
+    "tldr": [
+      "Remplacez un chiffrier quand plusieurs personnes le modifient, qu’une erreur coûterait de l’argent ou un client, et que le processus est stable.",
+      "Essayez d’abord la solution peu coûteuse : un seul fichier partagé, l’historique, des saisies validées, des formules verrouillées, un responsable et un remplaçant.",
+      "Une application interne apporte ce qu’un fichier ne peut pas imposer : accès selon le rôle, vraies approbations, journal permanent et lien direct avec vos autres systèmes.",
+      "Faites rouler l’application et le chiffrier en parallèle pendant un cycle complet, expliquez chaque écart, puis mettez l’ancien fichier en lecture seule."
+    ],
+    "faq": [
+      {
+        "q": "Excel est-il un mauvais choix pour les processus d’entreprise ?",
+        "a": "Non. Excel est excellent pour l’analyse, la modélisation et le travail ponctuel. Il devient un risque quand il sert de registre officiel à un processus que plusieurs personnes modifient chaque jour, parce qu’à lui seul il n’impose pas d’approbations, ne limite pas l’accès par champ et ne se connecte pas de façon fiable à vos autres systèmes."
+      },
+      {
+        "q": "Comment savoir si un chiffrier est critique pour l’entreprise ?",
+        "a": "Demandez-vous ce qui arriverait si le fichier disparaissait lundi matin. Si des clients, des fournisseurs ou la paie étaient touchés en quelques heures, il est critique. Autres signes : une seule personne le comprend, des employés ressaisissent ses données ailleurs et on débat de la bonne version."
+      },
+      {
+        "q": "Un mot de passe sur une feuille protège-t-il les données sensibles ?",
+        "a": "Pas à lui seul. Microsoft précise que la protection d’une feuille de calcul n’est pas conçue comme une fonctionnalité de sécurité : elle empêche de modifier les cellules verrouillées. Pour garder les salaires ou les marges confidentiels, chiffrez le fichier, limitez qui peut l’ouvrir ou passez à un système qui gère l’accès selon le rôle."
+      },
+      {
+        "q": "Faut-il remplacer le chiffrier par un logiciel standard ou une application sur mesure ?",
+        "a": "Vérifiez d’abord les logiciels que vous avez déjà, puis les produits standards. Choisissez une application interne sur mesure quand le processus est propre à votre entreprise et qu’un produit standard imposerait de nouveaux contournements. Pour les besoins courants comme la paie ou le grand livre, achetez plutôt que de bâtir."
+      },
+      {
+        "q": "Peut-on encore utiliser Excel après le passage à une application interne ?",
+        "a": "Oui, et c’est souhaitable pour l’analyse. Prévoyez un bouton d’exportation pour que les finances et les opérations travaillent avec les données dans Excel. La règle importante : les corrections se font dans l’application, qui conserve les données officielles, et jamais dans une copie exportée."
+      },
+      {
+        "q": "Quelle est la plus grande erreur quand on remplace un chiffrier ?",
+        "a": "Laisser l’ancien fichier modifiable. Si les deux restent ouverts, les gens reviennent à celui qu’ils connaissent et vous vous retrouvez avec deux séries de chiffres. Faites rouler les deux en parallèle pendant un cycle complet, expliquez les écarts, puis mettez le chiffrier en lecture seule à une date annoncée d’avance."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "both",
+      "title": "Spreadsheet Errors: What We Know. What We Think We Can Do",
+      "publisher": "Raymond R. Panko, arXiv",
+      "url": "https://arxiv.org/abs/0802.3457",
+      "quote": "Fifteen years of research studies have concluded unanimously that spreadsheet errors are both common and non-trivial."
+    },
+    {
+      "lang": "both",
+      "title": "Excel: Why using Microsoft's tool caused Covid-19 results to be lost",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/technology-54423988",
+      "quote": "nearly 16,000 coronavirus cases went unreported in England"
+    },
+    {
+      "lang": "en",
+      "title": "Excel specifications and limits",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3",
+      "quote": "1,048,576 rows by 16,384 columns"
+    },
+    {
+      "lang": "fr",
+      "title": "Spécifications et limites relatives à Excel",
+      "publisher": "Support Microsoft",
+      "url": "https://support.microsoft.com/fr-ca/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3",
+      "quote": "1 048 576 lignes et 16 384 colonnes"
+    },
+    {
+      "lang": "en",
+      "title": "Protection and security in Excel",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/protection-and-security-in-excel-be0b34db-8cb6-44dd-a673-0b3e3475ac2d",
+      "quote": "Worksheet level protection is not intended as a security feature."
+    },
+    {
+      "lang": "fr",
+      "title": "Protéger une feuille de calcul",
+      "publisher": "Support Microsoft",
+      "url": "https://support.microsoft.com/fr-ca/office/protect-a-worksheet-3179efdb-1285-4d49-a9c3-f4ca36276de6",
+      "quote": "La protection au niveau de la feuille de calcul n’est pas conçue comme une fonctionnalité de sécurité."
+    },
+    {
+      "lang": "en",
+      "title": "Show changes made in a workbook",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/show-changes-that-were-made-in-a-workbook-978ceea7-bbf6-4337-bca7-22e7cc9892e8",
+      "quote": "You can view changes from the past 365 days."
+    },
+    {
+      "lang": "fr",
+      "title": "Afficher les modifications apportées dans un classeur",
+      "publisher": "Support Microsoft",
+      "url": "https://support.microsoft.com/fr-ca/office/show-changes-that-were-made-in-a-workbook-978ceea7-bbf6-4337-bca7-22e7cc9892e8",
+      "quote": "Vous pouvez afficher les modifications des 365 derniers jours."
+    },
+    {
+      "lang": "fr",
+      "title": "Appliquer la validation des données à des cellules",
+      "publisher": "Support Microsoft",
+      "url": "https://support.microsoft.com/fr-ca/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249",
+      "quote": "Utilisez la validation des données pour restreindre le type de données ou les valeurs"
+    },
+    {
+      "lang": "en",
+      "title": "Apply data validation to cells",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249",
+      "quote": "Use data validation to restrict the type of data or the values that users enter into a cell"
+    },
+    {
+      "lang": "both",
+      "title": "17 CFR 240.13a-15: Controls and procedures",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/cfr/text/17/240.13a-15",
+      "quote": "maintenance of records that in reasonable detail accurately and fairly reflect the transactions"
+    }
+  ]
+}

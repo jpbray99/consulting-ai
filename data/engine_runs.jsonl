@@ -6,3 +6,5 @@
 {"event":"end","id":"automate-accounts-payable-invoices","status":"published","en_url":"https://sorellpartners.com/insights/automate-invoice-processing-three-way-matching/","fr_url":"https://sorellpartners.com/fr/insights/automatiser-traitement-factures-rapprochement-trois-facteurs/","sha":"b0e0cde05cb2c433cf0fb086a0114cc514af73ec","sources_verified":6,"at":"2026-12-16T12:40:57Z"}
 {"event":"start","at":"2026-12-17T11:44:36Z"}
 {"event":"end","id":"ai-training-for-employees-what-works","status":"published","en_url":"https://sorellpartners.com/insights/ai-training-for-non-technical-employees/","fr_url":"https://sorellpartners.com/fr/insights/formation-ia-employes-non-techniques/","sha":"d337d7c267fe2a8e5055fecfab219a28088dab4b","sources_verified":7,"at":"2026-12-17T12:25:21Z"}
+{"event":"start","at":"2026-12-18T11:43:02Z"}
+{"event":"start","at":"2026-12-19T11:50:15Z","note":"resuming topic left [~] by the 2026-12-18 run, which wrote no end record"}

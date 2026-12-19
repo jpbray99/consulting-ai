@@ -1,0 +1,99 @@
+<p class="answer">Remplacez un chiffrier critique par une application interne quand plusieurs personnes le modifient, qu’une erreur vous coûterait de l’argent ou un client, et que le processus qui l’entoure est stable. Gardez le chiffrier quand une seule personne s’en sert pour analyser, que la logique change encore chaque semaine, ou qu’un fichier partagé avec cellules verrouillées et historique des modifications règle déjà le problème.</p>
+
+<p>Ce guide s’adresse aux chefs de l’exploitation et aux chefs des finances d’entreprises de 30 à 300 employés. La plupart font rouler au moins un processus sur un fichier qui devait être temporaire : le calendrier de production, la grille de prix, le calcul des commissions, le registre des achats. Vous y verrez comment repérer les fichiers devenus risqués, quoi essayer d’abord et comment faire la transition sans perturber les opérations.</p>
+
+<h2>Quels chiffriers sont vraiment critiques ?</h2>
+
+<p>La plupart des chiffriers ne posent aucun problème. Un modèle budgétaire, une analyse ponctuelle ou une liste personnelle ont leur place dans un chiffrier, parce que la liberté de tout modifier est justement l’intérêt de l’outil. Un chiffrier devient critique quand, sans lui, l’entreprise s’arrêterait, facturerait mal ou manquerait un engagement.</p>
+
+<p>Un test simple : si ce fichier disparaissait lundi matin, qui vous appellerait, et dans quel délai ? Si la réponse est un client, un fournisseur ou l’équipe de la paie avant midi, ce n’est plus un chiffrier. C’est un système d’entreprise que personne n’a conçu.</p>
+
+<h2>Quels signes montrent qu’un chiffrier ne suffit plus ?</h2>
+
+<p>Cherchez ces signes dans chaque fichier critique :</p>
+
+<ul>
+<li><strong>Plusieurs personnes le modifient.</strong> Elles s’attendent, écrasent le travail des autres ou gardent des copies personnelles qui finissent par diverger.</li>
+<li><strong>Une seule personne le comprend.</strong> Les formules, les onglets masqués et la macro sont dans la tête d’un seul employé.</li>
+<li><strong>Il est alimenté à la main.</strong> Quelqu’un copie des données de votre ERP, de votre logiciel comptable ou de vos courriels, puis ressaisit les résultats.</li>
+<li><strong>Il sert aux approbations.</strong> Une couleur de cellule ou des initiales veulent dire « approuvé », et personne ne peut prouver qui les a mises.</li>
+<li><strong>Il contient des données que tous ne devraient pas voir.</strong> Salaires, marges ou coordonnées de clients côtoient l’information dont toute l’équipe a besoin.</li>
+<li><strong>Il en existe plusieurs versions.</strong> Les réunions commencent par une discussion sur les bons chiffres.</li>
+<li><strong>Il est lent ou près de ses limites.</strong> On supprime l’historique pour que le fichier reste utilisable.</li>
+</ul>
+
+<p>Un seul signe justifie un ménage du fichier. Trois signes ou plus, dans un processus qui touche les revenus, les liquidités ou les clients, justifient de planifier son remplacement.</p>
+
+<h2>Quel est le risque de faire rouler un processus sur un chiffrier ?</h2>
+
+<p>Les erreurs sont la norme, pas l’exception. Le chercheur Raymond Panko, qui a recensé les travaux dans ce domaine, résume quinze ans d’études en concluant que <a href="https://arxiv.org/abs/0802.3457">les erreurs de chiffrier sont à la fois courantes et non négligeables</a> (en anglais). Selon le même résumé, une seule technique, l’inspection cellule par cellule, avait alors démontré son efficacité. Peu d’équipes des opérations ont le temps de s’y consacrer.</p>
+
+<p>Les chiffriers ont aussi tendance à échouer en silence. L’exemple le plus connu est public : en 2020, <a href="https://www.bbc.com/news/technology-54423988">près de 16 000 cas de coronavirus n’ont pas été déclarés en Angleterre</a> (en anglais), parce que les résultats étaient versés dans un ancien format de fichier Excel limité à environ 65 000 lignes par gabarit. Une fois le gabarit plein, les cas suivants étaient tout simplement omis. Le format actuel accepte <a href="https://support.microsoft.com/fr-ca/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3">1 048 576 lignes par feuille de calcul</a> : vous risquez donc peu d’atteindre cette limite précise. La leçon, c’est que rien dans le processus n’a signalé les données manquantes.</p>
+
+<p>Le contrôle des accès est l’autre point faible. Bien des équipes verrouillent des cellules avec un mot de passe et considèrent le fichier comme protégé. Microsoft précise pourtant que <a href="https://support.microsoft.com/fr-ca/office/protect-a-worksheet-3179efdb-1285-4d49-a9c3-f4ca36276de6">la protection au niveau de la feuille de calcul n’est pas conçue comme une fonctionnalité de sécurité</a>. Elle évite les modifications accidentelles. Elle ne met pas les salaires ou les marges à l’abri d’une personne qui peut ouvrir le fichier.</p>
+
+<h2>Peut-on plutôt corriger le chiffrier ?</h2>
+
+<p>Souvent, oui, et c’est la première chose à essayer, parce que cela ne coûte presque rien. Excel en fait aujourd’hui plus que bien des équipes ne le croient :</p>
+
+<ul>
+<li><strong>Gardez un seul fichier partagé.</strong> Placez-le dans SharePoint ou OneDrive, faites travailler tout le monde dans cette copie et cessez d’envoyer des pièces jointes.</li>
+<li><strong>Servez-vous de l’historique.</strong> La fonction Afficher les modifications indique <a href="https://support.microsoft.com/fr-ca/office/show-changes-that-were-made-in-a-workbook-978ceea7-bbf6-4337-bca7-22e7cc9892e8">qui a modifié un classeur, ce qui a été modifié et à quel moment</a>, pour les 365 derniers jours.</li>
+<li><strong>Limitez ce qu’on peut saisir.</strong> La validation des données permet de <a href="https://support.microsoft.com/fr-ca/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249">restreindre une cellule à une liste, à une date ou à un nombre entier</a>.</li>
+<li><strong>Séparez les données des formules.</strong> Mettez les données à saisir dans un onglet, les calculs dans un autre, et verrouillez le second.</li>
+<li><strong>Nommez un responsable et un remplaçant.</strong> Demandez au remplaçant de mener le processus seul une fois, sans l’aide du responsable.</li>
+</ul>
+
+<p>Si tout va bien après un mois, n’y touchez plus. Si les gens gardent encore des copies, ressaisissent des données ou demandent qui a approuvé quoi, le problème n’est plus le fichier. Il vous faut un système.</p>
+
+<h2>Qu’apporte une application interne de plus qu’un chiffrier ?</h2>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Besoin</th><th>Chiffrier bien tenu</th><th>Application interne</th></tr></thead>
+<tbody>
+<tr><td>Saisie des données</td><td>Règles de validation qu’un simple collage peut écraser</td><td>Champs obligatoires et vérifications pour chaque dossier</td></tr>
+<tr><td>Qui voit quoi</td><td>En général, tout le fichier ou rien</td><td>Accès selon le rôle, jusqu’au dossier ou au champ</td></tr>
+<tr><td>Approbations</td><td>Une couleur, un commentaire ou un courriel</td><td>Une personne, une date et une étape qu’on ne peut pas sauter</td></tr>
+<tr><td>Historique</td><td>Liste de modifications limitée dans le temps</td><td>Journal permanent, conservé aussi longtemps que vous le décidez</td></tr>
+<tr><td>Autres systèmes</td><td>Exportations et copier-coller</td><td>Lecture et écriture dans votre ERP ou votre logiciel comptable</td></tr>
+<tr><td>Suivi</td><td>Quelqu’un pense à regarder</td><td>Rappels, alertes et liste des exceptions</td></tr>
+<tr><td>Changement de logique</td><td>N’importe qui, n’importe quand, sans test</td><td>Changements voulus, testés avant leur mise en service</td></tr>
+<tr><td>Analyse ponctuelle</td><td>Excellent</td><td>Faible : exportez plutôt vers un chiffrier</td></tr>
+</tbody>
+</table></div>
+
+<p>C’est en finances que la trace de qui a fait quoi compte le plus. Pour les sociétés cotées aux États-Unis, les règles sur le contrôle interne parlent de <a href="https://www.law.cornell.edu/cfr/text/17/240.13a-15">registres qui reflètent les opérations de façon exacte, fidèle et raisonnablement détaillée</a> (en anglais). Les sociétés fermées n’y sont pas soumises, mais les prêteurs, les auditeurs et les acheteurs posent des questions dans le même esprit. « C’était dans le chiffrier » est une réponse faible.</p>
+
+<h2>Comment choisir le premier chiffrier à remplacer ?</h2>
+
+<p>Dressez la liste de vos fichiers critiques et notez chacun de 1 à 3 selon quatre questions :</p>
+
+<ol>
+<li><strong>Coût d’une erreur.</strong> Une mauvaise cellule entraîne-t-elle un désagrément, une reprise du travail ou la perte d’un client ?</li>
+<li><strong>Personnes touchées.</strong> S’agit-il d’une personne, d’une équipe ou de plusieurs services ?</li>
+<li><strong>Heures manuelles.</strong> Combien de temps passe-t-on chaque semaine à copier, à vérifier et à relancer ?</li>
+<li><strong>Stabilité.</strong> Le processus est-il resté à peu près le même depuis un an ? Plus il est stable, plus la note est élevée.</li>
+</ol>
+
+<p>Commencez par le total le plus élevé, à une exception près : si la stabilité obtient 1, fixez le processus avant de bâtir quoi que ce soit. Une application qui fige un processus mouvant sera refaite deux fois.</p>
+
+<p>Par exemple, un fabricant hypothétique de 90 employés pourrait comparer trois fichiers. Le calendrier de production est modifié par quatre personnes toute la journée, ressaisi à partir de l’ERP, et provoque des retards de livraison quand il est erroné. Le fichier des commissions est délicat, mais une seule personne l’utilise une fois par mois. Le calendrier marketing est désordonné, mais sans danger. Le calendrier de production passe en premier, le fichier des commissions a droit à un ménage et à un accès plus restreint, et le calendrier marketing reste où il est.</p>
+
+<p>Avant de bâtir, vérifiez si un logiciel que vous payez déjà offre un module qui fait le travail. Notre guide sur <a href="../application-interne-sur-mesure-ou-abonnement-saas/">le choix entre une application sur mesure et un abonnement SaaS</a> traite de cette décision.</p>
+
+<h2>Comment abandonner le chiffrier sans perturber les opérations ?</h2>
+
+<ol>
+<li><strong>Mettez les règles par écrit.</strong> Parcourez le fichier avec son responsable et notez chaque donnée, formule, exception et habitude non écrite. Cette étape révèle habituellement des règles que personne d’autre ne connaissait.</li>
+<li><strong>Nettoyez les données.</strong> Retirez les doublons, corrigez les noms et les codes, et décidez de la part d’historique à transférer.</li>
+<li><strong>Bâtissez la plus petite version utile.</strong> Couvrez le parcours principal et les exceptions courantes. Laissez les cas rares à une personne.</li>
+<li><strong>Faites rouler les deux en parallèle.</strong> Traitez le même travail réel dans l’application et dans le chiffrier pendant un cycle complet, comme une fin de mois, et expliquez chaque écart.</li>
+<li><strong>Basculez, puis verrouillez l’ancien fichier.</strong> Mettez-le en lecture seule à une date fixe. S’il reste modifiable, les gens continueront de l’utiliser.</li>
+<li><strong>Gardez un bouton d’exportation.</strong> L’équipe des finances voudra encore analyser les données dans Excel, et c’est très bien. L’application conserve les données officielles, et le chiffrier sert à l’analyse.</li>
+</ol>
+
+<p>La même discipline s’applique quand le chiffrier fait partie d’un processus papier plus large, comme dans notre guide pour <a href="../automatiser-traitement-factures-rapprochement-trois-facteurs/">automatiser le traitement des factures et le rapprochement à trois facteurs</a>.</p>
+
+<h2>Comment Sorell peut-elle vous aider ?</h2>
+
+<p>Nous passons en revue vos chiffriers critiques avec les gens qui s’en servent, nous vous disons lesquels laisser tranquilles et nous remplaçons les plus risqués par des applications internes ciblées, connectées aux systèmes que vous conservez. Si un fichier mieux rangé suffit, nous vous le disons.</p>
