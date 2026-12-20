@@ -10,3 +10,4 @@
 {"event":"start","at":"2026-12-19T11:50:15Z","note":"resuming topic left [~] by the 2026-12-18 run, which wrote no end record"}
 {"event":"end","id":"replace-spreadsheets-internal-app","status":"published","en_url":"https://sorellpartners.com/insights/replace-critical-spreadsheet-with-internal-app/","fr_url":"https://sorellpartners.com/fr/insights/remplacer-chiffrier-critique-application-interne/","sha":"21a6a65d8b05ef8cccedce6438bf53db1a399abd","sources_verified":11,"at":"2026-12-19T11:53:12Z"}
 {"event":"start","at":"2026-12-20T08:19:19-05:00"}
+{"event":"end","id":"distribution-order-entry-automation","status":"published","en_url":"https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/","fr_url":"https://sorellpartners.com/fr/insights/automatiser-saisie-commandes-courriels-pdf-distributeur/","sha":"8f20027a68f07a4b649d151053c9bd55ee03180c","sources_verified":8,"at":"2026-12-20T11:53:37-05:00"}
