@@ -1,0 +1,151 @@
+{
+  "status": "published",
+  "date_published": "2026-12-20",
+  "date_modified": "2026-12-20",
+  "topic": {
+    "en": "Workflow automation",
+    "fr": "Automatisation des processus"
+  },
+  "keywords": {
+    "en": [
+      "order entry automation",
+      "distributor sales orders",
+      "purchase order PDF extraction",
+      "ERP order import",
+      "exception queue"
+    ],
+    "fr": [
+      "automatisation de la saisie des commandes",
+      "distributeur",
+      "extraction de bons de commande PDF",
+      "intégration ERP",
+      "file d’exceptions"
+    ]
+  },
+  "en": {
+    "slug": "automate-order-entry-emails-pdfs-distributor",
+    "title": "How can a distributor automate order entry from emails and PDFs?",
+    "description": "How distributors can turn emailed and PDF purchase orders into ERP orders with AI: the steps, the checks, the exception queue and how to measure accuracy.",
+    "tldr": [
+      "Let AI read emails and PDFs, but let ordinary rules check customers, items, units, prices and duplicates.",
+      "Create a draft in the ERP first, and release it only after the checks pass.",
+      "Design the exception queue before anything else: it is where your team will work.",
+      "Measure correct whole orders and silent errors on your own past orders, not a vendor's single accuracy figure.",
+      "Use EDI for large steady customers, your ERP's own tool where it fits, and a custom app for long or unusual orders."
+    ],
+    "faq": [
+      {
+        "q": "Can AI read purchase orders in any PDF format?",
+        "a": "It can read most of them, including layouts it has never seen, but not perfectly. Poor scans, handwriting, long tables that run over several pages and vague descriptions cause most errors. Plan for a person to review anything uncertain, and always check that the number of lines and the total match the original document."
+      },
+      {
+        "q": "Will automated order entry work with our ERP?",
+        "a": "Usually, if the ERP can accept orders through an interface or a structured import file. Ask your ERP partner whether draft sales orders can be created that way, and whether customers, items and prices can be read in real time. If neither is possible, fix that first, because retyping extracted data saves very little."
+      },
+      {
+        "q": "Should orders be released automatically without a person?",
+        "a": "Not at first. Start with a person releasing every order. Once several weeks of your own data show no silent errors for a given customer and order type, allow simple repeat orders below a set limit to release on their own. Keep price differences, new addresses and unusual quantities for a person."
+      },
+      {
+        "q": "Is EDI better than AI for receiving orders?",
+        "a": "For large, regular customers, yes. EDI sends the order as structured data, so nothing needs to be interpreted. It takes setup on both sides, so smaller customers rarely adopt it. AI reading of emails and PDFs suits those customers because they do not have to change how they order."
+      },
+      {
+        "q": "What happens to the order entry team?",
+        "a": "The work shifts from typing to judgment. People handle exceptions, call customers about unclear orders, offer substitutions and follow up on late shipments. They also maintain the part number cross-references that make matching reliable. Involve them from the first week, since they know the unwritten rules the system needs."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "automatiser-saisie-commandes-courriels-pdf-distributeur",
+    "title": "Comment automatiser la saisie des commandes reçues par courriel et PDF ?",
+    "description": "Comment un distributeur peut transformer les commandes reçues par courriel et PDF en commandes ERP grâce à l’IA : étapes, contrôles, exceptions et exactitude.",
+    "tldr": [
+      "Laissez l’IA lire les courriels et les PDF, mais confiez à des règles ordinaires la vérification des clients, articles, unités, prix et doublons.",
+      "Créez d’abord un brouillon dans l’ERP et ne l’approuvez qu’une fois les contrôles réussis.",
+      "Concevez la file d’exceptions avant tout le reste : c’est là que votre équipe travaillera.",
+      "Mesurez les commandes entières exactes et les erreurs silencieuses sur vos propres commandes, sans vous fier au chiffre unique d’un fournisseur.",
+      "Réservez l’EDI aux grands clients réguliers, l’outil de votre ERP aux cas qui lui conviennent et une application sur mesure aux commandes longues ou particulières."
+    ],
+    "faq": [
+      {
+        "q": "L’IA peut-elle lire un bon de commande dans n’importe quel format PDF ?",
+        "a": "Elle peut en lire la plupart, même avec une mise en page inconnue, mais pas parfaitement. Les numérisations de mauvaise qualité, l’écriture manuscrite, les longs tableaux sur plusieurs pages et les descriptions vagues causent la plupart des erreurs. Prévoyez une vérification humaine des cas incertains et comparez toujours le nombre de lignes et le total avec le document d’origine."
+      },
+      {
+        "q": "La saisie automatisée fonctionnera-t-elle avec notre ERP ?",
+        "a": "En général, oui, si l’ERP accepte les commandes par une interface ou un fichier d’importation structuré. Demandez à votre partenaire ERP si l’on peut créer ainsi des commandes provisoires et lire en temps réel les clients, les articles et les prix. Si ce n’est pas possible, réglez d’abord ce point, car ressaisir des données extraites fait gagner très peu de temps."
+      },
+      {
+        "q": "Les commandes devraient-elles être approuvées sans intervention humaine ?",
+        "a": "Pas au début. Faites d’abord approuver chaque commande par une personne. Quand plusieurs semaines de vos propres données ne montrent aucune erreur silencieuse pour un client et un type de commande, laissez passer les commandes répétitives simples sous une limite fixée. Gardez les écarts de prix, les nouvelles adresses et les quantités inhabituelles pour une personne."
+      },
+      {
+        "q": "L’EDI est-il préférable à l’IA pour recevoir les commandes ?",
+        "a": "Pour les grands clients réguliers, oui. L’EDI transmet la commande sous forme de données structurées : il n’y a rien à interpréter. Il exige toutefois une configuration des deux côtés, et les petits clients l’adoptent rarement. La lecture des courriels et des PDF par l’IA leur convient mieux, car ils n’ont pas à changer leur façon de commander."
+      },
+      {
+        "q": "Que devient l’équipe de saisie des commandes ?",
+        "a": "Le travail passe de la frappe au jugement. Les gens traitent les exceptions, appellent les clients quand une commande n’est pas claire, proposent des substitutions et suivent les livraisons en retard. Ils tiennent aussi à jour les correspondances de numéros de pièces. Faites-les participer dès la première semaine, car ils connaissent les règles non écrites dont le système a besoin."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "en",
+      "title": "Sales Order Agent overview",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent",
+      "quote": "Sales quotes have no impact on planning, reservations, availability calculations, or cash flow forecasts"
+    },
+    {
+      "lang": "fr",
+      "title": "Vue d’ensemble de l’assistant de commande vente",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/fr-fr/dynamics365/business-central/sales-order-agent",
+      "quote": "Les devis de vente n’ont aucun impact sur la planification, les réservations, les calculs de disponibilité"
+    },
+    {
+      "lang": "both",
+      "title": "FAQ for Sales Order Agent",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-sales-order-taker-agent",
+      "quote": "the agent supports the creation of up to 15 item lines per sales document"
+    },
+    {
+      "lang": "en",
+      "title": "Interpret and improve model accuracy and confidence scores",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-accuracy-confidence",
+      "quote": "the prediction is likely correct 19 out of 20 times"
+    },
+    {
+      "lang": "fr",
+      "title": "Interpréter et améliorer l’exactitude et les scores de confiance",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/fr-fr/azure/ai-services/document-intelligence/concept-accuracy-confidence",
+      "quote": "la prédiction est probablement correcte 19 fois sur 20"
+    },
+    {
+      "lang": "both",
+      "title": "Supply Chain Transaction Flow",
+      "publisher": "X12",
+      "url": "https://x12.org/flow/supply-chain",
+      "quote": "The 855 transaction may affirm the order or may indicate changes to the 850 Purchase Order."
+    },
+    {
+      "lang": "both",
+      "title": "LLM01:2025 Prompt Injection",
+      "publisher": "OWASP Gen AI Security Project",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "quote": "Indirect prompt injections occur when an LLM accepts input from external sources, such as websites or files."
+    },
+    {
+      "lang": "both",
+      "title": "UCC § 2-207. Additional Terms in Acceptance or Confirmation",
+      "publisher": "Cornell Legal Information Institute",
+      "url": "https://www.law.cornell.edu/ucc/2/2-207",
+      "quote": "operates as an acceptance even though it states terms additional to or different from those offered or agreed upon"
+    }
+  ]
+}

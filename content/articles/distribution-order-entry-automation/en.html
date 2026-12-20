@@ -1,0 +1,99 @@
+<p class="answer">Send every order email to one shared mailbox, let AI read the message and its PDF, match each line to your customer, item and price records, and create a draft order in your ERP. Orders that pass every check need only a quick release. Anything unclear goes to a person in an exception queue. Start with a few high-volume customers and measure accuracy line by line.</p>
+
+<p>This guide is for COOs and sales operations leads at distributors with 30 to 300 employees, where customers still order by email, with a PDF purchase order, a spreadsheet or two lines typed on a phone. It covers the steps to automate, the checks that matter, and whether to use your ERP's own tool or a custom one.</p>
+
+<h2>Why is order entry still manual at so many distributors?</h2>
+
+<p>Because the customer chooses the format. A large retailer may send structured electronic orders. A contractor sends "same as last time, but 12 of the blue ones". Your inside sales team absorbs the difference, and that work is translation more than typing:</p>
+
+<ul>
+<li>their part number into your part number;</li>
+<li>their unit (a case, a skid) into your selling unit;</li>
+<li>their delivery address into the right ship-to record;</li>
+<li>their price into the price you agreed to.</li>
+</ul>
+
+<p>Older template tools could read a PDF that never changed, but they could not translate. Current AI models handle varied layouts and free text far better, which makes the long tail of customers worth automating. They still make mistakes, so the design around the model matters more than the model.</p>
+
+<h2>What does an automated order entry process look like?</h2>
+
+<ol>
+<li><strong>Capture.</strong> Orders arrive in one shared mailbox, not in individual inboxes. Every message gets a status, so nothing is lost when someone is on vacation.</li>
+<li><strong>Classify.</strong> The system separates new orders from changes, quote requests, status questions and junk. Only orders continue.</li>
+<li><strong>Extract.</strong> AI reads the email body and the attachment, and returns structured data: customer, purchase order number, ship-to, requested date, and each line with item, quantity, unit and price.</li>
+<li><strong>Match.</strong> Each value is looked up in your ERP. The customer's part number is matched through a cross-reference table, not guessed.</li>
+<li><strong>Check.</strong> Ordinary software rules, not AI, test the order: duplicates, prices, quantities, credit status, dates.</li>
+<li><strong>Create a draft.</strong> The order is written to the ERP as a draft or a quote, with the original email attached.</li>
+<li><strong>Release.</strong> A person releases it, or it releases itself if it meets rules you set later.</li>
+<li><strong>Confirm.</strong> The customer receives a confirmation that lists what you understood, so errors surface before the truck leaves.</li>
+</ol>
+
+<p>The draft step is worth copying even if you build your own. Microsoft's Sales Order Agent for Business Central always creates a quote first, because <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/sales-order-agent">sales quotes have no impact on planning, reservations, availability calculations, or cash flow forecasts</a>. A wrong draft is a nuisance. A wrong live order reserves stock and may ship.</p>
+
+<h2>Which checks should run before an order reaches your ERP?</h2>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Check</th><th>What it catches</th><th>If it fails</th></tr></thead>
+<tbody>
+<tr><td>Known sender and customer</td><td>New contacts, wrong account, impersonation</td><td>A person links the right customer</td></tr>
+<tr><td>Purchase order number not already used</td><td>The same order sent twice, or a revision</td><td>Hold and compare with the first one</td></tr>
+<tr><td>Item found by exact code or cross-reference</td><td>Discontinued or misread part numbers</td><td>Show the closest items and let a person choose</td></tr>
+<tr><td>Unit of measure is valid for the item</td><td>Ordering 10 cases instead of 10 pieces</td><td>Hold the line</td></tr>
+<tr><td>Quantity is near the customer's usual range</td><td>Extra zeros, misread digits</td><td>Ask the customer or the account manager</td></tr>
+<tr><td>Price matches the agreed price</td><td>Old price lists, unapproved discounts</td><td>Send to sales, never auto-accept</td></tr>
+<tr><td>Ship-to address is on file</td><td>New job sites, typing errors</td><td>A person confirms the address</td></tr>
+<tr><td>Line count and total match the document</td><td>A missed line or page</td><td>Hold the order</td></tr>
+</tbody>
+</table></div>
+
+<p>The last check is the most often forgotten. A misread digit usually looks odd to somebody. A line that was never read looks like nothing at all, until the customer calls.</p>
+
+<h2>How should the exception queue work?</h2>
+
+<p>The queue is where your team will spend its time, so design it first. A good one shows the original document beside the extracted order, highlights only the fields in doubt, says why each was flagged, and lets a person fix it in a few clicks.</p>
+
+<p>Many extraction tools attach a confidence score to each field. Microsoft's documentation for its Document Intelligence service explains that a score of 0.95 means the prediction is <a href="https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-accuracy-confidence">likely correct 19 out of 20 times</a>, and that the score can decide whether to accept a value or send it to a person. Put that in order terms: if every field on a ten-line order scored 0.95, you should expect mistakes on many orders. A confidence score is a reason to look. It does not replace the checks in the table.</p>
+
+<p>Every correction should also teach the system something. When a person maps a customer's code to your item, save the mapping so the same question is never asked twice. This is how the queue shrinks.</p>
+
+<h2>How do you measure accuracy?</h2>
+
+<p>Do not accept a single percentage from a vendor. Test on your own orders:</p>
+
+<ol>
+<li>Pull a few hundred past orders across customers and formats, including the ugly ones.</li>
+<li>Run them through the tool and compare the result with what was finally shipped and invoiced.</li>
+<li>Count correct <em>lines</em> and correct <em>whole orders</em> separately. The second number is always lower, and it is the one that decides how much work is left.</li>
+<li>Count silent errors, meaning wrong values that were not flagged. This is the number to push toward zero.</li>
+</ol>
+
+<p>Then track four figures every week once you are live: share of orders released without edits, silent errors found later, time from email to confirmed order, and age of the oldest item in the queue.</p>
+
+<h2>Should you use EDI, your ERP's tool or a custom app?</h2>
+
+<p><strong>EDI</strong> (electronic data interchange) is still the best answer for large, steady customers who can send it. The order arrives as data, so there is nothing to interpret. In the X12 standard used across North America, the <a href="https://x12.org/flow/supply-chain">850 is the purchase order and the 855 reports back from the seller</a>, either affirming the order or indicating changes. Smaller customers will rarely set it up for you, which is why email persists.</p>
+
+<p><strong>Your ERP's own tool</strong> should be the next stop. If you run Business Central, the Sales Order Agent reads PDF and image attachments, checks availability and drafts replies for a person to approve. Read the limits before you commit. At the time of writing, Microsoft's FAQ says it <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-sales-order-taker-agent">supports the creation of up to 15 item lines per sales document</a>, and that mixed language input may lower quality. That is fine for a furniture dealer and a poor fit for an electrical distributor whose orders run to sixty lines. It is also billed by usage, so price it on your real volume.</p>
+
+<p><strong>A custom app</strong> makes sense when your orders are long, your units and pricing are unusual, your ERP has no such tool, or the rules live in several systems. Our guide on <a href="../custom-internal-app-vs-saas-subscription/">when a custom app beats another SaaS subscription</a> walks through that choice.</p>
+
+<p>Many distributors end up with a mix: EDI for the largest accounts, automated email intake for the middle, and a phone call for the customer who will never change.</p>
+
+<h2>What can go wrong, and how do you limit it?</h2>
+
+<ul>
+<li><strong>Emails that try to instruct the AI.</strong> An incoming message is untrusted text. Security group OWASP describes indirect prompt injection as what happens when a model <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">accepts input from external sources, such as websites or files</a> that change its behaviour. Give the AI permission to create drafts and nothing else: no price changes, no new bank details, no customer records.</li>
+<li><strong>Confirming terms you did not mean to accept.</strong> Customer purchase orders often carry their own terms. Under section 2-207 of the US Uniform Commercial Code, a written confirmation can operate <a href="https://www.law.cornell.edu/ucc/2/2-207">as an acceptance even though it states terms additional to or different from</a> those offered. Canadian rules differ by province. Have your lawyer approve the wording of the automatic confirmation once. This is practical guidance, not legal advice.</li>
+<li><strong>Messy item data.</strong> If your catalogue has duplicates and vague descriptions, matching will be poor. Clean the items your pilot customers buy, not the whole catalogue.</li>
+<li><strong>Automatic release too early.</strong> Keep a person releasing every order until your own numbers show which customers and order types are safe.</li>
+</ul>
+
+<h2>How do you start without disrupting sales?</h2>
+
+<p>Choose five to ten customers who order often by email in a fairly consistent way. For example, a hypothetical 80-person industrial supply distributor might pick eight contractors who send PDF orders every week. For the first few weeks the tool prepares drafts while the team keeps entering orders as usual, and the two are compared. Next, the team works from the drafts. Only then are simple repeat orders allowed to release on their own, up to a limit the COO sets.</p>
+
+<p>Tell the inside sales team early what the goal is: less retyping, more time for quotes, substitutions and late shipments. They also know the unwritten rules, such as which customer says "box" and means "case", and the project depends on them. If you already automate supplier bills, the pattern will feel familiar, since it mirrors <a href="../automate-invoice-processing-three-way-matching/">invoice processing and three-way matching</a> from the other side of the transaction.</p>
+
+<h2>How does Sorell help?</h2>
+
+<p>We map how orders really reach you, test extraction on your own past orders, and build the intake, checks and exception queue around the ERP you keep. If your ERP's built-in tool is enough, we will tell you and help you set it up.</p>

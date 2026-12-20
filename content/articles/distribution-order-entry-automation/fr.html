@@ -1,0 +1,99 @@
+<p class="answer">Dirigez toutes les commandes reçues par courriel vers une seule boîte partagée, laissez l’IA lire le message et son PDF, associez chaque ligne à vos fiches clients, articles et prix, puis créez une commande provisoire dans votre ERP. Les commandes qui passent tous les contrôles sont approuvées rapidement. Les cas douteux vont à une personne, dans une file d’exceptions. Commencez par quelques clients à fort volume et mesurez l’exactitude ligne par ligne.</p>
+
+<p>Ce guide s’adresse aux chefs de l’exploitation et aux responsables des ventes internes de distributeurs de 30 à 300 employés, dont les clients commandent encore par courriel : un bon de commande en PDF, un chiffrier ou deux lignes tapées au téléphone. Il présente les étapes à automatiser, les contrôles qui comptent et le choix entre l’outil de votre ERP et une application sur mesure.</p>
+
+<h2>Pourquoi la saisie des commandes est-elle encore manuelle chez tant de distributeurs ?</h2>
+
+<p>Parce que c’est le client qui choisit le format. Un grand détaillant peut envoyer des commandes électroniques structurées. Un entrepreneur écrit « comme la dernière fois, mais 12 des bleus ». Votre équipe des ventes internes absorbe la différence, et ce travail relève davantage de la traduction que de la frappe :</p>
+
+<ul>
+<li>leur numéro de pièce devient le vôtre ;</li>
+<li>leur unité (une caisse, une palette) devient votre unité de vente ;</li>
+<li>leur adresse de livraison devient la bonne fiche de destinataire ;</li>
+<li>leur prix est comparé à celui que vous avez convenu.</li>
+</ul>
+
+<p>Les anciens outils à gabarits pouvaient lire un PDF qui ne changeait jamais, mais ils ne savaient pas traduire. Les modèles d’IA actuels s’en tirent beaucoup mieux avec les mises en page variées et le texte libre, ce qui rend l’automatisation intéressante même pour les nombreux petits clients. Ils font encore des erreurs : ce qui entoure le modèle compte donc plus que le modèle lui-même.</p>
+
+<h2>À quoi ressemble un processus automatisé de saisie des commandes ?</h2>
+
+<ol>
+<li><strong>Réception.</strong> Les commandes arrivent dans une seule boîte partagée, pas dans les boîtes individuelles. Chaque message a un statut : rien ne se perd pendant les vacances de quelqu’un.</li>
+<li><strong>Classement.</strong> Le système distingue les nouvelles commandes des modifications, des demandes de prix, des questions de suivi et des pourriels. Seules les commandes continuent.</li>
+<li><strong>Extraction.</strong> L’IA lit le courriel et la pièce jointe, puis produit des données structurées : client, numéro de bon de commande, adresse de livraison, date demandée, et pour chaque ligne l’article, la quantité, l’unité et le prix.</li>
+<li><strong>Association.</strong> Chaque valeur est recherchée dans votre ERP. Le numéro de pièce du client passe par une table de correspondance ; il n’est pas deviné.</li>
+<li><strong>Contrôle.</strong> Des règles logicielles ordinaires, et non l’IA, vérifient la commande : doublons, prix, quantités, crédit, dates.</li>
+<li><strong>Création provisoire.</strong> La commande est inscrite dans l’ERP comme brouillon ou soumission, avec le courriel d’origine en pièce jointe.</li>
+<li><strong>Approbation.</strong> Une personne la confirme, ou elle est confirmée d’elle-même selon des règles que vous fixerez plus tard.</li>
+<li><strong>Confirmation.</strong> Le client reçoit un résumé de ce que vous avez compris, pour que les erreurs ressortent avant le départ du camion.</li>
+</ol>
+
+<p>L’étape provisoire mérite d’être imitée même si vous bâtissez votre propre outil. L’agent de commande de vente de Microsoft pour Business Central crée toujours une soumission d’abord, parce que <a href="https://learn.microsoft.com/fr-fr/dynamics365/business-central/sales-order-agent">les devis de vente n’ont aucun impact sur la planification, les réservations, les calculs de disponibilité</a> ni les prévisions de trésorerie. Un brouillon erroné est un désagrément. Une vraie commande erronée réserve du stock et risque d’être expédiée.</p>
+
+<h2>Quels contrôles faire avant qu’une commande entre dans l’ERP ?</h2>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Contrôle</th><th>Ce qu’il détecte</th><th>En cas d’échec</th></tr></thead>
+<tbody>
+<tr><td>Expéditeur et client connus</td><td>Nouveau contact, mauvais compte, usurpation d’identité</td><td>Une personne associe le bon client</td></tr>
+<tr><td>Numéro de bon de commande jamais utilisé</td><td>Commande envoyée deux fois ou révisée</td><td>Retenir et comparer avec la première</td></tr>
+<tr><td>Article trouvé par code exact ou correspondance</td><td>Numéro mal lu ou article abandonné</td><td>Proposer les articles proches, une personne choisit</td></tr>
+<tr><td>Unité de mesure valide pour l’article</td><td>10 caisses au lieu de 10 pièces</td><td>Retenir la ligne</td></tr>
+<tr><td>Quantité proche des habitudes du client</td><td>Zéro en trop, chiffre mal lu</td><td>Vérifier auprès du client ou du représentant</td></tr>
+<tr><td>Prix conforme au prix convenu</td><td>Ancienne liste de prix, rabais non approuvé</td><td>Transmettre aux ventes, ne jamais accepter d’office</td></tr>
+<tr><td>Adresse de livraison au dossier</td><td>Nouveau chantier, faute de frappe</td><td>Une personne confirme l’adresse</td></tr>
+<tr><td>Nombre de lignes et total conformes au document</td><td>Ligne ou page oubliée</td><td>Retenir la commande</td></tr>
+</tbody>
+</table></div>
+
+<p>Le dernier contrôle est le plus souvent oublié. Un chiffre mal lu finit par sembler étrange à quelqu’un. Une ligne qui n’a jamais été lue ne se voit pas, jusqu’à l’appel du client.</p>
+
+<h2>Comment organiser la file d’exceptions ?</h2>
+
+<p>C’est là que votre équipe passera son temps : concevez-la en premier. Une bonne file affiche le document d’origine à côté de la commande extraite, met en évidence seulement les champs douteux, explique pourquoi chacun est signalé et permet de corriger en quelques clics.</p>
+
+<p>Beaucoup d’outils d’extraction attribuent un score de confiance à chaque champ. La documentation du service Document Intelligence de Microsoft explique qu’une valeur de 0,95 indique une prédiction <a href="https://learn.microsoft.com/fr-fr/azure/ai-services/document-intelligence/concept-accuracy-confidence">probablement correcte 19 fois sur 20</a>, et que ce score peut servir à accepter une valeur ou à demander une vérification humaine. Transposez cela à vos commandes : si chaque champ d’une commande de dix lignes obtenait 0,95, il faudrait s’attendre à des erreurs dans bien des commandes. Le score indique où regarder. Il ne remplace pas les contrôles du tableau.</p>
+
+<p>Chaque correction doit aussi servir à la suivante. Quand une personne associe le code d’un client à votre article, enregistrez la correspondance pour que la question ne revienne plus. C’est ainsi que la file raccourcit.</p>
+
+<h2>Comment mesurer l’exactitude ?</h2>
+
+<p>Ne vous contentez pas du pourcentage unique d’un fournisseur. Faites l’essai avec vos propres commandes :</p>
+
+<ol>
+<li>Rassemblez quelques centaines de commandes passées, de clients et de formats variés, y compris les plus difficiles à lire.</li>
+<li>Passez-les dans l’outil et comparez le résultat à ce qui a été livré et facturé.</li>
+<li>Comptez séparément les <em>lignes</em> exactes et les <em>commandes entières</em> exactes. Le second résultat est toujours plus bas, et c’est lui qui détermine le travail restant.</li>
+<li>Comptez les erreurs silencieuses, soit les valeurs fausses qui n’ont pas été signalées. C’est le nombre à ramener le plus près possible de zéro.</li>
+</ol>
+
+<p>Une fois en service, suivez quatre mesures chaque semaine : la part des commandes approuvées sans modification, les erreurs silencieuses découvertes après coup, le délai entre le courriel et la confirmation, et l’âge du plus vieux cas dans la file.</p>
+
+<h2>Faut-il choisir l’EDI, l’outil de votre ERP ou une application sur mesure ?</h2>
+
+<p><strong>L’EDI</strong> (échange de données informatisé) demeure la meilleure solution pour les grands clients réguliers qui peuvent l’utiliser. La commande arrive sous forme de données : il n’y a rien à interpréter. Dans la norme X12, répandue en Amérique du Nord, <a href="https://x12.org/flow/supply-chain">le document 850 est le bon de commande et le 855, la réponse du vendeur</a>, qui confirme la commande ou signale des changements (page en anglais). Les petits clients l’adoptent rarement, d’où la persistance du courriel.</p>
+
+<p><strong>L’outil de votre ERP</strong> est la prochaine option à examiner. Avec Business Central, l’agent de commande de vente lit les pièces jointes PDF et les images, vérifie la disponibilité et prépare des réponses qu’une personne approuve. Lisez les limites avant de vous engager. Au moment d’écrire ces lignes, la FAQ de Microsoft indique qu’il <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-sales-order-taker-agent">prend en charge jusqu’à 15 lignes d’articles par document de vente</a> (page en anglais) et que le mélange de langues peut réduire la qualité, un point à tester si vos clients écrivent en français et en anglais. Cela convient à un marchand de meubles, beaucoup moins à un distributeur de matériel électrique dont les commandes comptent soixante lignes. L’outil est aussi facturé à l’utilisation : calculez son coût selon votre volume réel.</p>
+
+<p><strong>Une application sur mesure</strong> se justifie quand vos commandes sont longues, que vos unités et vos prix sortent de l’ordinaire, que votre ERP n’offre rien de tel ou que les règles sont réparties entre plusieurs systèmes. Notre guide sur le choix entre <a href="../application-interne-sur-mesure-ou-abonnement-saas/">une application interne sur mesure et un abonnement SaaS</a> détaille cette décision.</p>
+
+<p>Bien des distributeurs combinent les trois approches : l’EDI pour les plus grands comptes, la lecture automatisée des courriels pour le milieu, et le téléphone pour le client qui ne changera jamais.</p>
+
+<h2>Qu’est-ce qui peut mal tourner, et comment limiter les dégâts ?</h2>
+
+<ul>
+<li><strong>Des courriels qui tentent de donner des ordres à l’IA.</strong> Un message entrant est un texte non fiable. L’organisme de sécurité OWASP appelle injection indirecte la situation où un modèle <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">accepte du contenu de sources externes, comme des sites Web ou des fichiers</a>, qui modifie son comportement (page en anglais). Permettez à l’IA de créer des brouillons et rien d’autre : aucun changement de prix, de coordonnées bancaires ou de fiche client.</li>
+<li><strong>Confirmer des conditions que vous ne vouliez pas accepter.</strong> Les bons de commande contiennent souvent les conditions du client. Aux États-Unis, selon l’article 2-207 du Uniform Commercial Code, une confirmation écrite peut <a href="https://www.law.cornell.edu/ucc/2/2-207">valoir acceptation même si elle énonce des conditions additionnelles ou différentes</a> (page en anglais). Au Canada, les règles varient selon la province. Faites approuver une fois par votre avocat le texte de la confirmation automatique. Ces renseignements sont pratiques et ne constituent pas un avis juridique.</li>
+<li><strong>Des données d’articles en désordre.</strong> Si votre catalogue contient des doublons et des descriptions vagues, l’association sera mauvaise. Nettoyez les articles qu’achètent vos clients pilotes, pas tout le catalogue.</li>
+<li><strong>Une approbation automatique trop hâtive.</strong> Gardez une personne à l’approbation de chaque commande tant que vos propres chiffres n’ont pas montré quels clients et quels types de commandes sont sûrs.</li>
+</ul>
+
+<h2>Comment commencer sans perturber les ventes ?</h2>
+
+<p>Choisissez de cinq à dix clients qui commandent souvent par courriel, de façon assez constante. Par exemple, un distributeur hypothétique de fournitures industrielles comptant 80 employés pourrait retenir huit entrepreneurs qui envoient des commandes PDF chaque semaine. Pendant les premières semaines, l’outil prépare des brouillons pendant que l’équipe continue la saisie habituelle, et on compare les deux. Ensuite, l’équipe travaille à partir des brouillons. C’est seulement après que les commandes répétitives simples peuvent être approuvées automatiquement, jusqu’à une limite fixée par la direction de l’exploitation.</p>
+
+<p>Expliquez tôt l’objectif à l’équipe des ventes internes : moins de ressaisie, plus de temps pour les soumissions, les substitutions et les livraisons en retard. Ce sont aussi ces personnes qui connaissent les règles non écrites, comme le client qui dit « boîte » et veut dire « caisse » : le projet dépend d’elles. Si vous automatisez déjà les factures de vos fournisseurs, le modèle vous sera familier, car il reflète <a href="../automatiser-traitement-factures-rapprochement-trois-facteurs/">le traitement des factures et le rapprochement à trois facteurs</a>, vu de l’autre côté de la transaction.</p>
+
+<h2>Comment Sorell peut-elle aider ?</h2>
+
+<p>Nous retraçons le parcours réel de vos commandes, testons l’extraction sur vos commandes passées, puis bâtissons la réception, les contrôles et la file d’exceptions autour de l’ERP que vous conservez. Si l’outil intégré à votre ERP suffit, nous vous le disons et vous aidons à le configurer.</p>
