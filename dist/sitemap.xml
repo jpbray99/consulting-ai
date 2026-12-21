@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sorellpartners.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://sorellpartners.com/?lang=fr</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://sorellpartners.com/insights/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/"/>
@@ -26,15 +26,31 @@
   </url>
   <url>
     <loc>https://sorellpartners.com/fr/insights/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/"/>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/comment-choisir-son-premier-projet-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sorellpartners.com/fr/insights/comment-choisir-son-premier-projet-ia/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/comment-choisir-son-premier-projet-ia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/automatiser-saisie-commandes-courriels-pdf-distributeur/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/"/>
@@ -42,7 +58,7 @@
   </url>
   <url>
     <loc>https://sorellpartners.com/fr/insights/automatiser-saisie-commandes-courriels-pdf-distributeur/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/automatiser-saisie-commandes-courriels-pdf-distributeur/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/"/>

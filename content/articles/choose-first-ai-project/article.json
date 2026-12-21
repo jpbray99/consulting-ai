@@ -1,0 +1,130 @@
+{
+  "status": "published",
+  "date_published": "2026-12-21",
+  "date_modified": "2026-12-21",
+  "topic": {
+    "en": "AI strategy",
+    "fr": "Stratégie d’IA"
+  },
+  "keywords": {
+    "en": [
+      "first AI project",
+      "AI use case selection",
+      "AI pilot project",
+      "prioritize AI use cases",
+      "workflow automation"
+    ],
+    "fr": [
+      "premier projet d’IA",
+      "choix des cas d’usage de l’IA",
+      "projet pilote d’IA",
+      "prioriser les projets d’IA",
+      "automatisation des processus"
+    ]
+  },
+  "en": {
+    "slug": "how-to-choose-your-first-ai-project",
+    "title": "How do you choose your first AI project?",
+    "description": "A practical way for mid-sized companies to pick a first AI project: score tasks by frequency, time and error cost, filter for feasibility, then start small.",
+    "tldr": [
+      "Choose a frequent, time-consuming, repeatable task whose errors cost something, not the most impressive idea.",
+      "Score candidates on frequency, time and error cost, then filter on ready inputs and easy checking.",
+      "Avoid first projects that face customers, decide about people, need a data cleanup or have no owner.",
+      "Keep the first version to one team and one step, with a person approving every output.",
+      "Record a baseline before you build, and count how many people use the tool each week."
+    ],
+    "faq": [
+      {
+        "q": "What makes a good first AI project?",
+        "a": "A good first AI project is a task that happens every week, takes real time, follows similar steps each time and has a visible cost when it goes wrong. Its inputs are already digital, a person can check the output quickly, and one manager owns the result. Internal work such as document entry, matching or first drafts usually fits better than anything customers see directly."
+      },
+      {
+        "q": "How long should a first AI project take?",
+        "a": "A first AI project should be scoped so a working version reaches a real team within a few weeks, followed by a few more weeks running beside the current process. If the plan needs many months before anyone uses anything, the scope is too large. Cut it to one team, one document type or one step."
+      },
+      {
+        "q": "Should the first AI project be customer facing?",
+        "a": "Usually not. With an internal project, a colleague reviews the output and catches mistakes before they leave the company. A public chatbot or automatic customer reply exposes errors to customers first and is harder to check. Earn confidence and build your review habits on internal work, then decide whether a customer-facing use is worth it."
+      },
+      {
+        "q": "Who should own the first AI project?",
+        "a": "The manager whose team does the work today should own the first AI project. That person defines what a good result is, frees time for testing and is accountable for adoption. IT approves the tool and the data access, and leadership sets the goal, but a project owned by a committee or by IT alone rarely changes how a team works."
+      },
+      {
+        "q": "How do you know if the first AI project worked?",
+        "a": "Compare a baseline recorded before the project with the same figures after launch: items handled per week, time per item, items returned because of errors, and the age of the oldest waiting item. Add weekly usage by the team. If the numbers improve and people keep using the tool without being asked, the project worked."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "comment-choisir-son-premier-projet-ia",
+    "title": "Comment choisir son premier projet d’IA ?",
+    "description": "Une méthode pratique pour choisir un premier projet d’IA en PME : noter les tâches selon la fréquence, le temps et le coût des erreurs, puis commencer petit.",
+    "tldr": [
+      "Choisissez une tâche fréquente, longue et répétitive dont les erreurs coûtent quelque chose, pas l’idée la plus spectaculaire.",
+      "Notez les candidats selon la fréquence, le temps et le coût des erreurs, puis filtrez selon la disponibilité des données et la facilité de vérification.",
+      "Évitez au début les projets visibles des clients, ceux qui décident du sort de personnes, ceux qui exigent un nettoyage de données et ceux sans responsable.",
+      "Limitez la première version à une équipe et à une étape, avec une personne qui approuve chaque résultat.",
+      "Notez un point de départ avant de construire et comptez combien de personnes utilisent l’outil chaque semaine."
+    ],
+    "faq": [
+      {
+        "q": "Qu’est-ce qui fait un bon premier projet d’IA ?",
+        "a": "Un bon premier projet d’IA porte sur une tâche qui revient chaque semaine, qui prend du temps, qui suit des étapes semblables d’une fois à l’autre et dont les erreurs ont un coût visible. Les données d’entrée sont déjà numériques, une personne peut vérifier le résultat rapidement et un seul gestionnaire en répond. Le travail interne, comme la saisie de documents, le rapprochement ou les premiers jets, convient généralement mieux que ce que les clients voient directement."
+      },
+      {
+        "q": "Combien de temps devrait durer un premier projet d’IA ?",
+        "a": "Un premier projet d’IA devrait être délimité pour qu’une version fonctionnelle arrive dans une vraie équipe en quelques semaines, puis tourne encore quelques semaines à côté du processus actuel. Si le plan prévoit de nombreux mois avant que quelqu’un utilise quoi que ce soit, la portée est trop grande. Ramenez-la à une équipe, à un type de document ou à une étape."
+      },
+      {
+        "q": "Le premier projet d’IA devrait-il s’adresser aux clients ?",
+        "a": "En général, non. Dans un projet interne, un collègue révise le résultat et repère les erreurs avant qu’elles sortent de l’entreprise. Un robot conversationnel public ou une réponse automatique expose d’abord les erreurs aux clients et se vérifie plus difficilement. Bâtissez la confiance et vos habitudes de révision à l’interne, puis décidez si un usage tourné vers les clients en vaut la peine."
+      },
+      {
+        "q": "Qui devrait être responsable du premier projet d’IA ?",
+        "a": "Le gestionnaire dont l’équipe fait le travail aujourd’hui devrait être responsable du premier projet d’IA. Cette personne définit ce qu’est un bon résultat, libère du temps pour les essais et répond de l’adoption. Les TI approuvent l’outil et l’accès aux données, et la direction fixe l’objectif, mais un projet confié à un comité ou aux TI seules change rarement la façon de travailler d’une équipe."
+      },
+      {
+        "q": "Comment savoir si le premier projet d’IA a fonctionné ?",
+        "a": "Comparez un point de départ noté avant le projet avec les mêmes chiffres après le lancement : dossiers traités par semaine, temps par dossier, dossiers retournés à cause d’une erreur et âge du plus vieux dossier en attente. Ajoutez l’utilisation hebdomadaire par l’équipe. Si les chiffres s’améliorent et que les gens continuent d’utiliser l’outil sans qu’on le leur demande, le projet a fonctionné."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "en",
+      "title": "Recommendations for implementing automation",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks",
+      "quote": "don't prioritize automating tasks that require writing complex scripts to account for variable phenomena or that rarely occur"
+    },
+    {
+      "lang": "fr",
+      "title": "Recommandations pour la mise en œuvre de l’automatisation",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/fr-fr/power-platform/well-architected/operational-excellence/automate-tasks",
+      "quote": "ne donnez pas la priorité à l’automatisation des tâches qui nécessitent l’écriture de scripts complexes pour tenir compte de phénomènes variables ou qui se produisent rarement"
+    },
+    {
+      "lang": "both",
+      "title": "Rules of Machine Learning: Best Practices for ML Engineering",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "quote": "Before formalizing what your machine learning system will do, track as much as possible in your current system."
+    },
+    {
+      "lang": "both",
+      "title": "Building effective agents",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "quote": "we recommend finding the simplest solution possible, and only increasing complexity when needed"
+    },
+    {
+      "lang": "both",
+      "title": "NIST AI RMF Playbook: Map",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/map/",
+      "quote": "The business value or context of business use has been clearly defined"
+    }
+  ]
+}

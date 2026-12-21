@@ -1,0 +1,114 @@
+<p class="answer">Pick a task that happens every week, takes real hours, follows the same steps each time, and causes visible cost when it goes wrong. Give it one owner and one number to improve. Keep the first version small enough to run in a few weeks, with a person approving the output. A boring, frequent task usually beats an impressive one.</p>
+
+<p>This guide is for CEOs and operations leaders at companies with 30 to 300 employees who have a list of AI ideas and no clear way to rank them. It gives a simple scoring method, the checks that remove bad candidates, and a way to scope the winner so it reaches daily use.</p>
+
+<h2>Why does the first AI project matter more than the second?</h2>
+
+<p>The first project sets what your people believe about AI in your company. If it saves a team a few hours every week and they can see it, the next three projects find volunteers. If it drags on for months and nobody uses the result, every later idea starts with a handicap.</p>
+
+<p>The first project also builds things you will reuse: an approved tool, a way to connect to your systems, a habit of measuring before and after. That is why the best first project is rarely the most ambitious one. It is the one most likely to be in daily use by next quarter.</p>
+
+<h2>Where should you look for candidates?</h2>
+
+<p>Do not start with the technology. Start with a list of work your teams repeat. Ask each department head one question: "Which tasks do your people do every week that they would happily never do again?" Then sit beside the people doing the work for an hour. The best candidates are often invisible to managers.</p>
+
+<p>Common sources in non-tech companies:</p>
+
+<ul>
+<li>retyping information from emails, PDFs or forms into a system;</li>
+<li>comparing two documents and flagging the differences;</li>
+<li>writing the first draft of a routine reply, quote, report or summary;</li>
+<li>sorting requests in a shared inbox and sending them to the right person;</li>
+<li>chasing missing documents, approvals or signatures;</li>
+<li>building the same weekly report from three exports.</li>
+</ul>
+
+<p>Write each candidate as one sentence with a verb and a volume, for example "enter about 200 supplier invoices a week into the ERP". If you cannot write it that way, it is a theme and not yet a project.</p>
+
+<h2>How do you score the candidates?</h2>
+
+<p>Use three questions for value and two for feasibility. Score each from 1 (low) to 5 (high) with the people who do the work, not in a boardroom.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Question</th><th>Scores 1</th><th>Scores 5</th></tr></thead>
+<tbody>
+<tr><td>How often does it happen?</td><td>A few times a year</td><td>Many times a day</td></tr>
+<tr><td>How much time does each occurrence take, across everyone involved?</td><td>A minute or two</td><td>An hour or more</td></tr>
+<tr><td>What does an error or a delay cost?</td><td>A small annoyance</td><td>Lost revenue, rework or an unhappy customer</td></tr>
+<tr><td>Are the inputs available and consistent?</td><td>Scattered, verbal, different every time</td><td>Digital, in one place, similar each time</td></tr>
+<tr><td>Can a person check the output quickly?</td><td>Checking takes as long as doing</td><td>A glance confirms it</td></tr>
+</tbody>
+</table></div>
+
+<p>Multiply the first three scores to get value. Frequency, time and error cost multiply because a task that scores low on any one of them is rarely worth a project. Then use the last two as a filter: a high-value task with scattered inputs or slow checking goes on the list for later.</p>
+
+<p>Microsoft's guidance on choosing what to automate makes the same point from the other direction. It recommends starting with tasks that are procedural and prone to human error, and warns: <a href="https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks">don't prioritize automating tasks that require writing complex scripts to account for variable phenomena or that rarely occur</a>. Frequent and well defined comes first. Rare and variable waits.</p>
+
+<h2>What does a scored shortlist look like?</h2>
+
+<p>For example, a hypothetical 120-person building supplies distributor might end up with this shortlist after one workshop:</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Candidate</th><th>Frequency</th><th>Time</th><th>Error cost</th><th>Value</th><th>Inputs ready?</th><th>Easy to check?</th></tr></thead>
+<tbody>
+<tr><td>Enter supplier invoices and match them to purchase orders</td><td>5</td><td>3</td><td>3</td><td>45</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Draft replies to routine delivery status questions</td><td>5</td><td>2</td><td>2</td><td>20</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Forecast demand for every product</td><td>2</td><td>4</td><td>5</td><td>40</td><td>No, history is in three systems</td><td>No</td></tr>
+<tr><td>A chatbot on the public website</td><td>3</td><td>1</td><td>4</td><td>12</td><td>Partly</td><td>No, customers see errors first</td></tr>
+</tbody>
+</table></div>
+
+<p>The forecast looks exciting and scores almost as high on value, but it fails both filters. The invoice work wins: it is frequent, the documents already arrive by email, and a clerk can confirm a match in seconds. Our guide to <a href="../automate-invoice-processing-three-way-matching/">invoice processing and three-way matching</a> shows what that project involves.</p>
+
+<h2>Which projects should you avoid first?</h2>
+
+<ul>
+<li><strong>Anything customers see without review.</strong> Start inside the company, where a colleague catches a mistake before it leaves the building.</li>
+<li><strong>Decisions about people.</strong> Hiring, credit, pricing for an individual and similar decisions carry legal duties under privacy and employment laws in both Canada and the US. They are not first projects.</li>
+<li><strong>Projects that need a data cleanup first.</strong> If step one is "merge our three customer lists", that is a data project. Do it, but do not call it your AI pilot.</li>
+<li><strong>Tasks nobody owns.</strong> If no manager will be accountable for the result, nobody will change how they work.</li>
+<li><strong>Tasks you cannot measure.</strong> "Make us more innovative" has no baseline. "Cut quote turnaround from three days to one" does.</li>
+<li><strong>Tasks that need no AI at all.</strong> Sometimes a form, a rule or a template solves the problem. Google's engineering guide to machine learning opens with the advice to launch without it when you can, and to <a href="https://developers.google.com/machine-learning/guides/rules-of-ml">track as much as possible in your current system</a> before you build anything.</li>
+</ul>
+
+<h2>How small should the first version be?</h2>
+
+<p>Smaller than feels comfortable. One team, one document type or one customer group, one step of the process. The goal is to learn in weeks what a large project would take months to reveal.</p>
+
+<p>The same holds for the technology. Anthropic, which builds the Claude models, advises teams building with them to start by <a href="https://www.anthropic.com/research/building-effective-agents">finding the simplest solution possible, and only increasing complexity when needed</a>. For a first project that usually means AI does one clear step, such as reading a document or drafting a reply, ordinary software rules check the result, and a person approves it. Autonomous agents that plan their own steps can wait until you have numbers that justify them.</p>
+
+<p>A workable first scope has four parts:</p>
+
+<ol>
+<li><strong>A narrow slice.</strong> For example, invoices from your twenty largest suppliers, not all invoices.</li>
+<li><strong>A person in the loop.</strong> Every output is reviewed before it counts, at least at the start.</li>
+<li><strong>A side-by-side period.</strong> The tool runs next to the current process for a few weeks so you can compare.</li>
+<li><strong>A stop rule.</strong> Agree in advance what result would make you stop, change course or expand.</li>
+</ol>
+
+<h2>Who should own it, and how do you measure it?</h2>
+
+<p>Give the project to the manager whose team does the work today, not to IT and not to a committee. IT should approve the tool and the data access. The owner decides what "good" looks like and makes the time for the team to test.</p>
+
+<p>Write the purpose down before you build. The NIST AI Risk Management Framework, a voluntary framework published by the US standards agency, lists this as a basic step: <a href="https://airc.nist.gov/airmf-resources/playbook/map/">the business value or context of business use has been clearly defined</a>. One page is enough: what the tool does, who uses it, what data it touches, what it must never do.</p>
+
+<p>Then record a baseline for two or three weeks before anything changes:</p>
+
+<ul>
+<li>how many items the team handles per week;</li>
+<li>how long each one takes, start to finish;</li>
+<li>how many come back because of an error;</li>
+<li>how long the oldest item has been waiting.</li>
+</ul>
+
+<p>Measure the same four figures after launch, plus one more: how many people on the team used the tool this week. A tool nobody opens has saved nothing, whatever the demo showed. If use is low, the fix is usually practice on real work, which is the subject of our guide to <a href="../ai-training-for-non-technical-employees/">AI training for non-technical employees</a>.</p>
+
+<h2>What happens after the first project?</h2>
+
+<p>Hold a short review with three possible outcomes: expand it to more of the same work, adjust it and run another few weeks, or stop. Stopping a project that did not pay off is a good result when it happens early and cheaply.</p>
+
+<p>Then return to the scored list. The second project is usually faster, because the tool is approved, the connection to your system exists, and people have seen one thing work. Keep the list alive: ask teams to add candidates as they notice them, and rescore twice a year.</p>
+
+<h2>How does Sorell help?</h2>
+
+<p>We run the scoring workshop with your managers and the people doing the work, test the top candidate on your own documents, and build the first version around the systems you already have. If the best first step is training or a simple rule and not a custom build, we say so.</p>

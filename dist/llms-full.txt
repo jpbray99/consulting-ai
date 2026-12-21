@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [How do you choose your first AI project?](https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/): A practical way for mid-sized companies to pick a first AI project: score tasks by frequency, time and error cost, filter for feasibility, then start small.
 - [How can a distributor automate order entry from emails and PDFs?](https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/): How distributors can turn emailed and PDF purchase orders into ERP orders with AI: the steps, the checks, the exception queue and how to measure accuracy.
 - [When should a company replace a critical spreadsheet with an internal app?](https://sorellpartners.com/insights/replace-critical-spreadsheet-with-internal-app/): How to tell when a spreadsheet has become a business risk, what to fix in Excel first, what an internal app adds, and how to switch without disruption.
 - [What does good AI training for non-technical employees look like?](https://sorellpartners.com/insights/ai-training-for-non-technical-employees/): A practical guide for CEOs and HR leads: how to train non-technical staff on AI with their own work, approved tools, clear data rules and adoption you can measure.
@@ -29,6 +30,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Comment choisir son premier projet d’IA ?](https://sorellpartners.com/fr/insights/comment-choisir-son-premier-projet-ia/): Une méthode pratique pour choisir un premier projet d’IA en PME : noter les tâches selon la fréquence, le temps et le coût des erreurs, puis commencer petit.
 - [Comment automatiser la saisie des commandes reçues par courriel et PDF ?](https://sorellpartners.com/fr/insights/automatiser-saisie-commandes-courriels-pdf-distributeur/): Comment un distributeur peut transformer les commandes reçues par courriel et PDF en commandes ERP grâce à l’IA : étapes, contrôles, exceptions et exactitude.
 - [Quand remplacer un chiffrier critique par une application interne ?](https://sorellpartners.com/fr/insights/remplacer-chiffrier-critique-application-interne/): Comment savoir qu’un chiffrier est devenu un risque, quoi corriger d’abord dans Excel, ce qu’ajoute une application interne et comment faire la transition.
 - [Former des employés non techniques à l’IA : qu’est-ce qui fonctionne ?](https://sorellpartners.com/fr/insights/formation-ia-employes-non-techniques/): Guide pour PDG et responsables RH : former le personnel à l’IA sur son propre travail, avec des outils approuvés, des règles claires et une adoption mesurable.
@@ -46,10 +48,164 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 # Full articles (English)
 
+## How do you choose your first AI project?
+
+URL: https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/
+Published: 2026-12-21  Updated: 2026-12-21
+
+Short answer:
+- Choose a frequent, time-consuming, repeatable task whose errors cost something, not the most impressive idea.
+- Score candidates on frequency, time and error cost, then filter on ready inputs and easy checking.
+- Avoid first projects that face customers, decide about people, need a data cleanup or have no owner.
+- Keep the first version to one team and one step, with a person approving every output.
+- Record a baseline before you build, and count how many people use the tool each week.
+
+Pick a task that happens every week, takes real hours, follows the same steps each time, and causes visible cost when it goes wrong. Give it one owner and one number to improve. Keep the first version small enough to run in a few weeks, with a person approving the output. A boring, frequent task usually beats an impressive one.
+
+This guide is for CEOs and operations leaders at companies with 30 to 300 employees who have a list of AI ideas and no clear way to rank them. It gives a simple scoring method, the checks that remove bad candidates, and a way to scope the winner so it reaches daily use.
+
+### Why does the first AI project matter more than the second?
+
+The first project sets what your people believe about AI in your company. If it saves a team a few hours every week and they can see it, the next three projects find volunteers. If it drags on for months and nobody uses the result, every later idea starts with a handicap.
+
+The first project also builds things you will reuse: an approved tool, a way to connect to your systems, a habit of measuring before and after. That is why the best first project is rarely the most ambitious one. It is the one most likely to be in daily use by next quarter.
+
+### Where should you look for candidates?
+
+Do not start with the technology. Start with a list of work your teams repeat. Ask each department head one question: "Which tasks do your people do every week that they would happily never do again?" Then sit beside the people doing the work for an hour. The best candidates are often invisible to managers.
+
+Common sources in non-tech companies:
+
+- retyping information from emails, PDFs or forms into a system;
+
+- comparing two documents and flagging the differences;
+
+- writing the first draft of a routine reply, quote, report or summary;
+
+- sorting requests in a shared inbox and sending them to the right person;
+
+- chasing missing documents, approvals or signatures;
+
+- building the same weekly report from three exports.
+
+Write each candidate as one sentence with a verb and a volume, for example "enter about 200 supplier invoices a week into the ERP". If you cannot write it that way, it is a theme and not yet a project.
+
+### How do you score the candidates?
+
+Use three questions for value and two for feasibility. Score each from 1 (low) to 5 (high) with the people who do the work, not in a boardroom.
+
+ | | Question | Scores 1 | Scores 5
+
+ | How often does it happen? | A few times a year | Many times a day
+
+ | How much time does each occurrence take, across everyone involved? | A minute or two | An hour or more
+
+ | What does an error or a delay cost? | A small annoyance | Lost revenue, rework or an unhappy customer
+
+ | Are the inputs available and consistent? | Scattered, verbal, different every time | Digital, in one place, similar each time
+
+ | Can a person check the output quickly? | Checking takes as long as doing | A glance confirms it
+
+Multiply the first three scores to get value. Frequency, time and error cost multiply because a task that scores low on any one of them is rarely worth a project. Then use the last two as a filter: a high-value task with scattered inputs or slow checking goes on the list for later.
+
+Microsoft's guidance on choosing what to automate makes the same point from the other direction. It recommends starting with tasks that are procedural and prone to human error, and warns: don't prioritize automating tasks that require writing complex scripts to account for variable phenomena or that rarely occur. Frequent and well defined comes first. Rare and variable waits.
+
+### What does a scored shortlist look like?
+
+For example, a hypothetical 120-person building supplies distributor might end up with this shortlist after one workshop:
+
+ | | Candidate | Frequency | Time | Error cost | Value | Inputs ready? | Easy to check?
+
+ | Enter supplier invoices and match them to purchase orders | 5 | 3 | 3 | 45 | Yes | Yes
+
+ | Draft replies to routine delivery status questions | 5 | 2 | 2 | 20 | Yes | Yes
+
+ | Forecast demand for every product | 2 | 4 | 5 | 40 | No, history is in three systems | No
+
+ | A chatbot on the public website | 3 | 1 | 4 | 12 | Partly | No, customers see errors first
+
+The forecast looks exciting and scores almost as high on value, but it fails both filters. The invoice work wins: it is frequent, the documents already arrive by email, and a clerk can confirm a match in seconds. Our guide to invoice processing and three-way matching shows what that project involves.
+
+### Which projects should you avoid first?
+
+- Anything customers see without review. Start inside the company, where a colleague catches a mistake before it leaves the building.
+
+- Decisions about people. Hiring, credit, pricing for an individual and similar decisions carry legal duties under privacy and employment laws in both Canada and the US. They are not first projects.
+
+- Projects that need a data cleanup first. If step one is "merge our three customer lists", that is a data project. Do it, but do not call it your AI pilot.
+
+- Tasks nobody owns. If no manager will be accountable for the result, nobody will change how they work.
+
+- Tasks you cannot measure. "Make us more innovative" has no baseline. "Cut quote turnaround from three days to one" does.
+
+- Tasks that need no AI at all. Sometimes a form, a rule or a template solves the problem. Google's engineering guide to machine learning opens with the advice to launch without it when you can, and to track as much as possible in your current system before you build anything.
+
+### How small should the first version be?
+
+Smaller than feels comfortable. One team, one document type or one customer group, one step of the process. The goal is to learn in weeks what a large project would take months to reveal.
+
+The same holds for the technology. Anthropic, which builds the Claude models, advises teams building with them to start by finding the simplest solution possible, and only increasing complexity when needed. For a first project that usually means AI does one clear step, such as reading a document or drafting a reply, ordinary software rules check the result, and a person approves it. Autonomous agents that plan their own steps can wait until you have numbers that justify them.
+
+A workable first scope has four parts:
+
+- A narrow slice. For example, invoices from your twenty largest suppliers, not all invoices.
+
+- A person in the loop. Every output is reviewed before it counts, at least at the start.
+
+- A side-by-side period. The tool runs next to the current process for a few weeks so you can compare.
+
+- A stop rule. Agree in advance what result would make you stop, change course or expand.
+
+### Who should own it, and how do you measure it?
+
+Give the project to the manager whose team does the work today, not to IT and not to a committee. IT should approve the tool and the data access. The owner decides what "good" looks like and makes the time for the team to test.
+
+Write the purpose down before you build. The NIST AI Risk Management Framework, a voluntary framework published by the US standards agency, lists this as a basic step: the business value or context of business use has been clearly defined. One page is enough: what the tool does, who uses it, what data it touches, what it must never do.
+
+Then record a baseline for two or three weeks before anything changes:
+
+- how many items the team handles per week;
+
+- how long each one takes, start to finish;
+
+- how many come back because of an error;
+
+- how long the oldest item has been waiting.
+
+Measure the same four figures after launch, plus one more: how many people on the team used the tool this week. A tool nobody opens has saved nothing, whatever the demo showed. If use is low, the fix is usually practice on real work, which is the subject of our guide to AI training for non-technical employees.
+
+### What happens after the first project?
+
+Hold a short review with three possible outcomes: expand it to more of the same work, adjust it and run another few weeks, or stop. Stopping a project that did not pay off is a good result when it happens early and cheaply.
+
+Then return to the scored list. The second project is usually faster, because the tool is approved, the connection to your system exists, and people have seen one thing work. Keep the list alive: ask teams to add candidates as they notice them, and rescore twice a year.
+
+### How does Sorell help?
+
+We run the scoring workshop with your managers and the people doing the work, test the top candidate on your own documents, and build the first version around the systems you already have. If the best first step is training or a simple rule and not a custom build, we say so.
+
+FAQ:
+Q: What makes a good first AI project?
+A: A good first AI project is a task that happens every week, takes real time, follows similar steps each time and has a visible cost when it goes wrong. Its inputs are already digital, a person can check the output quickly, and one manager owns the result. Internal work such as document entry, matching or first drafts usually fits better than anything customers see directly.
+Q: How long should a first AI project take?
+A: A first AI project should be scoped so a working version reaches a real team within a few weeks, followed by a few more weeks running beside the current process. If the plan needs many months before anyone uses anything, the scope is too large. Cut it to one team, one document type or one step.
+Q: Should the first AI project be customer facing?
+A: Usually not. With an internal project, a colleague reviews the output and catches mistakes before they leave the company. A public chatbot or automatic customer reply exposes errors to customers first and is harder to check. Earn confidence and build your review habits on internal work, then decide whether a customer-facing use is worth it.
+Q: Who should own the first AI project?
+A: The manager whose team does the work today should own the first AI project. That person defines what a good result is, frees time for testing and is accountable for adoption. IT approves the tool and the data access, and leadership sets the goal, but a project owned by a committee or by IT alone rarely changes how a team works.
+Q: How do you know if the first AI project worked?
+A: Compare a baseline recorded before the project with the same figures after launch: items handled per week, time per item, items returned because of errors, and the age of the oldest waiting item. Add weekly usage by the team. If the numbers improve and people keep using the tool without being asked, the project worked.
+
+Sources:
+- Recommendations for implementing automation: https://learn.microsoft.com/en-us/power-platform/well-architected/operational-excellence/automate-tasks
+- Rules of Machine Learning: Best Practices for ML Engineering: https://developers.google.com/machine-learning/guides/rules-of-ml
+- Building effective agents: https://www.anthropic.com/research/building-effective-agents
+- NIST AI RMF Playbook: Map: https://airc.nist.gov/airmf-resources/playbook/map/
+
 ## How can a distributor automate order entry from emails and PDFs?
 
 URL: https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/
-Published: 2026-12-20  Updated: 2026-12-20
+Published: 2026-12-20  Updated: 2026-12-21
 
 Short answer:
 - Let AI read emails and PDFs, but let ordinary rules check customers, items, units, prices and duplicates.
@@ -187,7 +343,7 @@ Sources:
 - FAQ for Sales Order Agent: https://learn.microsoft.com/en-us/dynamics365/business-central/faqs-sales-order-taker-agent
 - Interpret and improve model accuracy and confidence scores: https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/concept-accuracy-confidence
 - Supply Chain Transaction Flow: https://x12.org/flow/supply-chain
-- LLM01:2025 Prompt Injection: https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+- LLM01:2025 Prompt Injection: https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM01_PromptInjection.md
 - UCC § 2-207. Additional Terms in Acceptance or Confirmation: https://www.law.cornell.edu/ucc/2/2-207
 
 ## When should a company replace a critical spreadsheet with an internal app?

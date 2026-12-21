@@ -1,7 +1,7 @@
 {
   "status": "published",
   "date_published": "2026-12-20",
-  "date_modified": "2026-12-20",
+  "date_modified": "2026-12-21",
   "topic": {
     "en": "Workflow automation",
     "fr": "Automatisation des processus"
@@ -136,8 +136,8 @@
     {
       "lang": "both",
       "title": "LLM01:2025 Prompt Injection",
-      "publisher": "OWASP Gen AI Security Project",
-      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "publisher": "OWASP Top 10 for LLM Applications (official repository)",
+      "url": "https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM01_PromptInjection.md",
       "quote": "Indirect prompt injections occur when an LLM accepts input from external sources, such as websites or files."
     },
     {
