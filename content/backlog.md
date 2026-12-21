@@ -23,7 +23,7 @@ Format: `- [ ] <article-id> | <buyer question> | <reader> | <angle / must cover>
 - [x] 2026-12-17 ai-training-for-employees-what-works | What does good AI training for non-technical employees look like? | CEO, HR lead | hands-on with own work, approved tools, data rules, measuring adoption
 - [x] 2026-12-19 replace-spreadsheets-internal-app | When should a company replace a critical spreadsheet with an internal app? | COO, CFO | signs, risks of spreadsheet processes, what the app adds
 - [x] 2026-12-20 distribution-order-entry-automation | How can a distributor automate order entry from emails and PDFs? | COO, sales ops | email and PDF parsing, ERP push, exception queue, accuracy checks
-- [~] choose-first-ai-project | How do you choose your first AI project? | CEO | frequency x time x error cost, owner, measurable, small scope
+- [x] 2026-12-21 choose-first-ai-project | How do you choose your first AI project? | CEO | frequency x time x error cost, owner, measurable, small scope
 - [ ] chatgpt-business-vs-copilot | ChatGPT Business or Microsoft 365 Copilot: which should a mid-sized company roll out? | CEO, IT lead | data terms, M365 integration, admin controls, official pricing pages
 - [ ] accounting-firm-workflow-automation | Which workflows can an accounting firm automate with AI without touching professional judgment? | managing partner, firm COO | intake, document collection, reconciliation prep, reminders; AICPA or CPA Canada source
 - [ ] month-end-close-automation | Which month-end close tasks can finance teams automate with AI? | CFO, controller | reconciliation prep, accruals support, variance commentary drafts, controls
