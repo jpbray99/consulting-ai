@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [ChatGPT Business or Microsoft 365 Copilot: which should you roll out?](https://sorellpartners.com/insights/chatgpt-business-vs-microsoft-365-copilot/): ChatGPT Business or Microsoft 365 Copilot for a 30 to 300 person company: prices, data terms, admin limits, permissions to fix first and a four-week pilot plan.
 - [How do you choose your first AI project?](https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/): A practical way for mid-sized companies to pick a first AI project: score tasks by frequency, time and error cost, filter for feasibility, then start small.
 - [How can a distributor automate order entry from emails and PDFs?](https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/): How distributors can turn emailed and PDF purchase orders into ERP orders with AI: the steps, the checks, the exception queue and how to measure accuracy.
 - [When should a company replace a critical spreadsheet with an internal app?](https://sorellpartners.com/insights/replace-critical-spreadsheet-with-internal-app/): How to tell when a spreadsheet has become a business risk, what to fix in Excel first, what an internal app adds, and how to switch without disruption.
@@ -30,6 +31,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [ChatGPT Business ou Microsoft 365 Copilot : lequel déployer ?](https://sorellpartners.com/fr/insights/chatgpt-business-ou-microsoft-365-copilot/): ChatGPT Business ou Microsoft 365 Copilot pour une entreprise de 30 à 300 employés : prix, données, limites, droits d’accès à corriger et plan de projet pilote.
 - [Comment choisir son premier projet d’IA ?](https://sorellpartners.com/fr/insights/comment-choisir-son-premier-projet-ia/): Une méthode pratique pour choisir un premier projet d’IA en PME : noter les tâches selon la fréquence, le temps et le coût des erreurs, puis commencer petit.
 - [Comment automatiser la saisie des commandes reçues par courriel et PDF ?](https://sorellpartners.com/fr/insights/automatiser-saisie-commandes-courriels-pdf-distributeur/): Comment un distributeur peut transformer les commandes reçues par courriel et PDF en commandes ERP grâce à l’IA : étapes, contrôles, exceptions et exactitude.
 - [Quand remplacer un chiffrier critique par une application interne ?](https://sorellpartners.com/fr/insights/remplacer-chiffrier-critique-application-interne/): Comment savoir qu’un chiffrier est devenu un risque, quoi corriger d’abord dans Excel, ce qu’ajoute une application interne et comment faire la transition.
@@ -47,6 +49,161 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## ChatGPT Business or Microsoft 365 Copilot: which should you roll out?
+
+URL: https://sorellpartners.com/insights/chatgpt-business-vs-microsoft-365-copilot/
+Published: 2026-12-22  Updated: 2026-12-22
+
+Short answer:
+- Choose Copilot first if daily work happens in Outlook, Teams, SharePoint and Office files. Choose ChatGPT Business first if your tools are mixed or the work is mostly drafting, analysis and research.
+- Neither vendor trains its models on your business data by default, so data training is not the tie-breaker.
+- Clean up SharePoint and Teams permissions before turning on Copilot: it can surface anything a user is already allowed to open.
+- New ChatGPT Business subscriptions stop at 200 paid seats and do not include automatic user provisioning.
+- Run both on the same real tasks with a small group for four weeks, then buy seats by role.
+
+If your company lives in Outlook, Teams, SharePoint and Excel, and your file permissions are in good order, start with Microsoft Copilot. If your work is spread across many tools, or you mainly want a strong general assistant for writing, analysis and research, start with ChatGPT Business. Both keep your business data out of model training by default, and seat prices are close. Fit with daily work should decide it, after a short pilot.
+
+This guide is for CEOs, finance leads and IT leads at companies with 30 to 300 employees in Canada and the United States. The facts below come from the vendors' own pages, read on December 22, 2026. Both vendors change plans often, so confirm prices and terms before you sign.
+
+### What exactly are you comparing?
+
+The names have shifted, which makes comparisons confusing. ChatGPT Business is the plan that was called ChatGPT Team until August 2025. Microsoft's own documentation now mostly says "Microsoft Copilot" for the paid assistant many buyers know as Microsoft 365 Copilot. Smaller companies will see it sold as Microsoft 365 Copilot Business, or bundled into Microsoft 365 Business Standard and Business Premium.
+
+There is also Copilot Chat, which Microsoft describes as included at no additional cost with eligible Microsoft 365 plans. It is web-grounded. The paid license adds the deeper work-data features, including Copilot in Teams, Word, Excel and PowerPoint. Check whether your staff already have Copilot Chat before you buy anything.
+
+### How do the two compare side by side?
+
+ | | Question | ChatGPT Business | Microsoft Copilot (business plans)
+
+ | Where people use it | Its own workspace on web, desktop and mobile, with connected apps | Inside Outlook, Teams, Word, Excel and PowerPoint, plus a chat app
+
+ | Company data | Through apps you connect, such as SharePoint | Email, files, chats, meetings and calendar in Microsoft 365, plus connectors
+
+ | Training on your data | Not by default | Not used to train foundation models
+
+ | Single sign-on | Included | Uses your Microsoft 365 sign-in
+
+ | Automatic user provisioning | Not in a standalone Business plan | Accounts and licenses are managed in Microsoft 365
+
+ | Size limit | 200 paid seats for newer subscriptions | Business Standard and Premium are built for up to 300 users
+
+ | Best starting point when | Your tools are mixed, or the work is mostly drafting, analysis and research | Your work already happens in Microsoft 365
+
+The seat limit matters if you are growing. OpenAI says that since August 24, 2026, a ChatGPT Business subscription is capped at 200 paid Standard and Premium seats in total, and points larger teams to ChatGPT Enterprise. A 250-person company that wants a seat for everyone is therefore shopping for Enterprise, not Business.
+
+### What does each one cost?
+
+These are US list prices per user per month. Taxes, currency and reseller terms will change your number.
+
+ | | Plan | Paid annually | Paid monthly
+
+ | ChatGPT Business, Standard seat | $20 | $25
+
+ | ChatGPT Business, Premium seat | $100 | $125
+
+ | Microsoft 365 Copilot Business (Office apps not included) | $21, on promotion at $18 | $25.20
+
+ | Microsoft 365 Business Standard with Copilot | $23.50 | $28.20
+
+ | Microsoft 365 Business Premium with Copilot | $32 | $38.40
+
+Three things to notice before you compare totals:
+
+- The promotion ends soon. Microsoft's page says the discount runs between July 1, 2026, and December 31, 2026, needs an annual commitment and applies to the first year only. Budget for the regular price, and do not let the date rush a decision you have not tested.
+
+- Bundles can change the math. The Business Standard and Premium bundles include the Office apps, email and Teams. If you already pay for Microsoft 365, compare the price of moving to the bundle with the price of adding Copilot separately.
+
+- Both can bill for extra usage. Microsoft bills some advanced features, such as Copilot Cowork, by usage. OpenAI sells workspace credits for use beyond a seat's included limits. Ask who can turn these on, and set a spending limit on day one.
+
+For example, a hypothetical 100-person company paying annually for everyone would pay about $24,000 a year for ChatGPT Business Standard seats, or about $25,200 for Copilot Business at the regular price, on top of its Microsoft 365 plan. The gap is small. Seats that nobody uses will cost you more than choosing the pricier option.
+
+### Is your company data safe in ChatGPT Business and Copilot?
+
+On the question most executives ask first, the two are alike. OpenAI says of its business products: "We do not train our models on your data by default". Microsoft says prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Both offer a data processing addendum, the contract your privacy lead will ask for. Personal accounts are a different matter, which is one good reason to give people a company tool.
+
+The differences are in the details:
+
+- Web searches in Copilot. When Copilot searches the web, it sends a short query to Bing with user and tenant identifiers removed. Microsoft notes that web queries have their own data handling practices, separate from the terms that cover your prompts.
+
+- Where processing happens. Microsoft says customers outside the EU may have their queries processed in the US, EU, or other regions. If a client contract requires processing in one country, raise it with either vendor before you buy.
+
+- Health information in the US. OpenAI lists business associate agreements among the options that need a contracted offering instead of self-serve ChatGPT Business. Microsoft says Copilot supports HIPAA compliance when properly configured, but not for web search queries.
+
+Whichever you choose, laws such as GDPR, CCPA and PIPEDA still apply to what your people put in. This is practical guidance, not legal advice.
+
+### Are your Microsoft 365 permissions ready for Copilot?
+
+This is the step companies are most tempted to skip. Copilot only surfaces organizational data to which individual users have at least view permissions. That is a sound rule, and it also means Copilot is only as careful as your sharing settings. If a salary file sits in a SharePoint folder that everyone can open, nobody may have noticed. An assistant that searches everything can bring it up in an answer.
+
+Before you turn Copilot on, have IT:
+
+- list SharePoint sites and Teams that are open to the whole company;
+
+- check who can open HR, payroll, legal and executive folders;
+
+- remove "anyone with the link" sharing on sensitive files;
+
+- archive old sites, so outdated policies and price lists do not appear in answers.
+
+ChatGPT Business raises the same issue as soon as you connect it to SharePoint. OpenAI says it only retrieves content the relevant Microsoft account is already allowed to access. The practical difference is timing: with ChatGPT Business you can begin with nothing connected and add sources one at a time.
+
+### Which admin controls will IT care about?
+
+Single sign-on is included with ChatGPT Business, so staff can use the same login as everything else. The limit is on the way in and out. A standalone Business plan does not include SCIM, the standard that adds and removes users automatically from your directory. Someone has to remove departing employees from the workspace, so put it on the offboarding checklist.
+
+Copilot is managed where IT already works. It follows existing identities and permissions, and Microsoft says it can inherit sensitivity labels, apply retention policies and support audits, with the exact controls depending on your subscription plan. Do not assume that a feature shown in an enterprise demo is in your business plan. Ask for it in writing.
+
+### How should you run a pilot before rolling out?
+
+Four weeks and a small group will tell you more than any comparison table, including this one.
+
+- Pick 10 to 20 people from three or four teams, including a sceptic or two.
+
+- Choose five real tasks per team. Finance might take variance commentary, sales might take quote follow-ups, operations might take meeting summaries.
+
+- Run the same tasks in both tools. Monthly billing costs a little more per seat and avoids a one-year commitment.
+
+- Record three things: time taken, how much correction the result needed, and whether the person chose to use the tool again the next week.
+
+- Decide by team. Look at who used it without being reminded, then buy seats for those roles first.
+
+Budget time for practice as well as licenses. Our guide to AI training for non-technical employees covers how to build sessions around each team's own work.
+
+### Can you use both, and when is neither enough?
+
+Using both is reasonable when the split is clear: Copilot for people who spend the day in email, meetings and Office files, ChatGPT Business for a smaller group doing research, analysis or writing across many tools. Avoid paying for two seats per person by default. Set one primary tool for each role, and write down which data may go into which tool.
+
+Neither one is the right answer for high-volume, repeated processes. An assistant helps one person with one task at a time. If your team retypes hundreds of orders or invoices a month, you need a workflow with checks, an exception queue and a connection to your ERP. Our article on choosing your first AI project helps you tell the two apart.
+
+### How does Sorell help?
+
+We help mid-sized companies pick and roll out the right assistant: a side-by-side pilot on your own tasks, a permissions check before launch, a one-page set of data rules, and hands-on training by team. When the pilot shows that a process needs automation or a custom internal app instead of a chat window, we build that too.
+
+FAQ:
+Q: Is ChatGPT Business or Microsoft Copilot better for a mid-sized company?
+A: It depends on where the work happens. Microsoft Copilot suits companies whose email, meetings and files are already in Microsoft 365. ChatGPT Business suits companies with mixed tools, or teams that mostly need help with drafting, analysis and research. A four-week pilot with the same real tasks in both tools is the most reliable way to decide.
+Q: Do ChatGPT Business and Copilot train on company data?
+A: Not by default. OpenAI says it does not train its models on ChatGPT Business data by default, unless a customer opts in to sharing it. Microsoft says prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Personal accounts follow different rules, so staff should use the company account.
+Q: How many users can a ChatGPT Business subscription have?
+A: OpenAI caps new ChatGPT Business subscriptions at 200 paid Standard and Premium seats combined, a limit in place since August 24, 2026. Workspaces created before that date keep their previous limit. Companies that need more seats are directed to ChatGPT Enterprise, which is sold through a contract.
+Q: Can Copilot show employees files they should not see?
+A: Copilot only surfaces data a user already has permission to view. The risk is files that were shared too widely by mistake, because an assistant makes them much easier to find. Review company-wide SharePoint sites, Teams and sharing links, especially for HR, payroll and legal folders, before turning Copilot on.
+Q: Do you need Microsoft 365 to use Microsoft 365 Copilot Business?
+A: Microsoft says Copilot can be purchased without a qualifying Microsoft 365 subscription, but the Copilot Business plan does not include the Office apps, and the experience depends on the apps each user is licensed for. A company that does not use Microsoft 365 will get much less from it than one that does.
+Q: Can a company use both ChatGPT Business and Copilot?
+A: Yes, if each role has one primary tool. A common split is Copilot for people who work in email, meetings and Office files all day, and ChatGPT Business for a smaller group doing research and analysis across many tools. Write down which data may go into which tool, and avoid buying two seats per person by default.
+
+Sources:
+- ChatGPT Business overview: https://help.openai.com/en/articles/8792828-chatgpt-business-overview
+- ChatGPT Business general FAQ: https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq
+- Setting up single sign-on (SSO) for ChatGPT Business: https://help.openai.com/en/articles/11489188-setting-up-single-sign-on-sso-for-chatgpt-business
+- SharePoint app and setup in ChatGPT: https://help.openai.com/en/articles/12143177-sharepoint-app-and-setup-in-chatgpt
+- Enterprise privacy at OpenAI: https://openai.com/enterprise-privacy/
+- Microsoft Copilot plans and pricing for business: https://www.microsoft.com/en-us/copilot/pricing/business
+- Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat: https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection
+- Data, privacy, and security for Microsoft Copilot: https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy
+- What you need to use Microsoft Copilot: https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options
 
 ## How do you choose your first AI project?
 

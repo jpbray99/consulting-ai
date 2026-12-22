@@ -1,0 +1,187 @@
+{
+  "status": "published",
+  "date_published": "2026-12-22",
+  "date_modified": "2026-12-22",
+  "topic": {
+    "en": "AI tools",
+    "fr": "Outils d’IA"
+  },
+  "keywords": {
+    "en": [
+      "ChatGPT Business vs Copilot",
+      "Microsoft 365 Copilot Business",
+      "ChatGPT Business pricing",
+      "AI assistant for mid-sized companies",
+      "Copilot permissions"
+    ],
+    "fr": [
+      "ChatGPT Business ou Copilot",
+      "Microsoft 365 Copilot Business",
+      "prix de ChatGPT Business",
+      "assistant d’IA pour entreprise",
+      "droits d’accès Copilot"
+    ]
+  },
+  "en": {
+    "slug": "chatgpt-business-vs-microsoft-365-copilot",
+    "title": "ChatGPT Business or Microsoft 365 Copilot: which should you roll out?",
+    "description": "ChatGPT Business or Microsoft 365 Copilot for a 30 to 300 person company: prices, data terms, admin limits, permissions to fix first and a four-week pilot plan.",
+    "tldr": [
+      "Choose Copilot first if daily work happens in Outlook, Teams, SharePoint and Office files. Choose ChatGPT Business first if your tools are mixed or the work is mostly drafting, analysis and research.",
+      "Neither vendor trains its models on your business data by default, so data training is not the tie-breaker.",
+      "Clean up SharePoint and Teams permissions before turning on Copilot: it can surface anything a user is already allowed to open.",
+      "New ChatGPT Business subscriptions stop at 200 paid seats and do not include automatic user provisioning.",
+      "Run both on the same real tasks with a small group for four weeks, then buy seats by role."
+    ],
+    "faq": [
+      {
+        "q": "Is ChatGPT Business or Microsoft Copilot better for a mid-sized company?",
+        "a": "It depends on where the work happens. Microsoft Copilot suits companies whose email, meetings and files are already in Microsoft 365. ChatGPT Business suits companies with mixed tools, or teams that mostly need help with drafting, analysis and research. A four-week pilot with the same real tasks in both tools is the most reliable way to decide."
+      },
+      {
+        "q": "Do ChatGPT Business and Copilot train on company data?",
+        "a": "Not by default. OpenAI says it does not train its models on ChatGPT Business data by default, unless a customer opts in to sharing it. Microsoft says prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Personal accounts follow different rules, so staff should use the company account."
+      },
+      {
+        "q": "How many users can a ChatGPT Business subscription have?",
+        "a": "OpenAI caps new ChatGPT Business subscriptions at 200 paid Standard and Premium seats combined, a limit in place since August 24, 2026. Workspaces created before that date keep their previous limit. Companies that need more seats are directed to ChatGPT Enterprise, which is sold through a contract."
+      },
+      {
+        "q": "Can Copilot show employees files they should not see?",
+        "a": "Copilot only surfaces data a user already has permission to view. The risk is files that were shared too widely by mistake, because an assistant makes them much easier to find. Review company-wide SharePoint sites, Teams and sharing links, especially for HR, payroll and legal folders, before turning Copilot on."
+      },
+      {
+        "q": "Do you need Microsoft 365 to use Microsoft 365 Copilot Business?",
+        "a": "Microsoft says Copilot can be purchased without a qualifying Microsoft 365 subscription, but the Copilot Business plan does not include the Office apps, and the experience depends on the apps each user is licensed for. A company that does not use Microsoft 365 will get much less from it than one that does."
+      },
+      {
+        "q": "Can a company use both ChatGPT Business and Copilot?",
+        "a": "Yes, if each role has one primary tool. A common split is Copilot for people who work in email, meetings and Office files all day, and ChatGPT Business for a smaller group doing research and analysis across many tools. Write down which data may go into which tool, and avoid buying two seats per person by default."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "chatgpt-business-ou-microsoft-365-copilot",
+    "title": "ChatGPT Business ou Microsoft 365 Copilot : lequel déployer ?",
+    "description": "ChatGPT Business ou Microsoft 365 Copilot pour une entreprise de 30 à 300 employés : prix, données, limites, droits d’accès à corriger et plan de projet pilote.",
+    "tldr": [
+      "Commencez par Copilot si le travail se fait dans Outlook, Teams, SharePoint et les fichiers Office. Commencez par ChatGPT Business si vos outils sont variés ou si le travail consiste surtout à rédiger, analyser et chercher.",
+      "Par défaut, aucun des deux fournisseurs n’entraîne ses modèles sur vos données d’entreprise : ce n’est donc pas ce qui les départage.",
+      "Faites le ménage des droits d’accès dans SharePoint et Teams avant d’activer Copilot : il peut faire ressortir tout ce qu’un utilisateur a déjà le droit d’ouvrir.",
+      "Les nouveaux abonnements ChatGPT Business plafonnent à 200 licences payantes et n’incluent pas la gestion automatique des comptes.",
+      "Mettez les deux à l’essai sur les mêmes vraies tâches pendant quatre semaines, puis achetez des licences par rôle."
+    ],
+    "faq": [
+      {
+        "q": "Entre ChatGPT Business et Microsoft Copilot, lequel convient le mieux à une entreprise de taille moyenne ?",
+        "a": "Tout dépend de l’endroit où se fait le travail. Microsoft Copilot convient aux entreprises dont les courriels, les réunions et les fichiers sont déjà dans Microsoft 365. ChatGPT Business convient aux entreprises qui ont des outils variés, ou aux équipes qui ont surtout besoin d’aide pour rédiger, analyser et chercher. Un projet pilote de quatre semaines, avec les mêmes vraies tâches dans les deux outils, reste la façon la plus fiable de trancher."
+      },
+      {
+        "q": "ChatGPT Business et Copilot s’entraînent-ils sur les données de l’entreprise ?",
+        "a": "Pas par défaut. OpenAI indique ne pas entraîner ses modèles sur les données de ChatGPT Business par défaut, sauf si le client accepte de les partager. Microsoft indique que les invites, les réponses et les données accessibles par Microsoft Graph ne servent pas à entraîner les modèles de base. Les comptes personnels suivent d’autres règles : les employés devraient donc utiliser le compte de l’entreprise."
+      },
+      {
+        "q": "Combien d’utilisateurs un abonnement ChatGPT Business peut-il compter ?",
+        "a": "OpenAI limite les nouveaux abonnements ChatGPT Business à 200 licences payantes, Standard et Premium confondues, depuis le 24 août 2026. Les espaces de travail créés avant cette date conservent leur limite précédente. Les entreprises qui ont besoin de plus de licences sont dirigées vers ChatGPT Enterprise, vendu par contrat."
+      },
+      {
+        "q": "Copilot peut-il montrer à des employés des fichiers qu’ils ne devraient pas voir ?",
+        "a": "Copilot n’affiche que les données qu’un utilisateur a déjà le droit de consulter. Le risque vient des fichiers partagés trop largement par erreur, car un assistant les rend beaucoup plus faciles à trouver. Avant d’activer Copilot, passez en revue les sites SharePoint, les équipes Teams et les liens de partage ouverts à toute l’entreprise, surtout pour les RH, la paie et les affaires juridiques."
+      },
+      {
+        "q": "Faut-il Microsoft 365 pour utiliser Microsoft 365 Copilot Business ?",
+        "a": "Microsoft indique que Copilot peut être acheté sans abonnement Microsoft 365 admissible, mais le forfait Copilot Business ne comprend pas les applications Office, et l’expérience dépend des applications pour lesquelles chaque utilisateur a une licence. Une entreprise qui n’utilise pas Microsoft 365 en tirera beaucoup moins qu’une entreprise qui l’utilise."
+      },
+      {
+        "q": "Une entreprise peut-elle utiliser à la fois ChatGPT Business et Copilot ?",
+        "a": "Oui, si chaque rôle a un outil principal. Un partage courant : Copilot pour ceux qui travaillent toute la journée dans les courriels, les réunions et les fichiers Office, et ChatGPT Business pour un plus petit groupe qui fait de la recherche et de l’analyse avec plusieurs outils. Mettez par écrit quelles données peuvent aller dans quel outil, et évitez d’acheter d’office deux licences par personne."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "both",
+      "title": "ChatGPT Business overview",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview",
+      "quote": "Annual plan: $20 per user per month, billed annually"
+    },
+    {
+      "lang": "both",
+      "title": "ChatGPT Business general FAQ",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq",
+      "quote": "the maximum is 200 paid Standard and Premium seats total per ChatGPT Business subscription"
+    },
+    {
+      "lang": "both",
+      "title": "Setting up single sign-on (SSO) for ChatGPT Business",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/11489188-setting-up-single-sign-on-sso-for-chatgpt-business",
+      "quote": "A standalone ChatGPT Business plan does not include SCIM, synchronized groups, or automatic directory provisioning"
+    },
+    {
+      "lang": "both",
+      "title": "SharePoint app and setup in ChatGPT",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/12143177-sharepoint-app-and-setup-in-chatgpt",
+      "quote": "ChatGPT only retrieves content the relevant Microsoft account or authorized workspace member is already allowed to access"
+    },
+    {
+      "lang": "both",
+      "title": "Enterprise privacy at OpenAI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/enterprise-privacy/",
+      "quote": "We do not train our models on your data by default"
+    },
+    {
+      "lang": "both",
+      "title": "Microsoft Copilot plans and pricing for business",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/copilot/pricing/business",
+      "quote": "This discount offer is available between July 1, 2026, and December 31, 2026"
+    },
+    {
+      "lang": "fr",
+      "title": "Forfaits et prix de Microsoft Copilot pour les entreprises (Canada)",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/fr-ca/copilot/pricing/business",
+      "quote": "43,40 $ CAD utilisateur/mois, paiement annuel"
+    },
+    {
+      "lang": "en",
+      "title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+      "quote": "the prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation models"
+    },
+    {
+      "lang": "fr",
+      "title": "Protection des données d’entreprise dans Microsoft Copilot et Microsoft Copilot Chat",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/fr-ca/copilot/plan/enterprise-data-protection",
+      "quote": "Les requêtes web ont leurs propres pratiques de traitement des données"
+    },
+    {
+      "lang": "en",
+      "title": "Data, privacy, and security for Microsoft Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
+      "quote": "Microsoft Copilot only surfaces organizational data to which individual users have at least view permissions"
+    },
+    {
+      "lang": "fr",
+      "title": "Données, confidentialité et sécurité pour Microsoft Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/fr-ca/copilot/plan/microsoft-365-copilot-privacy",
+      "quote": "Microsoft Copilot affiche uniquement les données organisationnelles pour lesquelles les utilisateurs individuels disposent au minimum des autorisations d’affichage"
+    },
+    {
+      "lang": "both",
+      "title": "What you need to use Microsoft Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
+      "quote": "You can also purchase Microsoft 365 Copilot without a qualifying Microsoft 365 subscription"
+    }
+  ]
+}
