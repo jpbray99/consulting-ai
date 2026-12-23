@@ -1,0 +1,179 @@
+{
+  "status": "published",
+  "date_published": "2026-12-23",
+  "date_modified": "2026-12-23",
+  "topic": {
+    "en": "Workflow automation",
+    "fr": "Automatisation des processus"
+  },
+  "keywords": {
+    "en": [
+      "accounting firm automation",
+      "AI for CPA firms",
+      "client document collection",
+      "reconciliation preparation",
+      "professional judgment"
+    ],
+    "fr": [
+      "automatisation cabinet comptable",
+      "IA pour cabinets de CPA",
+      "collecte de documents clients",
+      "préparation des rapprochements",
+      "jugement professionnel"
+    ]
+  },
+  "en": {
+    "slug": "accounting-firm-workflow-automation-ai",
+    "title": "Which workflows can an accounting firm automate with AI?",
+    "description": "Intake, document collection, extraction, reconciliation prep and reminders: what accounting firms can automate with AI, and what must stay with a professional.",
+    "tldr": [
+      "Automate the preparation around the judgment: intake, document requests, sorting, extraction, reconciliation prep and deadline tracking.",
+      "Keep tax positions, materiality, estimates, conclusions, final review and signature with qualified people.",
+      "Start with document collection. It is frequent, it delays everything else, and errors are easy to catch.",
+      "Settle client consent, processing location and vendor contracts before any client file reaches an AI tool.",
+      "Decide how you will bill before automated steps reduce recorded hours."
+    ],
+    "faq": [
+      {
+        "q": "Can accountants put client data into AI tools?",
+        "a": "Sometimes, and only in an approved business tool under contract. First check whether client consent is required under your professional code and, for US tax return information, under section 7216 of the Internal Revenue Code. Confirm where the data is processed, who can see it, and that it is not used to train models. Personal AI accounts are not suitable for client files."
+      },
+      {
+        "q": "What is the best first automation for an accounting firm?",
+        "a": "For most firms, client document collection. The system builds a request list from last year's file, gives the client one upload link, checks each document when it arrives and reminds the client about missing items only. It is repetitive, easy to verify, and does not involve professional conclusions."
+      },
+      {
+        "q": "Can AI prepare bank reconciliations?",
+        "a": "It can prepare them. Software can match transactions, list what does not match and attach supporting documents. A person should explain the differences, approve any adjusting entry and sign off on the review. AI should not invent an explanation for a difference or post entries on its own."
+      },
+      {
+        "q": "Will AI replace professional judgment in accounting?",
+        "a": "No. Responsibility for the work stays with the professional who signs it. AI can organize facts, extract figures and draft routine text, but tax positions, materiality, estimates and conclusions require a qualified person who has checked the underlying sources."
+      },
+      {
+        "q": "Do accounting firms need custom software to automate their workflows?",
+        "a": "Not always. Check the features already included in your tax, bookkeeping and practice management software first. Custom work makes sense when information has to move between several systems, when your review steps are specific, or when staff still retype data between tools that do not connect."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "automatiser-processus-cabinet-comptable-ia",
+    "title": "Quels processus un cabinet comptable peut-il automatiser avec l’IA ?",
+    "description": "Accueil, collecte de documents, extraction, rapprochements et rappels : ce qu’un cabinet comptable peut automatiser avec l’IA et ce qui revient au professionnel.",
+    "tldr": [
+      "Automatisez la préparation qui entoure le jugement : accueil, demandes de documents, classement, extraction, rapprochements et suivi des échéances.",
+      "Laissez à des personnes qualifiées les positions fiscales, l’importance relative, les estimations, les conclusions, la révision finale et la signature.",
+      "Commencez par la collecte de documents : elle est fréquente, elle retarde tout le reste et les erreurs s’y repèrent facilement.",
+      "Réglez le consentement des clients, le lieu de traitement et les contrats avant qu’un dossier n’entre dans un outil d’IA.",
+      "Décidez de votre mode de facturation avant que l’automatisation ne réduise les heures inscrites."
+    ],
+    "faq": [
+      {
+        "q": "Un comptable peut-il mettre des données de clients dans un outil d’IA ?",
+        "a": "Parfois, et seulement dans un outil d’entreprise approuvé et encadré par un contrat. Vérifiez d’abord si votre code de déontologie exige le consentement du client et, pour les déclarations américaines, ce que prévoit l’article 7216 de l’Internal Revenue Code. Confirmez où les données sont traitées, qui peut les voir et qu’elles ne servent pas à entraîner des modèles. Les comptes d’IA personnels ne conviennent pas aux dossiers de clients."
+      },
+      {
+        "q": "Quelle est la meilleure première automatisation pour un cabinet comptable ?",
+        "a": "Pour la plupart des cabinets, la collecte des documents. Le système dresse la liste à partir du dossier de l’an dernier, donne au client un seul lien de dépôt, vérifie chaque document à son arrivée et ne relance que pour les pièces manquantes. La tâche est répétitive, facile à vérifier et ne suppose aucune conclusion professionnelle."
+      },
+      {
+        "q": "L’IA peut-elle préparer des rapprochements bancaires ?",
+        "a": "Elle peut les préparer. Le logiciel associe les opérations, liste celles qui ne correspondent pas et joint les pièces justificatives. Une personne doit expliquer les écarts, approuver toute écriture d’ajustement et signer la révision. L’IA ne doit ni inventer l’explication d’un écart ni passer des écritures seule."
+      },
+      {
+        "q": "L’IA va-t-elle remplacer le jugement professionnel en comptabilité ?",
+        "a": "Non. La responsabilité du travail revient au professionnel qui le signe. L’IA peut organiser des faits, extraire des montants et rédiger des textes courants, mais les positions fiscales, l’importance relative, les estimations et les conclusions exigent une personne qualifiée qui a vérifié les sources."
+      },
+      {
+        "q": "Un cabinet comptable a-t-il besoin d’un logiciel sur mesure pour automatiser ses processus ?",
+        "a": "Pas toujours. Vérifiez d’abord les fonctions déjà comprises dans vos logiciels d’impôt, de tenue de livres et de gestion de cabinet. Le sur-mesure se justifie quand l’information circule entre plusieurs systèmes, quand vos étapes de révision sont particulières ou quand le personnel ressaisit encore des données entre des outils non reliés."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "both",
+      "title": "26 CFR 301.7216-2: Permissible disclosures or uses without consent of the taxpayer",
+      "publisher": "Cornell Law School, Legal Information Institute",
+      "url": "https://www.law.cornell.edu/cfr/text/26/301.7216-2",
+      "quote": "A substantive determination involves an analysis, interpretation, or application of the law"
+    },
+    {
+      "lang": "both",
+      "title": "26 CFR 301.7216-3: Disclosure or use permitted only with the taxpayer's consent",
+      "publisher": "Cornell Law School, Legal Information Institute",
+      "url": "https://www.law.cornell.edu/cfr/text/26/301.7216-3",
+      "quote": "If a tax return preparer to whom the tax return information is to be disclosed is located outside of the United States"
+    },
+    {
+      "lang": "both",
+      "title": "26 U.S. Code 7216: Disclosure or use of information by preparers of returns",
+      "publisher": "Cornell Law School, Legal Information Institute",
+      "url": "https://www.law.cornell.edu/uscode/text/26/7216",
+      "quote": "and who knowingly or recklessly"
+    },
+    {
+      "lang": "both",
+      "title": "IRS outlines AI risks, Circular 230 duties for tax practitioners",
+      "publisher": "Journal of Accountancy",
+      "url": "https://www.journalofaccountancy.com/news/2026/jun/irs-outlines-ai-risks-circular-230-duties-for-tax-practitioners/",
+      "quote": "warning that charging for time not actually spent due to AI efficiencies could raise concerns"
+    },
+    {
+      "lang": "both",
+      "title": "Accounting ethics in the age of AI",
+      "publisher": "Journal of Accountancy (AICPA)",
+      "url": "https://www.journalofaccountancy.com/issues/2026/aug/accounting-ethics-in-the-age-of-ai/",
+      "quote": "Is consent required, and if so, has the client specifically consented?"
+    },
+    {
+      "lang": "both",
+      "title": "AI Generates Information, CPAs Generate Trust",
+      "publisher": "Chartered Professional Accountants of British Columbia",
+      "url": "https://www.bccpa.ca/news-events/cpabc-newsroom/2026/december/ai-generates-information-cpas-generate-trust/",
+      "quote": "cite a court decision, accounting standard, article, or other source that does not exist"
+    },
+    {
+      "lang": "both",
+      "title": "16 CFR 314.4: Elements of an information security program (FTC Safeguards Rule)",
+      "publisher": "Cornell Law School, Legal Information Institute",
+      "url": "https://www.law.cornell.edu/cfr/text/16/314.4",
+      "quote": "Requiring your service providers by contract to implement and maintain such safeguards"
+    },
+    {
+      "lang": "both",
+      "title": "Here's what tax preparers need to know about a data security plan",
+      "publisher": "Internal Revenue Service (IRS)",
+      "url": "https://www.irs.gov/newsroom/heres-what-tax-preparers-need-to-know-about-a-data-security-plan",
+      "quote": "Having a written data security plan isn't just a good idea, it's federal law"
+    },
+    {
+      "lang": "both",
+      "title": "Document Intelligence US tax document models",
+      "publisher": "Microsoft Learn (Azure AI services)",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/tax-document",
+      "quote": "The Unified US Tax prebuilt model automatically detects and extracts data from"
+    },
+    {
+      "lang": "en",
+      "title": "Guidelines for processing personal data across borders",
+      "publisher": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/",
+      "quote": "The organization shall use contractual or other means to provide a comparable level of protection"
+    },
+    {
+      "lang": "fr",
+      "title": "Lignes directrices sur le traitement transfrontalier des données personnelles",
+      "publisher": "Commissariat à la protection de la vie privée du Canada",
+      "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/aeroports-et-frontieres/gl_dab_090127/",
+      "quote": "fournir un degré comparable de protection aux renseignements"
+    },
+    {
+      "lang": "both",
+      "title": "Code de déontologie des comptables professionnels agréés (C-48.1, r. 6.1), article 39",
+      "publisher": "LégisQuébec",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-48.1,%20r.%206.1",
+      "quote": "à moins qu’il n’y soit autorisé par son client ou par une disposition expresse de la loi"
+    }
+  ]
+}

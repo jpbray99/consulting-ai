@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [Which workflows can an accounting firm automate with AI?](https://sorellpartners.com/insights/accounting-firm-workflow-automation-ai/): Intake, document collection, extraction, reconciliation prep and reminders: what accounting firms can automate with AI, and what must stay with a professional.
 - [ChatGPT Business or Microsoft 365 Copilot: which should you roll out?](https://sorellpartners.com/insights/chatgpt-business-vs-microsoft-365-copilot/): ChatGPT Business or Microsoft 365 Copilot for a 30 to 300 person company: prices, data terms, admin limits, permissions to fix first and a four-week pilot plan.
 - [How do you choose your first AI project?](https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/): A practical way for mid-sized companies to pick a first AI project: score tasks by frequency, time and error cost, filter for feasibility, then start small.
 - [How can a distributor automate order entry from emails and PDFs?](https://sorellpartners.com/insights/automate-order-entry-emails-pdfs-distributor/): How distributors can turn emailed and PDF purchase orders into ERP orders with AI: the steps, the checks, the exception queue and how to measure accuracy.
@@ -31,6 +32,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Quels processus un cabinet comptable peut-il automatiser avec l’IA ?](https://sorellpartners.com/fr/insights/automatiser-processus-cabinet-comptable-ia/): Accueil, collecte de documents, extraction, rapprochements et rappels : ce qu’un cabinet comptable peut automatiser avec l’IA et ce qui revient au professionnel.
 - [ChatGPT Business ou Microsoft 365 Copilot : lequel déployer ?](https://sorellpartners.com/fr/insights/chatgpt-business-ou-microsoft-365-copilot/): ChatGPT Business ou Microsoft 365 Copilot pour une entreprise de 30 à 300 employés : prix, données, limites, droits d’accès à corriger et plan de projet pilote.
 - [Comment choisir son premier projet d’IA ?](https://sorellpartners.com/fr/insights/comment-choisir-son-premier-projet-ia/): Une méthode pratique pour choisir un premier projet d’IA en PME : noter les tâches selon la fréquence, le temps et le coût des erreurs, puis commencer petit.
 - [Comment automatiser la saisie des commandes reçues par courriel et PDF ?](https://sorellpartners.com/fr/insights/automatiser-saisie-commandes-courriels-pdf-distributeur/): Comment un distributeur peut transformer les commandes reçues par courriel et PDF en commandes ERP grâce à l’IA : étapes, contrôles, exceptions et exactitude.
