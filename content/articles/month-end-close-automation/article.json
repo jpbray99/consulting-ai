@@ -1,0 +1,151 @@
+{
+  "status": "draft",
+  "date_published": "2026-12-24",
+  "date_modified": "2026-12-24",
+  "topic": {
+    "en": "Workflow automation",
+    "fr": "Automatisation des processus"
+  },
+  "keywords": {
+    "en": [
+      "month-end close automation",
+      "AI for finance teams",
+      "account reconciliation",
+      "accruals",
+      "variance commentary"
+    ],
+    "fr": [
+      "fermeture de mois",
+      "IA pour les finances",
+      "rapprochement de comptes",
+      "charges à payer",
+      "commentaires d’écarts"
+    ]
+  },
+  "en": {
+    "slug": "automate-month-end-close-tasks-ai",
+    "title": "Which month-end close tasks can finance teams automate with AI?",
+    "description": "Reconciliations, accrual drafts, exception checks and variance commentary: what AI can prepare in a month-end close, and what your controller must still approve.",
+    "tldr": [
+      "Automate preparation: matching, recurring entries, accrual drafts, exception flags, checklist tracking and first-draft commentary.",
+      "Keep estimates, explanations, journal entry approval and final sign-off with named people.",
+      "Start with one bank reconciliation, because the result is easy to verify.",
+      "Check the features in your accounting system before buying or building anything.",
+      "Run the automated and manual versions side by side for one close before you switch."
+    ],
+    "faq": [
+      {
+        "q": "Can AI close the books on its own?",
+        "a": "No. It can prepare much of the work, such as matching transactions, drafting entries and flagging unusual items. A person still has to explain differences, judge estimates, approve journal entries and lock the period. The company's finance leaders remain responsible for the numbers, whatever tool prepared them."
+      },
+      {
+        "q": "What is the best close task to automate first?",
+        "a": "For most companies, a bank or card reconciliation with many transactions. It happens every month, it follows clear rules, and the result can be checked against a statement. Begin with one account, run it beside the manual process for one close, then extend it."
+      },
+      {
+        "q": "Can AI calculate accruals?",
+        "a": "It can propose them. For regular suppliers, a system can compare purchase orders, receipts and past invoices, then draft an amount with the evidence attached. Fixed items such as rent only need a recurring entry. Estimates such as bonuses, warranties and doubtful accounts should be decided by the controller or CFO."
+      },
+      {
+        "q": "Should automated journal entries post without approval?",
+        "a": "Not at the start. Have the system create drafts, and have someone other than the preparer approve them. Later, you may allow automatic posting for low-value entries that follow fixed rules, up to a limit set by the CFO, with a log and a monthly sample check."
+      },
+      {
+        "q": "Do we need to replace our accounting system to automate the close?",
+        "a": "Usually not. Many accounting systems already include recurring journals, bank matching and a close checklist. When information sits in several systems, a small connected app can gather it, prepare matches and drafts, and send approved entries to the system you already have."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "automatiser-fermeture-de-mois-ia",
+    "title": "Fermeture de mois : quelles tâches les finances peuvent-elles automatiser ?",
+    "description": "Rapprochements, charges à payer, exceptions et commentaires d’écarts : ce que l’IA peut préparer à la fermeture de mois et ce que le contrôleur doit approuver.",
+    "tldr": [
+      "Automatisez la préparation : appariement, écritures récurrentes, ébauches de charges à payer, exceptions, suivi des tâches et premiers commentaires.",
+      "Laissez à des personnes désignées les estimations, les explications, l’approbation des écritures et la signature finale.",
+      "Commencez par un seul rapprochement bancaire, car le résultat se vérifie facilement.",
+      "Vérifiez les fonctions de votre logiciel comptable avant d’acheter ou de construire.",
+      "Faites tourner les versions automatisée et manuelle en parallèle pendant une fermeture avant de basculer."
+    ],
+    "faq": [
+      {
+        "q": "L’IA peut-elle fermer les livres toute seule ?",
+        "a": "Non. Elle peut préparer une grande partie du travail : apparier des opérations, rédiger des ébauches d’écritures, signaler des éléments inhabituels. Une personne doit encore expliquer les écarts, juger les estimations, approuver les écritures et verrouiller la période. La direction des finances demeure responsable des chiffres, peu importe l’outil."
+      },
+      {
+        "q": "Quelle tâche de fermeture automatiser en premier ?",
+        "a": "Pour la plupart des entreprises, le rapprochement d’un compte bancaire ou d’une carte qui compte beaucoup d’opérations. Il revient chaque mois, suit des règles claires et se vérifie avec un relevé. Commencez par un compte, gardez la méthode manuelle en parallèle pendant une fermeture, puis élargissez."
+      },
+      {
+        "q": "L’IA peut-elle calculer les charges à payer ?",
+        "a": "Elle peut les proposer. Pour les fournisseurs réguliers, un système compare les bons de commande, les réceptions et les factures passées, puis prépare un montant avec ses preuves. Un élément fixe comme le loyer ne demande qu’une écriture récurrente. Les estimations, comme les primes, les garanties et les créances douteuses, reviennent au contrôleur ou au chef des finances."
+      },
+      {
+        "q": "Les écritures automatisées doivent-elles être reportées sans approbation ?",
+        "a": "Pas au départ. Le système crée des ébauches et une personne autre que le préparateur les approuve. Plus tard, vous pourrez permettre le report automatique d’écritures de faible valeur qui suivent des règles fixes, jusqu’à une limite établie par le chef des finances, avec un journal et une vérification mensuelle par échantillon."
+      },
+      {
+        "q": "Faut-il remplacer notre logiciel comptable pour automatiser la fermeture ?",
+        "a": "Généralement non. Beaucoup de logiciels comptables comprennent déjà des journaux récurrents, l’appariement bancaire et une liste de contrôle. Quand l’information se trouve dans plusieurs systèmes, une petite application connectée peut la réunir, préparer les appariements et les ébauches, puis envoyer les écritures approuvées vers le logiciel en place."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "both",
+      "title": "Reconcile bank accounts with Copilot",
+      "publisher": "Microsoft Learn (Dynamics 365 Business Central)",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/bank-reconciliation-with-copilot",
+      "quote": "no match that Copilot proposed has been saved"
+    },
+    {
+      "lang": "both",
+      "title": "Account Reconciliation Agent",
+      "publisher": "Microsoft Learn (Dynamics 365 Finance)",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent",
+      "quote": "evaluates exceptions and provides a recommended action for each one"
+    },
+    {
+      "lang": "both",
+      "title": "Work with general journals",
+      "publisher": "Microsoft Learn (Dynamics 365 Business Central)",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals",
+      "quote": "specify automatic reversal entries for the day after the posting date"
+    },
+    {
+      "lang": "both",
+      "title": "Analyze variances with the Variance analysis feature",
+      "publisher": "Microsoft Learn (Microsoft 365 Copilot for Finance)",
+      "url": "https://learn.microsoft.com/en-us/copilot/finance/variance/analyze-variances",
+      "quote": "generates a structured narrative explaining key insights"
+    },
+    {
+      "lang": "both",
+      "title": "Intelligent Close Manager Overview",
+      "publisher": "Oracle NetSuite Help Center",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7202210350.html",
+      "quote": "provides a centralized view of your close tasks, transaction amounts, and exceptions"
+    },
+    {
+      "lang": "both",
+      "title": "Exception Management Overview",
+      "publisher": "Oracle NetSuite Help Center",
+      "url": "https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_5094345081.html",
+      "quote": "they do not correct or create the underlying transaction"
+    },
+    {
+      "lang": "both",
+      "title": "AS 2201: An Audit of Internal Control Over Financial Reporting",
+      "publisher": "Public Company Accounting Oversight Board (PCAOB)",
+      "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201",
+      "quote": "the auditor must evaluate the period-end financial reporting process"
+    },
+    {
+      "lang": "both",
+      "title": "Audit Focus: Journal Entries",
+      "publisher": "Public Company Accounting Oversight Board (PCAOB)",
+      "url": "https://pcaobus.org/resources/staff-publications/audit-focus-journal-entries",
+      "quote": "recording inappropriate or unauthorized journal entries throughout the year or at period end"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+<p class="answer">Finance teams can automate most of the preparation work in a month-end close: matching bank and subledger transactions, drafting recurring and accrual entries, chasing missing documents, flagging unusual postings, tracking the checklist, and writing first drafts of variance commentary. People keep the estimates, the explanations, the approval of every journal entry and the final sign-off. Start with reconciliations, because a wrong match is easy to spot.</p>
+
+<p>This guide is for CFOs and controllers at companies with 30 to 300 employees in the US and Canada. It goes through the close task by task, shows what your accounting system may already do, and sets out the controls to keep.</p>
+
+<h2>Which close tasks can you automate, and which stay with people?</h2>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Close task</th><th>What the system prepares</th><th>What a person still does</th></tr></thead>
+<tbody>
+<tr><td>Bank and card reconciliation</td><td>Matches transactions, lists what is left over</td><td>Explains the leftovers, approves the reconciliation</td></tr>
+<tr><td>Subledger to ledger</td><td>Compares receivables, payables and inventory with the general ledger, shows the differences</td><td>Finds the cause, decides on the correction</td></tr>
+<tr><td>Recurring entries</td><td>Creates rent, depreciation and prepaid entries from a schedule</td><td>Updates the schedule when a contract or asset changes</td></tr>
+<tr><td>Accruals</td><td>Lists goods received but not invoiced and usual bills that have not arrived, proposes an amount</td><td>Judges whether the amount is reasonable, approves the entry</td></tr>
+<tr><td>Unusual postings</td><td>Flags odd amounts, odd accounts and possible duplicates</td><td>Investigates and resolves</td></tr>
+<tr><td>Variance commentary</td><td>Calculates movements, drafts a first explanation with links to transactions</td><td>Confirms the real reason with the budget owner, edits, signs</td></tr>
+<tr><td>Close checklist</td><td>Tracks status, reminds owners, shows what is blocking</td><td>Sets priorities, locks the period</td></tr>
+</tbody>
+</table></div>
+
+<p>Much of this list is not AI at all. A depreciation schedule or a reminder is a plain rule, and a plain rule is cheaper and more predictable. AI helps where the input is messy: a bank description that does not match the customer name, a supplier statement in an unfamiliar layout, or a paragraph that has to be written from a table of numbers.</p>
+
+<h2>Why start with reconciliations?</h2>
+
+<p>They come up every month, they hold up the steps that follow, and the result can be verified: the balance agrees or it does not. A sensible design works in two passes. Fixed rules match the easy items first. AI then looks only at what remains and proposes matches, with a reason for each.</p>
+
+<p>Microsoft's Business Central follows this pattern. Its automatic matching runs first, then Copilot looks at the rest, and <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/bank-reconciliation-with-copilot">no match that Copilot proposed has been saved</a> until the user has had a chance to inspect it. Look closely at the settings, though. The same page describes an option that posts the reconciliation automatically once every line is matched and the user chooses to keep the result. Decide on purpose whether you want that option on.</p>
+
+<p>For larger systems, Microsoft documents an Account Reconciliation Agent for Dynamics 365 Finance, still labelled a preview when we checked in December 2026. It <a href="https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent">evaluates exceptions and provides a recommended action for each one</a>, which can include creating a journal entry. That is a recommendation for an accountant to accept or reject, not an explanation of what went wrong.</p>
+
+<h2>How can automation help with accruals without guessing?</h2>
+
+<p>Separate the accruals into three groups, because each needs a different level of care.</p>
+
+<ol>
+<li><strong>Fixed and known.</strong> Rent, subscriptions, insurance. Use your accounting system's recurring journals. Business Central, for example, lets you <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals">specify automatic reversal entries for the day after the posting date</a>. No AI is needed.</li>
+<li><strong>Known supplier, unknown amount.</strong> Freight, utilities, temporary staff. The system compares open purchase orders, receipts and past invoices, notices what has not arrived, and drafts an amount with its evidence attached. A person accepts or changes it.</li>
+<li><strong>Real estimates.</strong> Bonuses, warranty costs, doubtful accounts, legal claims. AI can gather the facts and lay out last month's calculation. The number belongs to the CFO or controller.</li>
+</ol>
+
+<p>Ask for one rule in every tool or build: if the evidence is missing, the system says so. A blank line with "no receipt found" is more useful than a plausible number that nobody can trace.</p>
+
+<h2>Can AI write the variance commentary?</h2>
+
+<p>It can write the first draft. Microsoft's variance analysis feature in Excel, for instance, <a href="https://learn.microsoft.com/en-us/copilot/finance/variance/analyze-variances">generates a structured narrative explaining key insights</a> from a table you supply, and lets the user edit the text before it goes into the report.</p>
+
+<p>The limit is what the model can see. From the ledger, it can tell that freight rose because of three invoices from one carrier. It cannot know that a customer moved a delivery date unless that fact is recorded somewhere it can read. Without it, a fluent tool may offer a cause that sounds right and is wrong. Three habits prevent this:</p>
+
+<ul>
+<li><strong>Let software do the arithmetic.</strong> Movements and percentages come from formulas or queries. The AI receives finished numbers and writes words around them.</li>
+<li><strong>Separate "what" from "why".</strong> The draft states which accounts and transactions moved. The reason stays marked "to confirm" until the budget owner answers.</li>
+<li><strong>Set a threshold.</strong> Comment only on movements above an amount you choose, so that reviewers read every line.</li>
+</ul>
+
+<h2>What might your accounting system already do?</h2>
+
+<p>Check before you buy or build anything. Features differ by edition, region and release, so confirm them in your own account.</p>
+
+<ul>
+<li><strong>NetSuite.</strong> Its Intelligent Close Manager gives <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7202210350.html">a centralized view of your close tasks, transaction amounts, and exceptions</a>. Its Exception Management feature looks for <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_5094345081.html">unusual amounts or accounts, missing or expected transactions</a>. Oracle notes that the latter is not yet available to all customers, and that the models work best with consistent historical data.</li>
+<li><strong>Microsoft.</strong> Business Central and Dynamics 365 Finance have the reconciliation features described above. Microsoft's English pages for them, and for variance analysis in Excel, carried a preview label when we checked in December 2026, so test before you depend on them.</li>
+<li><strong>Your current checklist.</strong> If it lives in a shared file, see our guide on <a href="../replace-critical-spreadsheet-with-internal-app/">when to replace a critical spreadsheet with an internal app</a>.</li>
+</ul>
+
+<p>One detail in Oracle's documentation applies to every tool of this kind: marking an exception as resolved does <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_5094345081.html">not correct or create the underlying transaction</a>. A clean dashboard and a correct ledger are two different things. Somebody has to check the second one.</p>
+
+<p>Custom work makes sense when the close depends on several systems that do not talk to each other, such as a warehouse system, a payroll provider and an older accounting package, or when your reconciliations follow rules no standard product covers.</p>
+
+<h2>Which controls should you keep when the close is automated?</h2>
+
+<p>Auditors look closely at this part of the year. The US standard for audits of internal control at public companies says the auditor <a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201">must evaluate the period-end financial reporting process</a>, including the procedures used to initiate, authorize, record and process journal entries. PCAOB staff also remind auditors that material misstatements due to fraud often involve <a href="https://pcaobus.org/resources/staff-publications/audit-focus-journal-entries">recording inappropriate or unauthorized journal entries</a>. Your company may be private and outside these rules, but they are a good description of where things go wrong.</p>
+
+<ul>
+<li><strong>Nobody approves their own entry, and neither does the software.</strong> Automated entries arrive as drafts. A named person other than the preparer approves them.</li>
+<li><strong>The system has its own login.</strong> Its entries should be easy to filter from those made by people, with rights limited to preparing drafts.</li>
+<li><strong>Every draft carries its evidence.</strong> Source document, rule or model used, date, and who approved or changed it.</li>
+<li><strong>Rules change through a request.</strong> If someone raises a matching tolerance, there is a record of who, when and why.</li>
+<li><strong>Automatic posting is earned.</strong> Allow it only for low-value, rule-based items, after several clean months, up to a limit set by the CFO.</li>
+<li><strong>Reviewers test the matches too.</strong> Sample a few accepted items each month, not only the exceptions.</li>
+</ul>
+
+<p>Payroll details and customer names appear in ledgers, so use business-grade tools under contract, with access limited by role. Talk to your external auditor before the change, not in the middle of the audit.</p>
+
+<h2>How do you roll this out over a few closes?</h2>
+
+<ol>
+<li><strong>Close one: measure.</strong> Record the hours, the waiting time and the corrections for each task. Waiting for other departments often matters more than typing.</li>
+<li><strong>Close two: tidy.</strong> Remove reconciliations nobody uses, name one owner per task, and turn on features you already pay for.</li>
+<li><strong>Close three: run in parallel.</strong> Automate one or two reconciliations. The team also does them the usual way, then compares.</li>
+<li><strong>Close four: switch.</strong> If the results agree, drop the manual version and keep the review. Then choose the next task.</li>
+</ol>
+
+<p>For example, imagine a hypothetical 120-person distributor with four bank accounts and a controller who spends the first days of each month matching deposits. Its first release might cover only the busiest bank account. Success would mean fewer hours of matching, no increase in later corrections, and a reviewer who trusts the list of exceptions.</p>
+
+<p>Avoid starting at quarter-end or year-end. Look upstream as well: if supplier bills arrive late or without a purchase order, <a href="../automate-invoice-processing-three-way-matching/">automating invoice processing and matching</a> may shorten the close more than any tool used during the close itself.</p>
+
+<h2>How does Sorell help?</h2>
+
+<p>We map your close with the finance team, turn on what your accounting system already offers, and build the missing pieces: matching across systems, draft entries with evidence, an exception list and an approval step. We automate the process. We do not provide accounting or audit services, and the numbers stay under your team's control.</p>

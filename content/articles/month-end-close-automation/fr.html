@@ -1,0 +1,98 @@
+<p class="answer">Une équipe des finances peut automatiser l’essentiel de la préparation d’une fermeture de mois : apparier les opérations bancaires et auxiliaires, préparer les écritures récurrentes et les charges à payer, relancer pour les pièces manquantes, signaler les écritures inhabituelles, suivre la liste de contrôle et rédiger une première version des commentaires d’écarts. Les estimations, les explications, l’approbation des écritures et la signature finale restent humaines. Commencez par les rapprochements : une erreur s’y repère facilement.</p>
+
+<p>Ce guide s’adresse aux chefs des finances et aux contrôleurs d’entreprises de 30 à 300 employés, au Canada et aux États-Unis. Il passe la fermeture en revue tâche par tâche, montre ce que votre logiciel comptable fait peut-être déjà et précise les contrôles à conserver.</p>
+
+<h2>Quelles tâches automatiser, et lesquelles laisser aux personnes ?</h2>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Tâche de fermeture</th><th>Ce que le système prépare</th><th>Ce qu’une personne fait encore</th></tr></thead>
+<tbody>
+<tr><td>Rapprochement des banques et des cartes</td><td>Apparie les opérations, dresse la liste de ce qui reste</td><td>Explique les éléments restants, approuve le rapprochement</td></tr>
+<tr><td>Auxiliaires et grand livre</td><td>Compare les comptes clients, les comptes fournisseurs et les stocks au grand livre, montre les écarts</td><td>Trouve la cause, décide de la correction</td></tr>
+<tr><td>Écritures récurrentes</td><td>Crée les écritures de loyer, d’amortissement et de frais payés d’avance selon un calendrier</td><td>Met le calendrier à jour quand un contrat ou un actif change</td></tr>
+<tr><td>Charges à payer</td><td>Repère les marchandises reçues non facturées et les factures habituelles absentes, propose un montant</td><td>Juge si le montant est raisonnable, approuve l’écriture</td></tr>
+<tr><td>Écritures inhabituelles</td><td>Signale les montants ou les comptes étranges et les doublons possibles</td><td>Enquête et règle le cas</td></tr>
+<tr><td>Commentaires d’écarts</td><td>Calcule les variations, rédige une première explication avec des liens vers les opérations</td><td>Confirme la vraie raison auprès du responsable du budget, corrige, signe</td></tr>
+<tr><td>Liste de contrôle</td><td>Suit l’avancement, relance les responsables, montre ce qui bloque</td><td>Fixe les priorités, verrouille la période</td></tr>
+</tbody>
+</table></div>
+
+<p>Une bonne partie de cette liste ne demande aucune IA. Un calendrier d’amortissement ou un rappel relève d’une simple règle, moins coûteuse et plus prévisible. L’IA devient utile quand l’information est désordonnée : un libellé bancaire qui ne correspond pas au nom du client, un relevé de fournisseur à la mise en page inconnue ou un paragraphe à rédiger à partir d’un tableau de chiffres.</p>
+
+<h2>Pourquoi commencer par les rapprochements ?</h2>
+
+<p>Ils reviennent chaque mois, ils retardent les étapes suivantes et leur résultat se vérifie : le solde concorde ou il ne concorde pas. Une bonne conception procède en deux passes. Des règles fixes apparient d’abord les cas faciles. L’IA examine ensuite seulement ce qui reste et propose des appariements, chacun avec sa raison.</p>
+
+<p>Business Central, de Microsoft, suit ce modèle. L’appariement automatique passe en premier, puis Copilot examine le reste, et <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/bank-reconciliation-with-copilot">aucun appariement proposé par Copilot n’est enregistré</a> avant que l’utilisateur ait pu l’examiner (page en anglais). Regardez toutefois les réglages de près. La même page décrit une option qui reporte automatiquement le rapprochement dès que toutes les lignes sont appariées et que l’utilisateur choisit de conserver le résultat. Activez-la par décision, pas par défaut.</p>
+
+<p>Pour les systèmes de plus grande taille, Microsoft documente un agent de rapprochement des comptes dans Dynamics 365 Finance, encore présenté comme une préversion lors de notre vérification en décembre 2026. Il <a href="https://learn.microsoft.com/en-us/dynamics365/finance/general-ledger/acct-rec-agent">évalue les exceptions et recommande une action pour chacune</a>, par exemple la création d’une écriture de journal. C’est une recommandation que le comptable accepte ou refuse, et non l’explication de ce qui s’est passé.</p>
+
+<h2>Comment automatiser les charges à payer sans deviner ?</h2>
+
+<p>Séparez-les en trois groupes, car chacun demande un degré de prudence différent.</p>
+
+<ol>
+<li><strong>Fixes et connues.</strong> Loyer, abonnements, assurances. Utilisez les journaux récurrents de votre logiciel comptable. Business Central, par exemple, permet de <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/ui-work-general-journals">prévoir une écriture de contrepassation automatique le lendemain de la date de report</a>. Aucune IA n’est nécessaire.</li>
+<li><strong>Fournisseur connu, montant inconnu.</strong> Transport, énergie, personnel temporaire. Le système compare les bons de commande ouverts, les réceptions et les factures passées, remarque ce qui manque et propose un montant, preuves à l’appui. Une personne l’accepte ou le modifie.</li>
+<li><strong>Véritables estimations.</strong> Primes, garanties, créances douteuses, litiges. L’IA peut réunir les faits et présenter le calcul du mois précédent. Le chiffre appartient au chef des finances ou au contrôleur.</li>
+</ol>
+
+<p>Exigez une règle dans tout outil : si la preuve manque, le système le dit. Une ligne vide avec la mention « aucune réception trouvée » vaut mieux qu’un montant plausible que personne ne peut retracer.</p>
+
+<h2>L’IA peut-elle rédiger les commentaires d’écarts ?</h2>
+
+<p>Elle peut rédiger la première version. La fonction d’analyse des écarts de Microsoft dans Excel, par exemple, <a href="https://learn.microsoft.com/en-us/copilot/finance/variance/analyze-variances">produit un texte structuré qui explique les principaux constats</a> à partir d’un tableau que vous fournissez, et l’utilisateur peut modifier ce texte avant de l’inclure dans le rapport.</p>
+
+<p>La limite, c’est ce que le modèle peut voir. À partir du grand livre, il peut constater que le transport a augmenté à cause de trois factures d’un même transporteur. Il ne peut pas savoir qu’un client a déplacé une livraison, sauf si ce fait est consigné dans une source qu’il peut lire. Sinon, un outil éloquent risque de proposer une cause crédible, mais fausse. Trois habitudes l’évitent :</p>
+
+<ul>
+<li><strong>Confiez l’arithmétique au logiciel.</strong> Les variations et les pourcentages viennent de formules ou de requêtes. L’IA reçoit des chiffres définitifs et rédige autour.</li>
+<li><strong>Séparez le « quoi » du « pourquoi ».</strong> L’ébauche indique quels comptes et quelles opérations ont bougé. La raison reste « à confirmer » jusqu’à la réponse du responsable du budget.</li>
+<li><strong>Fixez un seuil.</strong> Ne commentez que les variations supérieures à un montant choisi, pour que chaque ligne soit vraiment lue.</li>
+</ul>
+
+<h2>Que fait peut-être déjà votre logiciel comptable ?</h2>
+
+<p>Vérifiez-le avant d’acheter ou de construire quoi que ce soit. Les fonctions varient selon l’édition, la région et la version : confirmez-les dans votre propre compte. Les pages citées sont en anglais.</p>
+
+<ul>
+<li><strong>NetSuite.</strong> Son Intelligent Close Manager offre <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_7202210350.html">une vue centralisée des tâches de fermeture, des montants et des exceptions</a>. Sa fonction Exception Management recherche <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_5094345081.html">les montants ou les comptes inhabituels et les opérations manquantes ou attendues</a>. Oracle précise que cette dernière n’est pas encore offerte à tous les clients et que les modèles fonctionnent mieux avec un historique cohérent.</li>
+<li><strong>Microsoft.</strong> Business Central et Dynamics 365 Finance comprennent les fonctions de rapprochement décrites plus haut. Les pages anglaises de Microsoft à leur sujet, et sur l’analyse des écarts dans Excel, portaient la mention « préversion » lors de notre vérification en décembre 2026 : testez avant de vous y fier.</li>
+<li><strong>Votre liste de contrôle actuelle.</strong> Si elle vit dans un fichier partagé, lisez notre guide sur le moment de <a href="../remplacer-chiffrier-critique-application-interne/">remplacer un chiffrier critique par une application interne</a>.</li>
+</ul>
+
+<p>Un détail de la documentation d’Oracle vaut pour tous les outils de ce genre : marquer une exception comme réglée <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_5094345081.html">ne corrige pas et ne crée pas l’opération sous-jacente</a>. Un tableau de bord sans alerte et un grand livre exact sont deux choses différentes. Quelqu’un doit vérifier le second.</p>
+
+<p>Le sur-mesure se justifie quand la fermeture dépend de plusieurs systèmes qui ne communiquent pas, comme un logiciel d’entrepôt, un fournisseur de paie et un ancien progiciel comptable, ou quand vos rapprochements suivent des règles qu’aucun produit standard ne couvre.</p>
+
+<h2>Quels contrôles conserver quand la fermeture est automatisée ?</h2>
+
+<p>Les auditeurs examinent cette étape de près. Aux États-Unis, la norme sur l’audit du contrôle interne des sociétés cotées indique que l’auditeur <a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201">doit évaluer le processus d’information financière de fin de période</a>, y compris la façon dont les écritures de journal sont créées, autorisées, enregistrées et traitées. Le personnel du PCAOB, l’organisme américain de surveillance des auditeurs, rappelle aussi que les anomalies significatives dues à la fraude passent souvent par <a href="https://pcaobus.org/resources/staff-publications/audit-focus-journal-entries">des écritures de journal inappropriées ou non autorisées</a>. Votre entreprise est peut-être à capital fermé et non visée par ces règles, mais elles décrivent bien les endroits où les choses dérapent.</p>
+
+<ul>
+<li><strong>Personne n’approuve sa propre écriture, et le logiciel non plus.</strong> Les écritures automatisées arrivent à l’état d’ébauche. Une personne désignée, autre que le préparateur, les approuve.</li>
+<li><strong>Le système a son propre compte utilisateur.</strong> Ses écritures doivent se distinguer facilement de celles des employés, et ses droits se limitent à préparer des ébauches.</li>
+<li><strong>Chaque ébauche porte ses preuves.</strong> Document source, règle ou modèle utilisé, date, et nom de la personne qui a approuvé ou modifié.</li>
+<li><strong>Les règles changent sur demande.</strong> Si quelqu’un augmente une tolérance d’appariement, on sait qui, quand et pourquoi.</li>
+<li><strong>Le report automatique se mérite.</strong> Réservez-le aux éléments de faible valeur régis par des règles, après plusieurs mois sans erreur, jusqu’à une limite fixée par le chef des finances.</li>
+<li><strong>Les réviseurs testent aussi les appariements.</strong> Vérifiez chaque mois un échantillon d’éléments acceptés, pas seulement les exceptions.</li>
+</ul>
+
+<p>Un grand livre contient des données de paie et des noms de clients. Utilisez donc des outils d’entreprise encadrés par un contrat, avec un accès limité selon le rôle. Parlez du changement à votre auditeur externe avant de commencer, pas au milieu de l’audit.</p>
+
+<h2>Comment déployer le tout en quelques fermetures ?</h2>
+
+<ol>
+<li><strong>Première fermeture : mesurer.</strong> Notez les heures, les temps d’attente et les corrections pour chaque tâche. L’attente des autres services pèse souvent plus lourd que la saisie.</li>
+<li><strong>Deuxième fermeture : faire le ménage.</strong> Éliminez les rapprochements inutiles, nommez un responsable par tâche et activez les fonctions que vous payez déjà.</li>
+<li><strong>Troisième fermeture : travailler en parallèle.</strong> Automatisez un ou deux rapprochements. L’équipe les fait aussi à sa façon habituelle, puis compare.</li>
+<li><strong>Quatrième fermeture : basculer.</strong> Si les résultats concordent, abandonnez la version manuelle et gardez la révision. Choisissez ensuite la tâche suivante.</li>
+</ol>
+
+<p>Par exemple, imaginons un distributeur hypothétique de 120 personnes, avec quatre comptes bancaires et une contrôleuse qui passe les premiers jours du mois à apparier des dépôts. La première version pourrait ne couvrir que le compte le plus actif. Le succès se mesurerait à la baisse des heures d’appariement, à l’absence de corrections supplémentaires par la suite et à la confiance du réviseur dans la liste d’exceptions.</p>
+
+<p>Évitez de commencer à une fin de trimestre ou d’exercice. Regardez aussi en amont : si les factures arrivent en retard ou sans bon de commande, <a href="../automatiser-traitement-factures-rapprochement-trois-facteurs/">automatiser le traitement des factures</a> pourrait raccourcir la fermeture davantage que n’importe quel outil utilisé pendant celle-ci.</p>
+
+<h2>Comment Sorell peut-elle vous aider ?</h2>
+
+<p>Nous cartographions votre fermeture avec l’équipe des finances, activons ce que votre logiciel comptable offre déjà et construisons ce qui manque : appariement entre systèmes, ébauches d’écritures avec preuves, liste d’exceptions et étape d’approbation. Nous automatisons le processus. Nous n’offrons ni services comptables ni audit, et les chiffres restent sous le contrôle de votre équipe.</p>
