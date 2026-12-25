@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [What do GDPR, CCPA and PIPEDA require when you use AI on customer data?](https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/): A side by side guide to GDPR, CCPA and PIPEDA for companies using AI on customer data: who is covered, vendor contracts, assessments and automated decisions.
 - [Which workflows can an accounting firm automate with AI?](https://sorellpartners.com/insights/accounting-firm-workflow-automation-ai/): Intake, document collection, extraction, reconciliation prep and reminders: what accounting firms can automate with AI, and what must stay with a professional.
 - [ChatGPT Business or Microsoft 365 Copilot: which should you roll out?](https://sorellpartners.com/insights/chatgpt-business-vs-microsoft-365-copilot/): ChatGPT Business or Microsoft 365 Copilot for a 30 to 300 person company: prices, data terms, admin limits, permissions to fix first and a four-week pilot plan.
 - [How do you choose your first AI project?](https://sorellpartners.com/insights/how-to-choose-your-first-ai-project/): A practical way for mid-sized companies to pick a first AI project: score tasks by frequency, time and error cost, filter for feasibility, then start small.
@@ -32,6 +33,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [IA et données clients : qu’exigent le RGPD, le CCPA et la LPRPDE ?](https://sorellpartners.com/fr/insights/rgpd-ccpa-lprpde-ia-donnees-clients/): Le RGPD, le CCPA et la LPRPDE comparés pour les entreprises qui utilisent l’IA sur des données clients : portée, contrats, évaluations et décisions automatisées.
 - [Quels processus un cabinet comptable peut-il automatiser avec l’IA ?](https://sorellpartners.com/fr/insights/automatiser-processus-cabinet-comptable-ia/): Accueil, collecte de documents, extraction, rapprochements et rappels : ce qu’un cabinet comptable peut automatiser avec l’IA et ce qui revient au professionnel.
 - [ChatGPT Business ou Microsoft 365 Copilot : lequel déployer ?](https://sorellpartners.com/fr/insights/chatgpt-business-ou-microsoft-365-copilot/): ChatGPT Business ou Microsoft 365 Copilot pour une entreprise de 30 à 300 employés : prix, données, limites, droits d’accès à corriger et plan de projet pilote.
 - [Comment choisir son premier projet d’IA ?](https://sorellpartners.com/fr/insights/comment-choisir-son-premier-projet-ia/): Une méthode pratique pour choisir un premier projet d’IA en PME : noter les tâches selon la fréquence, le temps et le coût des erreurs, puis commencer petit.
@@ -51,6 +53,138 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## What do GDPR, CCPA and PIPEDA require when you use AI on customer data?
+
+URL: https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/
+Published: 2026-12-25  Updated: 2026-12-25
+
+Short answer:
+- None of the three laws bans AI on customer data, and none exempts it. The ordinary privacy rules apply to prompts, outputs and scores.
+- You can be covered without a local office: what matters is whose data you hold and how you use it.
+- A written contract with the AI vendor, limited to your purposes, is the common requirement to fix first.
+- The strictest rules apply when AI decides something important about a person with no meaningful human review.
+- Build one baseline to the strictest rule that reaches you, then handle local differences.
+
+GDPR, CCPA and PIPEDA all allow a company to use AI on customer data, and none of them exempts AI. In practice they ask for the same five things: a legitimate purpose you have told customers about, only the data you need, a written contract with the AI vendor, an assessment before high-risk uses, and a human who can step in when AI decides something important about a person.
+
+This guide is for CEOs, COOs and privacy leads at companies with 30 to 300 employees that sell in Canada, the United States or Europe. It compares the three laws on the points that matter when you connect an AI tool to customer records, then turns them into one checklist. It is practical guidance, not legal advice.
+
+### Which of these laws applies to your company?
+
+The answer depends on whose data you hold and what you do with it, more than on where your head office is. Many mid-sized companies fall under two of the three.
+
+- GDPR (Europe). Under Article 3, it reaches companies with no European office when they offer goods or services to people in the European Union, or monitor their behaviour there. An Ohio manufacturer with an online store that targets German consumers is a typical case.
+
+- CCPA (California). It covers for-profit businesses that do business in California and meet one of three tests. According to the California Privacy Protection Agency, those are gross annual revenue of $26.625 million or more (the figure in effect since January 1, 2025, so check for a newer one), buying, selling or sharing the personal information of 100,000 or more California residents or households, or earning 50% or more of annual revenue from selling or sharing that information.
+
+- PIPEDA (Canada). It applies to private-sector organizations that collect, use or disclose personal information in the course of a commercial activity. Alberta, British Columbia and Quebec have their own similar laws for activity inside the province, but PIPEDA still governs personal information that crosses provincial or national borders.
+
+Two details catch business-to-business companies. The CCPA's former exemptions for employee data and business contacts expired on December 31, 2022, so your California customers' contacts count. PIPEDA goes the other way: it does not cover business contact information used solely to communicate with someone about their job.
+
+### How do GDPR, CCPA and PIPEDA compare on AI?
+
+The table covers the four questions that come up in almost every AI project. We added Quebec's Law 25 as a fourth row because it has an explicit rule on automated decisions that PIPEDA does not.
+
+ | | Law | Contract with the AI vendor | Assessment before launch | AI decisions about people
+
+ | GDPR | Required, with set content (Art. 28) | Required when the processing is likely to create a high risk (Art. 35) | Right not to be subject to solely automated decisions with legal or similarly significant effects, with exceptions (Art. 22)
+
+ | CCPA | Required, with set content (s. 7051) | Required for listed activities, including automated significant decisions and sensitive data (s. 7150) | Notice, opt-out and access rights for significant decisions, from January 1, 2027
+
+ | PIPEDA | Contract or other means that give a comparable level of protection | Not spelled out in the Act for private companies, but sensible to do and document | No dedicated automated-decision right; the general principles apply
+
+ | Quebec Law 25 | Written agreement required | Required for new systems that involve personal information, and before it leaves Quebec | Notice, explanation on request and a chance to submit observations (s. 12.1)
+
+### What do you have to tell customers before using AI on their data?
+
+All three laws rest on the same idea: people should not be surprised by what you do with their information. If your privacy notice says you use order data to fulfil orders, feeding that history into a model that scores customers is a new purpose that needs a fresh look.
+
+Canada's privacy commissioners are direct about this. Their joint principles for generative AI say these tools do not occupy a space outside of current legislative frameworks. They ask organizations to know and document their legal authority for using personal information, and to explain what is used, how, when and why.
+
+The same principles make a point many teams miss: when an AI system infers something about an identifiable person, that inference is itself treated as a collection of personal information. A churn score, a credit flag or a "likely to complain" label is customer data, even if no customer ever typed it.
+
+### What must be in the contract with your AI vendor?
+
+When your team or your software sends customer data to an AI provider, you stay responsible for it. The Office of the Privacy Commissioner of Canada says the primary means of protecting information sent to a third party for processing is a contract. GDPR and the CCPA go further and list what it must say.
+
+- Your instructions only. Under GDPR Article 28, the vendor processes personal data only on your documented instructions, including for transfers to other countries.
+
+- A specific purpose. The California regulations require the contract to name the specific business purpose, and say it cannot be described in generic terms.
+
+- No selling, sharing or side use. The same California section bars the vendor from selling or sharing the data, and restricts using it for anything beyond the contract. Check the vendor's model training terms against this line first.
+
+- A right to check. Look for audit reports, security documentation and a clear process for deletion requests.
+
+Consumer AI accounts rarely come with terms like these. That is one reason the choice of plan matters, as we explain in our comparison of ChatGPT Business and Microsoft 365 Copilot.
+
+### When do you need an impact or risk assessment?
+
+Before launch, not after. GDPR Article 35 requires an assessment before processing that is likely to result in a high risk to people, and it singles out new technologies. It names systematic and extensive automated evaluation of people that leads to significant decisions as a case where one is required.
+
+In California, the regulations approved in September 2025 require a risk assessment before a business starts certain activities. The list in section 7150 includes selling or sharing personal information, processing sensitive personal information, and using automated technology for a significant decision. The obligation began on January 1, 2026, and businesses covered by it must submit an attestation and summary information to the agency by April 1, 2028. Activities already under way before 2026 have until December 31, 2027 to be assessed.
+
+For a mid-sized company, a useful assessment can be short. Write down what data goes in, why each field is needed, who the vendor is, where processing happens, what could go wrong for the customer and what you did about it. One document, structured well, can support all of these regimes.
+
+### What changes when AI makes a decision about a person?
+
+This is where the laws are strictest, and where design choices matter most. There is a large difference between AI that drafts a reply for an employee and AI that declines a customer's credit application.
+
+Under GDPR Article 22, people have the right not to be subject to a decision based solely on automated processing when it has legal or similarly significant effects. Exceptions exist for contract necessity, legal authorization and explicit consent. Where you rely on contract or consent, you must at least offer human intervention and a way to contest the decision.
+
+California's rules on automated decisionmaking technology take effect for significant decisions on January 1, 2027. The approved text defines a significant decision as one that provides or denies financial or lending services, housing, education, employment or contracting opportunities or compensation, or healthcare services. Covered businesses will owe people a notice before use, a way to opt out in many cases, and access to information about how the technology was used.
+
+The California text is also specific about what counts as human involvement. The reviewer must know how to interpret the output, actually review it along with other relevant information, and have the authority to change the decision. A manager who clicks "approve" on everything does not meet that test. It is a good standard to adopt everywhere.
+
+### What should a mid-sized company do first?
+
+You do not need three compliance programs. Build one baseline to the strictest rule that reaches you, then handle the local differences.
+
+- Map where your customers and contacts live. Count California residents, European customers and Canadian provinces. This tells you which laws apply.
+
+- List every AI use that touches customer data. Include features switched on inside your CRM, help desk and email tools.
+
+- Sort uses into three groups. No personal data, personal data with a person deciding, and AI deciding about a person. Most of the effort belongs in the third group.
+
+- Cut the data down. The Canadian commissioners recommend anonymized, synthetic or de-identified data when personal information is not required. Often an account number does the job of a name.
+
+- Fix the vendor contracts. Move work off personal accounts, sign the data processing terms and file them.
+
+- Write the assessment, then update the privacy notice. Do both before the tool goes live.
+
+- Design the human checkpoint. Name who reviews, what they see and how they can overrule the system.
+
+For example, a hypothetical 120-person distributor in Ontario that sells to consumers in New York and France might use AI to draft replies to customer emails. PIPEDA applies to the sales activity, and GDPR may apply if the company targets French buyers. An approved business tool, a signed processing agreement, a short assessment and an employee who sends each reply would address most of the points above. If the same company let AI refuse refunds or credit on its own, it would need to revisit the whole analysis.
+
+### How does Sorell help?
+
+We build workflow automations and internal apps with these limits designed in: only the needed fields leave your systems, a person approves the decisions that matter, and every step is logged. We hold a SOC 2 Type II report and design our work to be GDPR aligned. Your legal counsel should confirm which laws apply to you. If you are still picking a starting point, read how to choose your first AI project.
+
+FAQ:
+Q: Can we use AI on customer data under GDPR, CCPA and PIPEDA?
+A: Yes. None of these laws prohibits using AI on customer data. You need a legitimate purpose that customers have been told about, only the data required, a suitable contract with the AI vendor, and extra safeguards when the use is high risk or when AI makes decisions about people.
+Q: Does GDPR apply to a Canadian or US company with no office in Europe?
+A: It can. GDPR Article 3 covers companies outside the European Union when they offer goods or services to people in the Union or monitor their behaviour there. Simply having a website that Europeans can open is a weaker link than actively targeting them, so ask counsel if you are unsure.
+Q: Does the CCPA cover business contacts and employees?
+A: Yes, for businesses that meet the CCPA thresholds. The earlier exemptions for employment information and business-to-business contacts expired at the end of 2022, according to the California Privacy Protection Agency. California residents who are employees, applicants or contacts at customers and vendors have rights under the law.
+Q: When do California's automated decision rules start?
+A: Businesses covered by the CCPA that use automated decisionmaking technology for significant decisions must comply from January 1, 2027. Significant decisions concern areas such as lending, housing, education, employment and healthcare. Using AI to draft text that a person reviews and decides on is a different situation.
+Q: Is having a human in the loop enough to comply?
+A: Not by itself. A human reviewer helps with the automated decision rules only if the person understands the output, really reviews it and has authority to change the result. The other duties, such as transparency, vendor contracts, data minimization and security, still apply whether or not a person is involved.
+
+Sources:
+- GDPR Article 3: Territorial scope: https://gdpr-info.eu/art-3-gdpr/
+- GDPR Article 22: Automated individual decision-making, including profiling: https://gdpr-info.eu/art-22-gdpr/
+- GDPR Article 28: Processor: https://gdpr-info.eu/art-28-gdpr/
+- GDPR Article 35: Data protection impact assessment: https://gdpr-info.eu/art-35-gdpr/
+- Frequently Asked Questions (CCPA): https://cppa.ca.gov/faq.html
+- CCPA Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology: approved regulations: https://cppa.ca.gov/regulations/ccpa_updates.html
+- Announcement of the final CCPA regulations, September 23, 2025: https://cppa.ca.gov/announcements/2025/20250923.html
+- Cal. Code Regs. Tit. 11, § 7051: Contract Requirements for Service Providers and Contractors: https://www.law.cornell.edu/regulations/california/11-CCR-7051
+- PIPEDA requirements in brief: https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/
+- Guidelines for processing personal data across borders: https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/
+- Principles for responsible, trustworthy and privacy-protective generative AI technologies: https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/
+- Act respecting the protection of personal information in the private sector (CQLR c P-39.1): https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1
 
 ## Which workflows can an accounting firm automate with AI?
 

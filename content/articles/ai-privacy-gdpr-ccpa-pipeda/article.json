@@ -1,0 +1,228 @@
+{
+  "status": "published",
+  "date_published": "2026-12-25",
+  "date_modified": "2026-12-25",
+  "topic": {
+    "en": "AI and privacy",
+    "fr": "IA et vie privée"
+  },
+  "keywords": {
+    "en": [
+      "GDPR and AI",
+      "CCPA automated decisions",
+      "PIPEDA AI",
+      "AI privacy compliance",
+      "AI vendor contract"
+    ],
+    "fr": [
+      "RGPD et IA",
+      "CCPA décisions automatisées",
+      "LPRPDE et IA",
+      "conformité vie privée IA",
+      "contrat fournisseur IA"
+    ]
+  },
+  "en": {
+    "slug": "gdpr-ccpa-pipeda-ai-customer-data",
+    "title": "What do GDPR, CCPA and PIPEDA require when you use AI on customer data?",
+    "description": "A side by side guide to GDPR, CCPA and PIPEDA for companies using AI on customer data: who is covered, vendor contracts, assessments and automated decisions.",
+    "tldr": [
+      "None of the three laws bans AI on customer data, and none exempts it. The ordinary privacy rules apply to prompts, outputs and scores.",
+      "You can be covered without a local office: what matters is whose data you hold and how you use it.",
+      "A written contract with the AI vendor, limited to your purposes, is the common requirement to fix first.",
+      "The strictest rules apply when AI decides something important about a person with no meaningful human review.",
+      "Build one baseline to the strictest rule that reaches you, then handle local differences."
+    ],
+    "faq": [
+      {
+        "q": "Can we use AI on customer data under GDPR, CCPA and PIPEDA?",
+        "a": "Yes. None of these laws prohibits using AI on customer data. You need a legitimate purpose that customers have been told about, only the data required, a suitable contract with the AI vendor, and extra safeguards when the use is high risk or when AI makes decisions about people."
+      },
+      {
+        "q": "Does GDPR apply to a Canadian or US company with no office in Europe?",
+        "a": "It can. GDPR Article 3 covers companies outside the European Union when they offer goods or services to people in the Union or monitor their behaviour there. Simply having a website that Europeans can open is a weaker link than actively targeting them, so ask counsel if you are unsure."
+      },
+      {
+        "q": "Does the CCPA cover business contacts and employees?",
+        "a": "Yes, for businesses that meet the CCPA thresholds. The earlier exemptions for employment information and business-to-business contacts expired at the end of 2022, according to the California Privacy Protection Agency. California residents who are employees, applicants or contacts at customers and vendors have rights under the law."
+      },
+      {
+        "q": "When do California's automated decision rules start?",
+        "a": "Businesses covered by the CCPA that use automated decisionmaking technology for significant decisions must comply from January 1, 2027. Significant decisions concern areas such as lending, housing, education, employment and healthcare. Using AI to draft text that a person reviews and decides on is a different situation."
+      },
+      {
+        "q": "Is having a human in the loop enough to comply?",
+        "a": "Not by itself. A human reviewer helps with the automated decision rules only if the person understands the output, really reviews it and has authority to change the result. The other duties, such as transparency, vendor contracts, data minimization and security, still apply whether or not a person is involved."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "rgpd-ccpa-lprpde-ia-donnees-clients",
+    "title": "IA et données clients : qu’exigent le RGPD, le CCPA et la LPRPDE ?",
+    "description": "Le RGPD, le CCPA et la LPRPDE comparés pour les entreprises qui utilisent l’IA sur des données clients : portée, contrats, évaluations et décisions automatisées.",
+    "tldr": [
+      "Aucune des trois lois n’interdit l’IA sur les données clients, et aucune ne l’exempte. Les règles habituelles visent les requêtes, les résultats et les cotes.",
+      "Vous pouvez être visé sans bureau local : ce qui compte, c’est à qui appartiennent les données et ce que vous en faites.",
+      "Un contrat écrit avec le fournisseur d’IA, limité à vos finalités, est l’exigence commune à régler en premier.",
+      "Les règles les plus strictes visent l’IA qui prend une décision importante au sujet d’une personne sans véritable révision humaine.",
+      "Bâtissez une seule base selon la règle la plus stricte qui vous vise, puis gérez les différences locales."
+    ],
+    "faq": [
+      {
+        "q": "Peut-on utiliser l’IA sur des données clients selon le RGPD, le CCPA et la LPRPDE ?",
+        "a": "Oui. Aucune de ces lois n’interdit d’utiliser l’IA sur des données clients. Il faut une finalité légitime annoncée aux clients, seulement les données nécessaires, un contrat adéquat avec le fournisseur d’IA et des mesures supplémentaires lorsque l’usage présente un risque élevé ou que l’IA prend des décisions au sujet de personnes."
+      },
+      {
+        "q": "Le RGPD s’applique-t-il à une entreprise canadienne ou américaine sans bureau en Europe ?",
+        "a": "C’est possible. L’article 3 du RGPD vise les entreprises établies hors de l’Union européenne lorsqu’elles offrent des biens ou des services à des personnes dans l’Union ou y suivent leur comportement. Un site simplement accessible depuis l’Europe est un lien plus faible qu’une offre qui cible ces clients. En cas de doute, consultez un conseiller juridique."
+      },
+      {
+        "q": "Le CCPA vise-t-il les contacts d’affaires et les employés ?",
+        "a": "Oui, pour les entreprises qui atteignent les seuils du CCPA. Les anciennes exemptions pour les renseignements d’emploi et les contacts interentreprises ont expiré à la fin de 2022, selon la California Privacy Protection Agency. Les résidents californiens qui sont employés, candidats ou contacts chez des clients et fournisseurs ont des droits en vertu de cette loi."
+      },
+      {
+        "q": "Quand les règles californiennes sur les décisions automatisées entrent-elles en vigueur ?",
+        "a": "Les entreprises visées par le CCPA qui utilisent une technologie de décision automatisée pour des décisions importantes doivent s’y conformer à compter du 1er janvier 2027. Ces décisions touchent notamment le prêt, le logement, les études, l’emploi et les soins de santé. Une IA qui prépare un texte qu’une personne révise avant de décider est une autre situation."
+      },
+      {
+        "q": "Suffit-il d’avoir une personne dans la boucle pour être conforme ?",
+        "a": "Pas à lui seul. La révision humaine aide pour les règles sur les décisions automatisées seulement si la personne comprend le résultat, l’examine réellement et a le pouvoir de le changer. Les autres obligations, comme la transparence, les contrats, la minimisation des données et la sécurité, s’appliquent qu’une personne intervienne ou non."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "en",
+      "title": "GDPR Article 3: Territorial scope",
+      "publisher": "gdpr-info.eu (Regulation (EU) 2016/679)",
+      "url": "https://gdpr-info.eu/art-3-gdpr/",
+      "quote": "This Regulation applies to the processing of personal data of data subjects who are in the Union by a controller or processor not established in the Union"
+    },
+    {
+      "lang": "en",
+      "title": "GDPR Article 22: Automated individual decision-making, including profiling",
+      "publisher": "gdpr-info.eu (Regulation (EU) 2016/679)",
+      "url": "https://gdpr-info.eu/art-22-gdpr/",
+      "quote": "The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling"
+    },
+    {
+      "lang": "en",
+      "title": "GDPR Article 28: Processor",
+      "publisher": "gdpr-info.eu (Regulation (EU) 2016/679)",
+      "url": "https://gdpr-info.eu/art-28-gdpr/",
+      "quote": "processes the personal data only on documented instructions from the controller"
+    },
+    {
+      "lang": "en",
+      "title": "GDPR Article 35: Data protection impact assessment",
+      "publisher": "gdpr-info.eu (Regulation (EU) 2016/679)",
+      "url": "https://gdpr-info.eu/art-35-gdpr/",
+      "quote": "is likely to result in a high risk to the rights and freedoms of natural persons"
+    },
+    {
+      "lang": "fr",
+      "title": "RGPD, chapitre I : Dispositions générales (article 3)",
+      "publisher": "CNIL",
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre1",
+      "quote": "qui se trouvent sur le territoire de l'Union par un responsable du traitement ou un sous-traitant qui n'est pas établi dans l'Union"
+    },
+    {
+      "lang": "fr",
+      "title": "RGPD, chapitre III : Droits de la personne concernée (article 22)",
+      "publisher": "CNIL",
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3",
+      "quote": "le droit de ne pas faire l'objet d'une décision fondée exclusivement sur un traitement automatisé"
+    },
+    {
+      "lang": "fr",
+      "title": "RGPD, chapitre IV : Responsable du traitement et sous-traitant (articles 28 et 35)",
+      "publisher": "CNIL",
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4",
+      "quote": "Le traitement par un sous-traitant est régi par un contrat ou un autre acte juridique"
+    },
+    {
+      "lang": "both",
+      "title": "Frequently Asked Questions (CCPA)",
+      "publisher": "California Privacy Protection Agency",
+      "url": "https://cppa.ca.gov/faq.html",
+      "quote": "Have a gross annual revenue of $26.625 million or more"
+    },
+    {
+      "lang": "both",
+      "title": "CCPA Updates, Cybersecurity Audits, Risk Assessments, Automated Decisionmaking Technology: approved regulations",
+      "publisher": "California Privacy Protection Agency",
+      "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+      "quote": "the regulations were approved by the Office of Administrative Law and filed with the Secretary of State"
+    },
+    {
+      "lang": "both",
+      "title": "Announcement of the final CCPA regulations, September 23, 2025",
+      "publisher": "California Privacy Protection Agency",
+      "url": "https://cppa.ca.gov/announcements/2025/20250923.html",
+      "quote": "Businesses that use ADMT to make significant decisions must comply with the ADMT requirements beginning January 1, 2027."
+    },
+    {
+      "lang": "both",
+      "title": "Cal. Code Regs. Tit. 11, § 7051: Contract Requirements for Service Providers and Contractors",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/regulations/california/11-CCR-7051",
+      "quote": "Prohibit the service provider or contractor from selling or sharing personal information it collects pursuant to the written contract with the business."
+    },
+    {
+      "lang": "en",
+      "title": "PIPEDA requirements in brief",
+      "publisher": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/",
+      "quote": "collect, use, or disclose personal information in the course of a commercial activity"
+    },
+    {
+      "lang": "fr",
+      "title": "En bref : les obligations prévues par la LPRPDE",
+      "publisher": "Commissariat à la protection de la vie privée du Canada",
+      "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/lois-sur-la-protection-des-renseignements-personnels-au-canada/la-loi-sur-la-protection-des-renseignements-personnels-et-les-documents-electroniques-lprpde/lprpde_survol/",
+      "quote": "recueillent, utilisent ou communiquent des renseignements personnels dans le cadre de leurs"
+    },
+    {
+      "lang": "en",
+      "title": "Guidelines for processing personal data across borders",
+      "publisher": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/airports-and-borders/gl_dab_090127/",
+      "quote": "the primary means by which an organization may protect personal information that is sent to a third party for processing is through a contract"
+    },
+    {
+      "lang": "fr",
+      "title": "Transfert transfrontalier de renseignements personnels",
+      "publisher": "Commissariat à la protection de la vie privée du Canada",
+      "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/aeroports-et-frontieres/gl_dab_090127/",
+      "quote": "un degré comparable de protection aux renseignements qui sont en cours de traitement par une tierce partie"
+    },
+    {
+      "lang": "en",
+      "title": "Principles for responsible, trustworthy and privacy-protective generative AI technologies",
+      "publisher": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/",
+      "quote": "they do not occupy a space outside of current legislative frameworks"
+    },
+    {
+      "lang": "fr",
+      "title": "Principes pour des technologies de l’IA générative responsables, dignes de confiance et respectueuses de la vie privée",
+      "publisher": "Commissariat à la protection de la vie privée du Canada",
+      "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/technologie/intelligence-artificielle/gd_principes_ia/",
+      "quote": "n’échappent pas aux cadres législatifs actuels"
+    },
+    {
+      "lang": "en",
+      "title": "Act respecting the protection of personal information in the private sector (CQLR c P-39.1)",
+      "publisher": "LegisQuébec",
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1",
+      "quote": "uses personal information to render a decision based exclusively on an automated processing of such information"
+    },
+    {
+      "lang": "fr",
+      "title": "Loi sur la protection des renseignements personnels dans le secteur privé (RLRQ c P-39.1)",
+      "publisher": "LégisQuébec",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-39.1",
+      "quote": "Avant de communiquer à l’extérieur du Québec un renseignement personnel, la personne qui exploite une entreprise doit procéder à une évaluation"
+    }
+  ]
+}
