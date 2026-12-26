@@ -1,0 +1,144 @@
+{
+  "status": "published",
+  "date_published": "2026-12-26",
+  "date_modified": "2026-12-26",
+  "topic": {
+    "en": "Workflow automation",
+    "fr": "Automatisation des processus"
+  },
+  "keywords": {
+    "en": [
+      "AI in manufacturing",
+      "small manufacturer AI use cases",
+      "quote automation",
+      "quality documentation",
+      "maintenance logs"
+    ],
+    "fr": [
+      "IA dans le secteur manufacturier",
+      "cas d’usage de l’IA pour PME manufacturière",
+      "automatisation des soumissions",
+      "documentation de qualité",
+      "registres d’entretien"
+    ]
+  },
+  "en": {
+    "slug": "where-ai-pays-off-first-manufacturing",
+    "title": "Where does AI pay off first in a small or mid-sized manufacturer?",
+    "description": "For manufacturers under 300 employees: why quoting, quality documents, production reports and maintenance logs usually come before predictive maintenance.",
+    "tldr": [
+      "Start with the paperwork around production: quotes, quality documents, daily reports, then maintenance logs.",
+      "Let AI read, sort and draft. Keep prices, dimensions and signatures with your people and your rules.",
+      "Leave predictive maintenance and camera inspection for later, unless one machine or one defect clearly justifies a narrow pilot.",
+      "Check customer agreements and export controls before any drawing goes into an AI tool.",
+      "Measure hours and delays before you build, because nobody else's return tells you yours."
+    ],
+    "faq": [
+      {
+        "q": "Do we need sensors or new machines to start using AI?",
+        "a": "No. Quoting, quality documents, production reports and maintenance logs use emails, PDFs, spreadsheets and ERP exports you already have. Sensors become relevant when you move to predictive maintenance, and even then it is wiser to begin with one critical machine than to connect the whole plant."
+      },
+      {
+        "q": "Can AI read our engineering drawings?",
+        "a": "Partly. It can usually pick up title block information such as part number, revision and material from a clean file. It is less dependable with small notes, poor scans, dimensions and tolerances. Treat anything it extracts from a drawing as a suggestion, show it beside the original, and have an estimator or engineer confirm it."
+      },
+      {
+        "q": "Should AI set the price on our quotes?",
+        "a": "No. A language model does not know your costs, your capacity or your relationship with the customer, and it can produce a confident wrong number. Let it gather the information, find similar past jobs and draft the document. Your pricing rules and your estimator should set the price."
+      },
+      {
+        "q": "Will AI work with our older ERP?",
+        "a": "Often, if the ERP can export data on a schedule or accept an import file. Reading data out is usually enough for reporting and for finding past quotes. Writing data back takes more care, so begin with drafts that a person approves. Ask your ERP partner which imports and interfaces your version supports."
+      },
+      {
+        "q": "What happens to the estimators and quality staff?",
+        "a": "Their work moves from gathering and retyping to judgment. Estimators spend more time on price, risk and customers. Quality staff spend more time on causes and less on assembling files. Involve them from the first week, because they know the exceptions that never made it into a procedure."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "ia-secteur-manufacturier-par-ou-commencer",
+    "title": "Où l’IA rapporte-t-elle d’abord dans une PME manufacturière ?",
+    "description": "Fabricants de moins de 300 employés : pourquoi les soumissions, la qualité, les rapports et les registres d’entretien passent avant l’entretien prédictif.",
+    "tldr": [
+      "Commencez par la paperasse autour de la production : soumissions, documents de qualité, rapports quotidiens, puis registres d’entretien.",
+      "Laissez l’IA lire, trier et rédiger des brouillons. Gardez les prix, les cotes et les signatures entre les mains de vos gens et de vos règles.",
+      "Remettez à plus tard l’entretien prédictif et l’inspection par caméra, sauf si une machine ou un défaut précis justifie un petit projet pilote.",
+      "Vérifiez les ententes avec vos clients et le contrôle des exportations avant de confier un dessin à un outil d’IA.",
+      "Mesurez les heures et les délais avant de bâtir : le rendement des autres ne vous dit rien du vôtre."
+    ],
+    "faq": [
+      {
+        "q": "Faut-il des capteurs ou de nouvelles machines pour commencer ?",
+        "a": "Non. Les soumissions, les documents de qualité, les rapports de production et les registres d’entretien reposent sur des courriels, des PDF, des chiffriers et des exportations d’ERP que vous avez déjà. Les capteurs deviennent utiles pour l’entretien prédictif, et même là, mieux vaut commencer par une machine critique que de brancher toute l’usine."
+      },
+      {
+        "q": "L’IA peut-elle lire nos dessins techniques ?",
+        "a": "En partie. Dans un fichier net, elle repère généralement les renseignements du cartouche, comme le numéro de pièce, la révision et le matériau. Elle est moins fiable avec les petites notes, les mauvaises numérisations, les cotes et les tolérances. Traitez ce qu’elle extrait comme une suggestion, affichez-la à côté de l’original et faites-la confirmer par un estimateur ou un ingénieur."
+      },
+      {
+        "q": "L’IA devrait-elle fixer le prix de nos soumissions ?",
+        "a": "Non. Un modèle de langage ne connaît ni vos coûts, ni votre capacité, ni votre relation avec le client, et il peut donner un mauvais chiffre avec assurance. Laissez-le réunir l’information, retrouver des travaux semblables et rédiger le document. Vos règles de prix et votre estimateur fixent le prix."
+      },
+      {
+        "q": "L’IA fonctionnera-t-elle avec notre vieil ERP ?",
+        "a": "Souvent, si l’ERP peut exporter des données à intervalles réguliers ou accepter un fichier d’importation. La lecture des données suffit généralement pour les rapports et la recherche d’anciennes soumissions. L’écriture demande plus de prudence : commencez par des brouillons qu’une personne approuve. Demandez à votre partenaire ERP quelles importations et interfaces votre version permet."
+      },
+      {
+        "q": "Que deviennent les estimateurs et l’équipe de qualité ?",
+        "a": "Leur travail passe de la collecte et de la ressaisie au jugement. Les estimateurs consacrent plus de temps au prix, au risque et aux clients. L’équipe de qualité s’occupe davantage des causes et moins de l’assemblage de dossiers. Faites-les participer dès la première semaine, car ils connaissent les exceptions qui ne figurent dans aucune procédure."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "both",
+      "title": "AI adoption in business grows steadily but unevenly",
+      "publisher": "Federal Reserve Bank of Minneapolis",
+      "url": "https://www.minneapolisfed.org/article/2026/ai-adoption-in-business-grows-steadily-but-unevenly",
+      "quote": "roughly 12 percent of manufacturing businesses and 20 percent of those in health care reported using AI"
+    },
+    {
+      "lang": "both",
+      "title": "Manufacturing Machinery Maintenance",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/el/applied-economics-office/manufacturing/topics-manufacturing/manufacturing-machinery-maintenance",
+      "quote": "relying on reactive maintenance was associated with 3.3 times more downtime than those in the bottom 25 %"
+    },
+    {
+      "lang": "both",
+      "title": "Knowledge Extraction and Application",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/programs-projects/knowledge-extraction-and-application",
+      "quote": "often riddled with inconsistencies, relatively few-in-number, and filled with domain-specific jargon"
+    },
+    {
+      "lang": "en",
+      "title": "Vision",
+      "publisher": "Anthropic, Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+      "quote": "might hallucinate or make mistakes when interpreting low-quality, rotated, or very small images"
+    },
+    {
+      "lang": "fr",
+      "title": "Vision",
+      "publisher": "Anthropic, documentation de la plateforme Claude",
+      "url": "https://platform.claude.com/docs/fr/build-with-claude/vision",
+      "quote": "peut halluciner ou commettre des erreurs lors de l’interprétation d’images de faible qualité, pivotées ou très petites"
+    },
+    {
+      "lang": "both",
+      "title": "21 CFR § 820.10, Requirements for a quality management system",
+      "publisher": "Cornell Legal Information Institute",
+      "url": "https://www.law.cornell.edu/cfr/text/21/820.10",
+      "quote": "Document a quality management system that complies with the applicable requirements of ISO 13485"
+    },
+    {
+      "lang": "both",
+      "title": "22 CFR § 120.33, Technical data",
+      "publisher": "Cornell Legal Information Institute",
+      "url": "https://www.law.cornell.edu/cfr/text/22/120.33",
+      "quote": "information in the form of blueprints, drawings, photographs, plans, instructions, or documentation"
+    }
+  ]
+}

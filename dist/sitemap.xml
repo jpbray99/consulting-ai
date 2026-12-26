@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sorellpartners.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://sorellpartners.com/?lang=fr</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/?lang=fr"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://sorellpartners.com/insights/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/"/>
@@ -26,11 +26,27 @@
   </url>
   <url>
     <loc>https://sorellpartners.com/fr/insights/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/"/>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/"/>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/</loc>

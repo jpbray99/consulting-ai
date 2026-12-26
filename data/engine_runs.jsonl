@@ -21,3 +21,4 @@
 {"event":"end","id":"month-end-close-automation","status":"held","reason":"G6 red after 3 rounds: network failures fetching sources of older articles, none on this one","en_url":"","fr_url":"","sha":"cbee46c2a3a42fe6d6d1b0e659ffd8882465753f","sources_verified":8,"at":"2026-12-24T11:34:02-0500"}
 {"event":"start","at":"2026-12-25T12:33:43Z"}
 {"event":"end","id":"ai-privacy-gdpr-ccpa-pipeda","status":"published","en_url":"https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/","fr_url":"https://sorellpartners.com/fr/insights/rgpd-ccpa-lprpde-ia-donnees-clients/","sha":"9701f4a70de7cff8658f1bd4eb92d945157ca2ed","sources_verified":19,"at":"2026-12-25T07:39:57-0500"}
+{"event":"start","at":"2026-12-26T08:44:35-0500"}

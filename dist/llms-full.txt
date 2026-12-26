@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [Where does AI pay off first in a small or mid-sized manufacturer?](https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/): For manufacturers under 300 employees: why quoting, quality documents, production reports and maintenance logs usually come before predictive maintenance.
 - [What do GDPR, CCPA and PIPEDA require when you use AI on customer data?](https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/): A side by side guide to GDPR, CCPA and PIPEDA for companies using AI on customer data: who is covered, vendor contracts, assessments and automated decisions.
 - [Which workflows can an accounting firm automate with AI?](https://sorellpartners.com/insights/accounting-firm-workflow-automation-ai/): Intake, document collection, extraction, reconciliation prep and reminders: what accounting firms can automate with AI, and what must stay with a professional.
 - [ChatGPT Business or Microsoft 365 Copilot: which should you roll out?](https://sorellpartners.com/insights/chatgpt-business-vs-microsoft-365-copilot/): ChatGPT Business or Microsoft 365 Copilot for a 30 to 300 person company: prices, data terms, admin limits, permissions to fix first and a four-week pilot plan.
@@ -33,6 +34,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Où l’IA rapporte-t-elle d’abord dans une PME manufacturière ?](https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/): Fabricants de moins de 300 employés : pourquoi les soumissions, la qualité, les rapports et les registres d’entretien passent avant l’entretien prédictif.
 - [IA et données clients : qu’exigent le RGPD, le CCPA et la LPRPDE ?](https://sorellpartners.com/fr/insights/rgpd-ccpa-lprpde-ia-donnees-clients/): Le RGPD, le CCPA et la LPRPDE comparés pour les entreprises qui utilisent l’IA sur des données clients : portée, contrats, évaluations et décisions automatisées.
 - [Quels processus un cabinet comptable peut-il automatiser avec l’IA ?](https://sorellpartners.com/fr/insights/automatiser-processus-cabinet-comptable-ia/): Accueil, collecte de documents, extraction, rapprochements et rappels : ce qu’un cabinet comptable peut automatiser avec l’IA et ce qui revient au professionnel.
 - [ChatGPT Business ou Microsoft 365 Copilot : lequel déployer ?](https://sorellpartners.com/fr/insights/chatgpt-business-ou-microsoft-365-copilot/): ChatGPT Business ou Microsoft 365 Copilot pour une entreprise de 30 à 300 employés : prix, données, limites, droits d’accès à corriger et plan de projet pilote.
@@ -53,6 +55,168 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## Where does AI pay off first in a small or mid-sized manufacturer?
+
+URL: https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/
+Published: 2026-12-26  Updated: 2026-12-26
+
+Short answer:
+- Start with the paperwork around production: quotes, quality documents, daily reports, then maintenance logs.
+- Let AI read, sort and draft. Keep prices, dimensions and signatures with your people and your rules.
+- Leave predictive maintenance and camera inspection for later, unless one machine or one defect clearly justifies a narrow pilot.
+- Check customer agreements and export controls before any drawing goes into an AI tool.
+- Measure hours and delays before you build, because nobody else's return tells you yours.
+
+In most manufacturers under 300 employees, AI pays off first in the paperwork around production, not on the machines. Start with quote intake and quote drafting, then quality documents, then daily production reporting, then maintenance logs. These jobs repeat every week, use documents you already have, and are easy for a person to check. Predictive maintenance and camera inspection can pay off too, but they usually need sensors, images or history you may not have yet.
+
+This guide is for plant managers, COOs and owners in Canada and the US who hear a lot about smart factories and want to know what to do with a normal plant, an older ERP and a small IT team. We give no promised return, because an honest one can only come from your own hours and volumes. We show how to get those numbers instead.
+
+### Are other manufacturers really using AI?
+
+Some are, but you are not years behind. The Federal Reserve Bank of Minneapolis, reading the US Census Bureau's business survey, reports that in the April 2026 supplement roughly 12 percent of manufacturing businesses said they use AI. The same article notes that use of AI in producing goods or services had more than doubled in manufacturing between 2023 and 2025.
+
+In other words, use is growing quickly from a low base. You have time to choose well, and little reason to buy a platform in a hurry.
+
+### Which AI projects should a small manufacturer do first?
+
+We compare four office and shop floor jobs with the two projects that get the most attention at trade shows. The ranking is our judgment, based on three questions: do you already have the inputs, can a person check the result quickly, and does a mistake stay inside the building?
+
+ | | Project | What you need to start | Who checks the result | When to do it
+
+ | Quote intake and drafting | Past requests, past quotes, your pricing rules | Estimator, before the quote goes out | First, if quotes wait in a queue
+
+ | Quality documents | Inspection records, certificates, nonconformance reports | Quality manager | First, if audits or customer packages eat days
+
+ | Production reporting | Shift notes, ERP or spreadsheet exports | Production supervisor | Early, often the simplest to build
+
+ | Maintenance logs | Work orders, even messy ones | Maintenance lead | Second wave, and it prepares the next row
+
+ | Predictive maintenance | Sensor data and a record of past failures | Maintenance and engineering | Later, on one critical machine
+
+ | Camera inspection | Labelled images of good and bad parts, stable lighting | Quality and engineering | Later, on one high-volume part
+
+Your own order may differ. A plant that lives on repeat orders has little to gain from faster quotes. Our guide to choosing your first AI project has a scoring method you can run with your managers in one afternoon.
+
+### How can AI help with quoting?
+
+In a job shop or custom manufacturer, the estimator is often the bottleneck. Much of the work before the actual estimate is reading and sorting: the email, the drawing, the bill of materials, the quantity breaks, the customer's quality clauses. AI can take on that part:
+
+- pull the part number, revision, material, finish, quantities and due date into one form;
+
+- list what is missing and draft the question back to the customer;
+
+- find similar parts you quoted before, with the price and whether you won;
+
+- flag unusual clauses, such as special packaging or source inspection;
+
+- draft the quote document once the estimator has set the price.
+
+Leave two things out. The price should come from your rules and your estimator, never from a language model. And do not trust AI alone to read dimensions and tolerances from a drawing. Anthropic, which makes the Claude models, says in its own documentation that the model might hallucinate or make mistakes when interpreting low-quality, rotated, or very small images. A scanned drawing with small notes in the corners fits that description. Show the extracted value beside the drawing and have a person confirm it.
+
+### Where does AI fit in quality documentation?
+
+Quality teams write and assemble a lot of text: nonconformance reports, corrective actions, certificate packages, work instructions, audit answers. AI is useful as a drafter and a checker:
+
+- Certificate checks. Compare a supplier's material certificate with the purchase order and the specification, and list the differences.
+
+- Nonconformance reports. Turn an inspector's short notes into a complete draft in your format, and show earlier reports that look similar.
+
+- Customer packages. Gather the documents for a shipment and say which one is missing.
+
+- Work instructions. Draft an updated version after a change, for the process owner to approve.
+
+The draft is never the record. A named person reviews it, signs it, and your document control stays in charge of versions. That matters most in regulated work. For example, US medical device manufacturers must document a quality management system that complies with the applicable requirements of ISO 13485 (21 CFR 820.10). A tool that quietly changes a controlled document would create a problem, not solve one. Ask your quality manager, and your auditor if you have one, how AI-drafted text should be reviewed before you begin.
+
+### Can AI improve production reporting without a new system?
+
+Often, yes. Many plants already collect what they need, but in pieces: a whiteboard, a shift handover sheet, an ERP export, a spreadsheet someone fills in at six in the morning. A small automation can collect the pieces, calculate the figures with ordinary formulas, and use AI only to summarize the comments and point out what changed since yesterday.
+
+That split is important. Counts, scrap and hours should be calculated by software you can verify. AI writes the sentence that explains them, with a link back to the source line. If the report depends on one fragile workbook, fix that first; we explain the signs in when to replace a critical spreadsheet with an internal app.
+
+### What can you do with messy maintenance logs?
+
+More than you could a few years ago. Notes like "replcd brg on #3, still noisy" hold real knowledge, but nobody can sort or count them. The US National Institute of Standards and Technology (NIST), which has studied this problem, describes these text records as often riddled with inconsistencies, relatively few-in-number, and filled with domain-specific jargon.
+
+Current AI models can propose a machine, a component, a problem and an action for each note. Your maintenance lead corrects a sample, and you end up with a clean history. You can then answer simple questions: which machine fails most, which repair keeps coming back, which part should be on the shelf.
+
+There is a good reason to care. In a NIST survey of US manufacturers, the quarter of plants that relied most on reactive maintenance was associated with 3.3 times more downtime than the quarter that relied on it least. This is an association, not proof that one causes the other, and AI by itself fixes no machine. But a readable history is what lets you move from repairing breakdowns to planning work.
+
+### Why not start with predictive maintenance or camera inspection?
+
+Both can be excellent projects. They are rarely good first projects for a plant this size, for practical reasons:
+
+- Failures are rare. A model learns from examples, and a well-run machine gives you few.
+
+- The data may not exist. Older equipment may need sensors and a network connection first.
+
+- Errors are costly. False alarms stop the line. Missed defects reach the customer.
+
+- Someone must look after it. New parts, new lighting or new tooling mean new images and new tests.
+
+If one machine stops the whole plant when it fails, or one part has a steady and visible defect, a narrow pilot there may deserve to jump the queue.
+
+### What should you check before sharing drawings with an AI tool?
+
+Your customers' drawings are usually confidential, and some are legally controlled. Check three things before the first upload:
+
+- Customer agreements. Look for clauses on confidentiality, subcontractors and where data may be stored.
+
+- Export controls. Under US arms export rules, technical data on defense articles includes information in the form of blueprints, drawings, photographs, plans, instructions, or documentation (22 CFR 120.33). Canada has its own Controlled Goods Program. If you do defense work, keep those files out of any AI tool until your compliance lead or lawyer has approved it.
+
+- The tool's terms. Use a business plan or a private setup in which your files do not train the vendor's models, with access limited to the people who need it.
+
+This is practical guidance, not legal advice.
+
+### How do you prove it pays, without guessing?
+
+Measure for two or three weeks before you change anything, then measure the same things after. A few useful figures:
+
+- Quoting: days from request to quote, estimator hours per quote, share of requests never answered.
+
+- Quality: hours to build a customer package, reports waiting to be closed.
+
+- Reporting: time spent to produce the daily report, and the time of day it arrives.
+
+- Maintenance: share of work orders with a usable machine and cause.
+
+For example, a hypothetical 90-person metal fabricator receives 40 quote requests a week and spends 30 minutes on each one just gathering information. That is 20 hours a week before any estimating begins. If a pilot cuts the gathering time to 10 minutes, checking included, the plant recovers a little over 13 hours a week. Put your own figures in place of these, subtract the cost to build and run the tool, and you have a case your CFO can test.
+
+Also watch what the time turns into. Hours saved in estimating matter when they become faster replies or more quotes sent. Decide that before you start.
+
+### What does a sensible first 90 days look like?
+
+- Weeks 1 to 3: pick one job, name one owner, record the baseline and collect a set of real past examples.
+
+- Weeks 4 to 8: build a narrow version for one product family or one customer group, and test it on the past examples.
+
+- Weeks 9 to 12: run it on live work with a person approving every output, and compare with the baseline.
+
+- Day 90: expand, adjust or stop. Then pick the next job from the table.
+
+### How does Sorell help?
+
+We sit with your estimators, quality team and supervisors, find the job with the best case, and build a first version around the ERP and files you already have. We also train the people who will use it. If a report, a rule or a cleaner spreadsheet would do the job, we tell you.
+
+FAQ:
+Q: Do we need sensors or new machines to start using AI?
+A: No. Quoting, quality documents, production reports and maintenance logs use emails, PDFs, spreadsheets and ERP exports you already have. Sensors become relevant when you move to predictive maintenance, and even then it is wiser to begin with one critical machine than to connect the whole plant.
+Q: Can AI read our engineering drawings?
+A: Partly. It can usually pick up title block information such as part number, revision and material from a clean file. It is less dependable with small notes, poor scans, dimensions and tolerances. Treat anything it extracts from a drawing as a suggestion, show it beside the original, and have an estimator or engineer confirm it.
+Q: Should AI set the price on our quotes?
+A: No. A language model does not know your costs, your capacity or your relationship with the customer, and it can produce a confident wrong number. Let it gather the information, find similar past jobs and draft the document. Your pricing rules and your estimator should set the price.
+Q: Will AI work with our older ERP?
+A: Often, if the ERP can export data on a schedule or accept an import file. Reading data out is usually enough for reporting and for finding past quotes. Writing data back takes more care, so begin with drafts that a person approves. Ask your ERP partner which imports and interfaces your version supports.
+Q: What happens to the estimators and quality staff?
+A: Their work moves from gathering and retyping to judgment. Estimators spend more time on price, risk and customers. Quality staff spend more time on causes and less on assembling files. Involve them from the first week, because they know the exceptions that never made it into a procedure.
+
+Sources:
+- AI adoption in business grows steadily but unevenly: https://www.minneapolisfed.org/article/2026/ai-adoption-in-business-grows-steadily-but-unevenly
+- Manufacturing Machinery Maintenance: https://www.nist.gov/el/applied-economics-office/manufacturing/topics-manufacturing/manufacturing-machinery-maintenance
+- Knowledge Extraction and Application: https://www.nist.gov/programs-projects/knowledge-extraction-and-application
+- Vision: https://platform.claude.com/docs/en/build-with-claude/vision
+- 21 CFR § 820.10, Requirements for a quality management system: https://www.law.cornell.edu/cfr/text/21/820.10
+- 22 CFR § 120.33, Technical data: https://www.law.cornell.edu/cfr/text/22/120.33
 
 ## What do GDPR, CCPA and PIPEDA require when you use AI on customer data?
 

@@ -1,0 +1,121 @@
+<p class="answer">Chez la plupart des fabricants de moins de 300 employés, l’IA rapporte d’abord dans la paperasse qui entoure la production, et non sur les machines. Commencez par la réception et la rédaction des soumissions, puis les documents de qualité, les rapports de production et les registres d’entretien. Ces tâches reviennent chaque semaine, reposent sur des documents que vous avez déjà et se vérifient facilement. L’entretien prédictif et l’inspection par caméra viennent souvent plus tard, car ils exigent des données que vous n’avez peut-être pas encore.</p>
+
+<p>Ce guide s’adresse aux directeurs d’usine, aux chefs de l’exploitation et aux propriétaires, au Canada et aux États-Unis, qui entendent beaucoup parler d’usine intelligente et qui se demandent quoi faire avec une usine normale, un ERP vieillissant et une petite équipe informatique. Nous n’y promettons aucun rendement : un chiffre honnête ne peut venir que de vos propres heures et de vos propres volumes. Nous montrons plutôt comment l’obtenir.</p>
+
+<h2>Les autres fabricants utilisent-ils vraiment l’IA ?</h2>
+
+<p>Certains, oui, mais vous n’avez pas des années de retard. Selon la Federal Reserve Bank of Minneapolis, qui a analysé l’enquête du Census Bureau américain auprès des entreprises, <a href="https://www.minneapolisfed.org/article/2026/ai-adoption-in-business-grows-steadily-but-unevenly">environ 12 pour cent des entreprises manufacturières</a> disaient utiliser l’IA dans le supplément d’avril 2026. Le même article indique que l’utilisation de l’IA pour produire des biens ou des services avait plus que doublé dans le secteur manufacturier entre 2023 et 2025.</p>
+
+<p>Autrement dit, l’adoption progresse vite, mais elle part de loin. Vous avez le temps de bien choisir, et peu de raisons d’acheter une plateforme à la hâte.</p>
+
+<h2>Par quels projets d’IA un petit fabricant devrait-il commencer ?</h2>
+
+<p>Nous comparons ici quatre tâches de bureau et d’atelier aux deux projets dont on parle le plus dans les salons industriels. Le classement est notre jugement. Il repose sur trois questions : avez-vous déjà les données, une personne peut-elle vérifier le résultat rapidement, et une erreur resterait-elle à l’interne ?</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th>Projet</th><th>Ce qu’il faut pour commencer</th><th>Qui vérifie le résultat</th><th>Quand le faire</th></tr></thead>
+<tbody>
+<tr><td>Réception et rédaction des soumissions</td><td>Demandes passées, soumissions passées, règles de prix</td><td>L’estimateur, avant l’envoi</td><td>En premier, si les demandes s’accumulent</td></tr>
+<tr><td>Documents de qualité</td><td>Relevés d’inspection, certificats, rapports de non-conformité</td><td>Le responsable de la qualité</td><td>En premier, si les audits ou les dossiers clients prennent des jours</td></tr>
+<tr><td>Rapports de production</td><td>Notes de quart, exportations de l’ERP ou de chiffriers</td><td>Le superviseur de production</td><td>Tôt, souvent le plus simple à bâtir</td></tr>
+<tr><td>Registres d’entretien</td><td>Bons de travail, même désordonnés</td><td>Le responsable de l’entretien</td><td>Deuxième vague, qui prépare la ligne suivante</td></tr>
+<tr><td>Entretien prédictif</td><td>Données de capteurs et historique des pannes</td><td>L’entretien et l’ingénierie</td><td>Plus tard, sur une machine critique</td></tr>
+<tr><td>Inspection par caméra</td><td>Images classées de bonnes et de mauvaises pièces, éclairage stable</td><td>La qualité et l’ingénierie</td><td>Plus tard, sur une pièce à fort volume</td></tr>
+</tbody>
+</table></div>
+
+<p>Votre ordre peut être différent. Une usine qui vit de commandes répétitives a peu à gagner à produire des soumissions plus vite. Notre guide pour <a href="../comment-choisir-son-premier-projet-ia/">choisir son premier projet d’IA</a> propose une méthode de pointage à utiliser avec vos gestionnaires en un après-midi.</p>
+
+<h2>Comment l’IA peut-elle aider à préparer les soumissions ?</h2>
+
+<p>Dans un atelier ou chez un fabricant sur mesure, l’estimateur est souvent le goulot d’étranglement. Une bonne partie du travail qui précède l’estimation consiste à lire et à trier : le courriel, le dessin, la nomenclature, les paliers de quantité, les clauses de qualité du client. L’IA peut s’en charger :</p>
+
+<ul>
+<li>réunir dans un seul formulaire le numéro de pièce, la révision, le matériau, le fini, les quantités et la date voulue ;</li>
+<li>dresser la liste de ce qui manque et rédiger la question à envoyer au client ;</li>
+<li>retrouver des pièces semblables déjà soumissionnées, avec le prix et l’issue ;</li>
+<li>signaler les clauses inhabituelles, comme un emballage spécial ou une inspection à la source ;</li>
+<li>rédiger la soumission une fois que l’estimateur a fixé le prix.</li>
+</ul>
+
+<p>Deux choses restent hors de sa portée. Le prix doit venir de vos règles et de votre estimateur, jamais d’un modèle de langage. Et l’IA ne doit pas lire seule les cotes et les tolérances d’un dessin. Anthropic, qui conçoit les modèles Claude, écrit dans sa propre documentation que le modèle <a href="https://platform.claude.com/docs/fr/build-with-claude/vision">peut halluciner ou commettre des erreurs lors de l’interprétation d’images de faible qualité, pivotées ou très petites</a>. Un dessin numérisé, avec de petites notes dans les coins, correspond bien à cette description. Affichez la valeur extraite à côté du dessin et faites-la confirmer par une personne.</p>
+
+<h2>Quelle place pour l’IA dans la documentation de qualité ?</h2>
+
+<p>Les équipes de qualité rédigent et assemblent beaucoup de textes : rapports de non-conformité, actions correctives, dossiers de certificats, instructions de travail, réponses d’audit. L’IA y est utile pour préparer des brouillons et pour vérifier :</p>
+
+<ul>
+<li><strong>Vérification des certificats.</strong> Comparer le certificat de matériau d’un fournisseur avec le bon de commande et la spécification, puis énumérer les écarts.</li>
+<li><strong>Rapports de non-conformité.</strong> Transformer les courtes notes d’un inspecteur en brouillon complet, dans votre format, et montrer les anciens rapports semblables.</li>
+<li><strong>Dossiers clients.</strong> Réunir les documents d’une expédition et indiquer celui qui manque.</li>
+<li><strong>Instructions de travail.</strong> Préparer une version à jour après un changement, que le responsable du procédé approuve.</li>
+</ul>
+
+<p>Le brouillon n’est jamais le document officiel. Une personne désignée le révise et le signe, et votre système de gestion documentaire garde la maîtrise des versions. C’est encore plus vrai dans les secteurs réglementés. Par exemple, aux États-Unis, un fabricant d’instruments médicaux doit <a href="https://www.law.cornell.edu/cfr/text/21/820.10">documenter un système de gestion de la qualité conforme aux exigences applicables de la norme ISO 13485</a> (21 CFR 820.10). Un outil qui modifierait discrètement un document contrôlé créerait un problème au lieu d’en régler un. Avant de commencer, demandez à votre responsable de la qualité, et à votre auditeur si vous en avez un, comment réviser les textes préparés par l’IA.</p>
+
+<h2>L’IA peut-elle améliorer les rapports de production sans nouveau système ?</h2>
+
+<p>Souvent, oui. Bien des usines recueillent déjà l’information nécessaire, mais en morceaux : un tableau blanc, une feuille de changement de quart, une exportation de l’ERP, un chiffrier que quelqu’un remplit à six heures du matin. Une petite automatisation peut réunir ces morceaux, calculer les chiffres avec des formules ordinaires et ne se servir de l’IA que pour résumer les commentaires et signaler ce qui a changé depuis la veille.</p>
+
+<p>Cette séparation est importante. Les quantités, les rebuts et les heures doivent être calculés par un logiciel que vous pouvez vérifier. L’IA rédige la phrase qui les explique, avec un renvoi à la ligne d’origine. Si le rapport dépend d’un seul classeur fragile, réglez d’abord ce point : nous en décrivons les signes dans <a href="../remplacer-chiffrier-critique-application-interne/">quand remplacer un chiffrier critique par une application interne</a>.</p>
+
+<h2>Que faire de registres d’entretien désordonnés ?</h2>
+
+<p>Bien plus qu’il y a quelques années. Une note comme « chg roulement sur la 3, encore du bruit » contient un vrai savoir, mais personne ne peut la trier ni la compter. Le National Institute of Standards and Technology (NIST), l’organisme américain de normalisation, a étudié ce problème. Il décrit ces textes comme étant <a href="https://www.nist.gov/programs-projects/knowledge-extraction-and-application">souvent truffés d’incohérences, relativement peu nombreux et remplis de jargon propre au domaine</a> (notre traduction).</p>
+
+<p>Les modèles d’IA actuels peuvent proposer, pour chaque note, une machine, une composante, un problème et une action. Votre responsable de l’entretien corrige un échantillon, et vous obtenez un historique propre. Vous pouvez alors répondre à des questions simples : quelle machine tombe le plus souvent en panne, quelle réparation revient sans cesse, quelle pièce garder en stock.</p>
+
+<p>Il y a une bonne raison de s’y intéresser. Dans une enquête du NIST auprès de fabricants américains, le quart des usines qui misaient le plus sur l’entretien réactif était <a href="https://www.nist.gov/el/applied-economics-office/manufacturing/topics-manufacturing/manufacturing-machinery-maintenance">associé à 3,3 fois plus de temps d’arrêt</a> que le quart qui y recourait le moins. C’est une association, pas une preuve de cause à effet, et l’IA ne répare aucune machine. Mais un historique lisible permet de passer de la réparation des pannes à la planification des travaux.</p>
+
+<h2>Pourquoi ne pas commencer par l’entretien prédictif ou l’inspection par caméra ?</h2>
+
+<p>Les deux peuvent être d’excellents projets. Ce sont rarement de bons premiers projets pour une usine de cette taille, pour des raisons pratiques :</p>
+
+<ul>
+<li><strong>Les pannes sont rares.</strong> Un modèle apprend par l’exemple, et une machine bien entretenue en fournit peu.</li>
+<li><strong>Les données n’existent peut-être pas.</strong> Un équipement ancien peut exiger d’abord des capteurs et une connexion réseau.</li>
+<li><strong>Les erreurs coûtent cher.</strong> Une fausse alarme arrête la ligne. Un défaut manqué se rend chez le client.</li>
+<li><strong>Quelqu’un doit s’en occuper.</strong> Une nouvelle pièce, un nouvel éclairage ou un nouvel outillage exige de nouvelles images et de nouveaux essais.</li>
+</ul>
+
+<p>Si une seule machine paralyse toute l’usine quand elle s’arrête, ou si une pièce présente un défaut constant et visible, un petit projet pilote ciblé peut mériter de passer devant les autres.</p>
+
+<h2>Que vérifier avant de confier des dessins à un outil d’IA ?</h2>
+
+<p>Les dessins de vos clients sont généralement confidentiels, et certains sont contrôlés par la loi. Vérifiez trois points avant le premier téléversement :</p>
+
+<ol>
+<li><strong>Les ententes avec vos clients.</strong> Cherchez les clauses sur la confidentialité, les sous-traitants et le lieu de stockage des données.</li>
+<li><strong>Le contrôle des exportations.</strong> Selon les règles américaines sur l’exportation d’armes, les données techniques sur les articles de défense comprennent <a href="https://www.law.cornell.edu/cfr/text/22/120.33">l’information sous forme de plans, de dessins, de photographies, d’instructions ou de documentation</a> (22 CFR 120.33). Le Canada a son propre Programme des marchandises contrôlées. Si vous travaillez pour la défense, gardez ces fichiers hors de tout outil d’IA tant que votre responsable de la conformité ou votre avocat ne l’a pas approuvé.</li>
+<li><strong>Les conditions de l’outil.</strong> Choisissez un forfait d’entreprise ou une installation privée où vos fichiers ne servent pas à entraîner les modèles du fournisseur, et limitez l’accès aux personnes qui en ont besoin.</li>
+</ol>
+
+<p>Ces conseils sont pratiques et ne constituent pas un avis juridique.</p>
+
+<h2>Comment prouver que ça rapporte, sans deviner ?</h2>
+
+<p>Mesurez pendant deux ou trois semaines avant de changer quoi que ce soit, puis mesurez les mêmes choses après. Quelques indicateurs utiles :</p>
+
+<ul>
+<li><strong>Soumissions :</strong> jours entre la demande et la soumission, heures d’estimateur par soumission, part des demandes restées sans réponse.</li>
+<li><strong>Qualité :</strong> heures pour monter un dossier client, rapports en attente de fermeture.</li>
+<li><strong>Rapports :</strong> temps consacré au rapport quotidien et heure à laquelle il arrive.</li>
+<li><strong>Entretien :</strong> part des bons de travail où la machine et la cause sont exploitables.</li>
+</ul>
+
+<p>Par exemple, un fabricant hypothétique de pièces métalliques, avec 90 employés, reçoit 40 demandes de soumission par semaine et passe 30 minutes sur chacune à simplement réunir l’information. Cela fait 20 heures par semaine avant même de commencer à estimer. Si un projet pilote ramène cette étape à 10 minutes, vérification comprise, l’usine récupère un peu plus de 13 heures par semaine. Remplacez ces chiffres par les vôtres, soustrayez le coût de création et d’exploitation de l’outil, et vous aurez un dossier que votre chef des finances pourra mettre à l’épreuve.</p>
+
+<p>Surveillez aussi ce que devient ce temps. Les heures gagnées en estimation comptent si elles donnent des réponses plus rapides ou plus de soumissions envoyées. Décidez-en avant de commencer.</p>
+
+<h2>À quoi ressemblent 90 premiers jours raisonnables ?</h2>
+
+<ol>
+<li><strong>Semaines 1 à 3 :</strong> choisir une tâche, nommer un responsable, mesurer la situation de départ et réunir de vrais exemples passés.</li>
+<li><strong>Semaines 4 à 8 :</strong> bâtir une version limitée à une famille de produits ou à un groupe de clients, et l’essayer sur les exemples passés.</li>
+<li><strong>Semaines 9 à 12 :</strong> l’utiliser sur du vrai travail, avec une personne qui approuve chaque résultat, et comparer avec la situation de départ.</li>
+<li><strong>Jour 90 :</strong> élargir, ajuster ou arrêter. Choisir ensuite la prochaine tâche dans le tableau.</li>
+</ol>
+
+<h2>Comment Sorell peut-elle vous aider ?</h2>
+
+<p>Nous nous assoyons avec vos estimateurs, votre équipe de qualité et vos superviseurs, nous trouvons la tâche la plus prometteuse et nous bâtissons une première version autour de l’ERP et des fichiers que vous avez déjà. Nous formons aussi les personnes qui s’en serviront. Si un rapport, une règle ou un chiffrier mieux conçu suffit, nous vous le disons.</p>

@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [Where does AI pay off first in a small or mid-sized manufacturer?](https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/): For manufacturers under 300 employees: why quoting, quality documents, production reports and maintenance logs usually come before predictive maintenance.
 - [What do GDPR, CCPA and PIPEDA require when you use AI on customer data?](https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/): A side by side guide to GDPR, CCPA and PIPEDA for companies using AI on customer data: who is covered, vendor contracts, assessments and automated decisions.
 - [Which workflows can an accounting firm automate with AI?](https://sorellpartners.com/insights/accounting-firm-workflow-automation-ai/): Intake, document collection, extraction, reconciliation prep and reminders: what accounting firms can automate with AI, and what must stay with a professional.
 - [ChatGPT Business or Microsoft 365 Copilot: which should you roll out?](https://sorellpartners.com/insights/chatgpt-business-vs-microsoft-365-copilot/): ChatGPT Business or Microsoft 365 Copilot for a 30 to 300 person company: prices, data terms, admin limits, permissions to fix first and a four-week pilot plan.
@@ -33,6 +34,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Où l’IA rapporte-t-elle d’abord dans une PME manufacturière ?](https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/): Fabricants de moins de 300 employés : pourquoi les soumissions, la qualité, les rapports et les registres d’entretien passent avant l’entretien prédictif.
 - [IA et données clients : qu’exigent le RGPD, le CCPA et la LPRPDE ?](https://sorellpartners.com/fr/insights/rgpd-ccpa-lprpde-ia-donnees-clients/): Le RGPD, le CCPA et la LPRPDE comparés pour les entreprises qui utilisent l’IA sur des données clients : portée, contrats, évaluations et décisions automatisées.
 - [Quels processus un cabinet comptable peut-il automatiser avec l’IA ?](https://sorellpartners.com/fr/insights/automatiser-processus-cabinet-comptable-ia/): Accueil, collecte de documents, extraction, rapprochements et rappels : ce qu’un cabinet comptable peut automatiser avec l’IA et ce qui revient au professionnel.
 - [ChatGPT Business ou Microsoft 365 Copilot : lequel déployer ?](https://sorellpartners.com/fr/insights/chatgpt-business-ou-microsoft-365-copilot/): ChatGPT Business ou Microsoft 365 Copilot pour une entreprise de 30 à 300 employés : prix, données, limites, droits d’accès à corriger et plan de projet pilote.
