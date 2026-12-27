@@ -1,0 +1,57 @@
+{
+  "status": "published",
+  "date_published": "2026-12-27",
+  "date_modified": "2026-12-27",
+  "topic": {"en": "Workflow automation", "fr": "Automatisation des processus"},
+  "keywords": {
+    "en": ["workflow automation cost", "AI automation pricing", "automation project budget", "fixed price vs hourly software", "automation run fee"],
+    "fr": ["coût de l’automatisation", "prix d’un projet d’IA", "budget d’automatisation", "prix fixe ou tarif horaire", "frais d’exploitation"]
+  },
+  "en": {
+    "slug": "how-much-does-workflow-automation-cost",
+    "title": "How much does a workflow automation project cost?",
+    "description": "What drives the build price and the monthly run fee of an automation project, which public prices a CFO can check, and how to set a budget ceiling before quotes.",
+    "tldr": [
+      "Expect two prices: a one-time build fee, mostly labour, and a monthly run fee for licences, hosting, AI usage and support.",
+      "Systems to connect, exceptions and the accuracy you need drive the hours. A narrower first version is the surest way to pay less.",
+      "AI usage is often a small line at mid-sized volumes. Look harder at build hours and support.",
+      "Set your ceiling from the hours the process takes today, minus the run fee, over a payback period you choose."
+    ],
+    "faq": [
+      {"q": "Is there a standard price for a workflow automation project?", "a": "No. The price depends on the number of systems to connect, the number of exceptions, the state of your data and the accuracy required. Two projects with the same name can need very different hours. A vendor who gives a firm price before seeing your process and real examples is guessing."},
+      {"q": "What is a run fee in an automation project?", "a": "It is the monthly cost of keeping the automation working after launch. It normally covers platform licences, hosting, AI and document processing usage, monitoring, support and small changes. Ask for each part separately, with the expected volume, so you can see what grows as your business grows."},
+      {"q": "Is a fixed price better than an hourly rate for automation work?", "a": "A fixed price fits a small, written and testable scope. An hourly rate with a firm ceiling fits work with real unknowns, such as connecting an old system. Many companies combine them: a short paid discovery phase first, then a fixed price for a narrow first version."},
+      {"q": "How can we reduce the cost of an automation project?", "a": "Limit the first version to one team, one document type and one system. Keep a person approving the results instead of paying for unattended accuracy on day one. Gather real examples, write down the exceptions and name one process owner before the vendor starts. Each of these removes hours from the build."},
+      {"q": "How long should payback take on a workflow automation?", "a": "That is your decision, and it should follow the same rule you use for other investments. Divide the build cost by the net yearly saving after the run fee. If the answer is longer than the process is likely to stay the same, reduce the scope or wait."}
+    ]
+  },
+  "fr": {
+    "slug": "combien-coute-automatisation-processus",
+    "title": "Combien coûte un projet d’automatisation des processus ?",
+    "description": "Ce qui détermine le prix de réalisation et les frais mensuels d’une automatisation, les prix publics à vérifier et comment fixer un plafond avant les soumissions.",
+    "tldr": [
+      "Prévoyez deux prix : des frais de réalisation uniques, surtout de la main-d’œuvre, et des frais mensuels pour les licences, l’hébergement, l’IA et le soutien.",
+      "Les systèmes à relier, les exceptions et la précision exigée déterminent les heures. Une première version plus restreinte est la façon la plus sûre de payer moins.",
+      "L’utilisation de l’IA est souvent un petit poste aux volumes d’une entreprise de taille moyenne. Examinez plutôt les heures de réalisation et le soutien.",
+      "Fixez votre plafond à partir des heures que le processus demande aujourd’hui, moins les frais d’exploitation, sur la période de récupération de votre choix."
+    ],
+    "faq": [
+      {"q": "Existe-t-il un prix standard pour un projet d’automatisation ?", "a": "Non. Le prix dépend du nombre de systèmes à relier, du nombre d’exceptions, de l’état de vos données et de la précision exigée. Deux projets du même nom peuvent demander des heures très différentes. Un fournisseur qui donne un prix ferme avant d’avoir vu votre processus et de vrais exemples devine."},
+      {"q": "Que sont les frais d’exploitation d’une automatisation ?", "a": "C’est le coût mensuel pour que l’automatisation continue de fonctionner après son lancement. Il couvre normalement les licences, l’hébergement, l’utilisation de l’IA et le traitement des documents, la surveillance, le soutien et les petites modifications. Demandez chaque élément séparément, avec le volume prévu, pour voir ce qui augmentera avec votre croissance."},
+      {"q": "Un prix fixe vaut-il mieux qu’un tarif horaire pour une automatisation ?", "a": "Un prix fixe convient à une portée petite, écrite et vérifiable. Un tarif horaire avec un plafond ferme convient aux travaux qui comportent de vraies inconnues, comme la connexion d’un vieux système. Beaucoup d’entreprises combinent les deux : une courte phase d’analyse payée, puis un prix fixe pour une première version restreinte."},
+      {"q": "Comment réduire le coût d’un projet d’automatisation ?", "a": "Limitez la première version à une équipe, un type de document et un système. Gardez une personne qui approuve les résultats au lieu de payer dès le départ pour un fonctionnement sans surveillance. Réunissez de vrais exemples, notez les exceptions et nommez un responsable du processus avant le début des travaux. Chacune de ces mesures retire des heures au projet."},
+      {"q": "En combien de temps une automatisation doit-elle être rentable ?", "a": "C’est votre décision, et elle devrait suivre la même règle que vos autres investissements. Divisez le coût de réalisation par le gain annuel net, une fois les frais d’exploitation soustraits. Si la réponse dépasse la période pendant laquelle le processus restera probablement le même, réduisez la portée ou attendez."}
+    ]
+  },
+  "sources": [
+    {"lang": "both", "title": "De-risking Government Technology Guide: Buying custom software development services", "publisher": "18F (archived January 2025)", "url": "https://guides.18f.org/derisking-government-tech/buying-development-services/", "quote": "Based on average hourly labor rates as of June 2024"},
+    {"lang": "both", "title": "De-risking Government Technology Guide: Choosing a software solution", "publisher": "18F (archived January 2025)", "url": "https://guides.18f.org/derisking-government-tech/software-solutions/", "quote": "When you modify a COTS product, it becomes difficult and expensive to maintain."},
+    {"lang": "en", "title": "Computer Software Engineer in Canada: Wages", "publisher": "Job Bank, Government of Canada", "url": "https://www.jobbank.gc.ca/marketreport/wages-occupation/5485/ca", "quote": "Canada 36.06 57.69 96.15 Note"},
+    {"lang": "fr", "title": "Ingénieur en logiciels au Canada : salaires", "publisher": "Guichet-Emplois, gouvernement du Canada", "url": "https://www.guichetemplois.gc.ca/rapportmarche/salaire-profession/5485/ca", "quote": "Canada 36,06 57,69 96,15 Note"},
+    {"lang": "en", "title": "Power Automate pricing", "publisher": "Microsoft", "url": "https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing", "quote": "Power Automate Process $150.00 bot/month, paid yearly"},
+    {"lang": "fr", "title": "Tarification de Power Automate", "publisher": "Microsoft Canada", "url": "https://www.microsoft.com/fr-ca/power-platform/products/power-automate/pricing", "quote": "Power Automate Process 203,50 $ CAD bot/mois, paiement annuel"},
+    {"lang": "both", "title": "Amazon Textract pricing", "publisher": "Amazon Web Services", "url": "https://aws.amazon.com/textract/pricing/", "quote": "for the first one million pages is $0.0015, for a cost of $150"},
+    {"lang": "en", "title": "Claude pricing", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/en/about-claude/pricing", "quote": "The best combination of speed and intelligence $2 / MTok $10 / MTok"},
+    {"lang": "fr", "title": "Tarification de Claude", "publisher": "Anthropic", "url": "https://platform.claude.com/docs/fr/about-claude/pricing", "quote": "The best combination of speed and intelligence 2 $US / MTok 10 $US / MTok"}
+  ]
+}

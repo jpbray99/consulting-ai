@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [How much does a workflow automation project cost?](https://sorellpartners.com/insights/how-much-does-workflow-automation-cost/): What drives the build price and the monthly run fee of an automation project, which public prices a CFO can check, and how to set a budget ceiling before quotes.
 - [Where does AI pay off first in a small or mid-sized manufacturer?](https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/): For manufacturers under 300 employees: why quoting, quality documents, production reports and maintenance logs usually come before predictive maintenance.
 - [What do GDPR, CCPA and PIPEDA require when you use AI on customer data?](https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/): A side by side guide to GDPR, CCPA and PIPEDA for companies using AI on customer data: who is covered, vendor contracts, assessments and automated decisions.
 - [Which workflows can an accounting firm automate with AI?](https://sorellpartners.com/insights/accounting-firm-workflow-automation-ai/): Intake, document collection, extraction, reconciliation prep and reminders: what accounting firms can automate with AI, and what must stay with a professional.
@@ -34,6 +35,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Combien coûte un projet d’automatisation des processus ?](https://sorellpartners.com/fr/insights/combien-coute-automatisation-processus/): Ce qui détermine le prix de réalisation et les frais mensuels d’une automatisation, les prix publics à vérifier et comment fixer un plafond avant les soumissions.
 - [Où l’IA rapporte-t-elle d’abord dans une PME manufacturière ?](https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/): Fabricants de moins de 300 employés : pourquoi les soumissions, la qualité, les rapports et les registres d’entretien passent avant l’entretien prédictif.
 - [IA et données clients : qu’exigent le RGPD, le CCPA et la LPRPDE ?](https://sorellpartners.com/fr/insights/rgpd-ccpa-lprpde-ia-donnees-clients/): Le RGPD, le CCPA et la LPRPDE comparés pour les entreprises qui utilisent l’IA sur des données clients : portée, contrats, évaluations et décisions automatisées.
 - [Quels processus un cabinet comptable peut-il automatiser avec l’IA ?](https://sorellpartners.com/fr/insights/automatiser-processus-cabinet-comptable-ia/): Accueil, collecte de documents, extraction, rapprochements et rappels : ce qu’un cabinet comptable peut automatiser avec l’IA et ce qui revient au professionnel.
@@ -55,6 +57,153 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## How much does a workflow automation project cost?
+
+URL: https://sorellpartners.com/insights/how-much-does-workflow-automation-cost/
+Published: 2026-12-27  Updated: 2026-12-27
+
+Short answer:
+- Expect two prices: a one-time build fee, mostly labour, and a monthly run fee for licences, hosting, AI usage and support.
+- Systems to connect, exceptions and the accuracy you need drive the hours. A narrower first version is the surest way to pay less.
+- AI usage is often a small line at mid-sized volumes. Look harder at build hours and support.
+- Set your ceiling from the hours the process takes today, minus the run fee, over a payback period you choose.
+
+A workflow automation project has two prices: a one-time build fee, driven mostly by labour hours, and a monthly run fee for hosting, licences, AI usage and support. There is no honest standard price, because the hours depend on how many systems you connect, how many exceptions the process has and how accurate the result must be. Set your own ceiling first, from the hours the process consumes today, then ask vendors to quote against it.
+
+This guide is for CFOs and finance leads at companies with 30 to 300 employees who have a quote on the desk, or are about to ask for one. It shows what you are paying for, which public prices you can check yourself, and how to tell a sound quote from a vague one.
+
+### What are you actually paying for?
+
+Most quotes mix five things together. Ask for them separately, because they behave differently over time.
+
+ | | Cost line | When you pay | What drives it
+
+ | Process mapping and design | Once | How well the process is documented, how many people do it differently
+
+ | Build and integration | Once | Number of systems, quality of their connections, number of exceptions
+
+ | Testing and rollout | Once | Accuracy required, number of users, training
+
+ | Licences, hosting and AI usage | Monthly | Users, automated processes, volume of documents
+
+ | Support and changes | Monthly | How often your forms, suppliers and rules change
+
+There is a sixth cost that never appears on the quote: your own team's time. Someone who knows the process has to explain it, supply real examples and check the first results. If nobody has room for that, the project will slip, whatever the price.
+
+### What makes one automation cost far more than another?
+
+Two projects with the same name can differ widely in effort. "Automate our invoices" may mean one mailbox and one accounting system, or six locations, three approval chains and an ERP that nobody has updated in years. These are the factors to look at first:
+
+- Systems to connect. Each one needs access, permissions and testing. A modern system with a documented connection is quick. An old one with no connection can take longer than the rest of the project.
+
+- Exceptions. The standard case is usually the easy part. The work is in the credit note, the missing purchase order and the customer who still sends a photo of a handwritten form.
+
+- Accuracy and review. A draft that a person approves is cheaper to build than a step that must run unattended.
+
+- State of the inputs. Clean digital files cost less to handle than scans, and consistent item codes cost less than free text.
+
+- Security and privacy. Access by role, logs and data location all take work. They belong in the first quote, not in a later change order.
+
+You control several of these. Cutting the first version to one team, one document type and one system is the most reliable way to lower the price.
+
+### How much do the build hours cost?
+
+Labour is the largest line in most builds, so it helps to have a public reference point. Two government sources are useful, as long as you read them for what they are.
+
+- What a contractor's hour is billed at. A guide to buying custom software written by 18F, a former US federal technology team, and archived in January 2025, includes a sample estimate based on average contract rates as of June 2024: $120 an hour for a software developer and $139 for a senior one. Those are government contract averages, not a quote for a company your size.
+
+- What an employee's hour is paid. Canada's Job Bank lists a median wage of $57.69 an hour (Canadian dollars) for computer software engineers. That is salary only. It leaves out benefits, recruiting, management and the weeks with nothing to build.
+
+At that sample developer rate, every 100 developer hours comes to $12,000. That makes hours the number to question. When a vendor quotes a price, ask how many hours sit behind it, who does them and which part of the process uses the most. A vendor who cannot answer has not studied your process yet.
+
+### What does it cost to run each month?
+
+Run costs are easier to check, because the big providers publish their prices. The figures below are in US dollars, read in December 2026. They change, so follow the links before you budget.
+
+- Automation platform. Microsoft lists Power Automate Premium at $15 per user per month and Power Automate Process at $150 per bot per month, both paid yearly.
+
+- Reading documents. Amazon's own example prices basic text detection at $0.0015 a page, or $150 for 100,000 pages, in one US region. Reading forms and tables is billed at separate rates.
+
+- AI model. Models are billed by the token, a unit of text a little shorter than a word. Anthropic lists Claude Sonnet 5.6 at $2 per million tokens read and $10 per million tokens written.
+
+Take a hypothetical company that processes 3,000 documents a month, each three pages long. Text detection on 9,000 pages would cost about $14. If the model reads 4,000 tokens and writes 500 for each document, that adds about $39. Real projects also pay for retries, testing and hosting, but the lesson holds: at mid-sized volumes, AI usage is often a small line. People are the large one, both in the build and in support.
+
+So look closely at any run fee that is justified mainly by "AI costs". Ask for the expected volume, the unit price and what happens when volume doubles.
+
+### Should you accept a fixed price or pay by the hour?
+
+Both can work. The right choice depends on how much is known when you sign.
+
+ | | Pricing model | Fits when | Watch for
+
+ | Fixed price | The scope is small, written down and testable | Vague scope, then a change order for every exception
+
+ | Hourly with a ceiling | There are real unknowns, such as an old system | No ceiling, or invoices without detail
+
+ | Monthly subscription only | You use a standard product as it comes | Who owns the setup and the data when you leave
+
+The same 18F guide prefers hourly contracts for custom software, but only with a not-to-exceed ceiling. It also advises splitting large projects into several small ones with small budgets, so that one failure does not sink the rest. That second point suits a mid-sized company very well. A paid discovery phase of a few weeks, followed by a fixed price for a narrow first version, limits what you can lose at each step.
+
+Be careful with heavy changes to an off-the-shelf product. The guide warns that a modified commercial product becomes difficult and expensive to maintain. If your process needs that much bending, compare it with a small custom tool. Our article on custom internal apps versus SaaS subscriptions covers that choice.
+
+### How do you set a budget ceiling before you ask for quotes?
+
+Work in hours first. It keeps the discussion on facts your own team can verify.
+
+- Count the hours today. People, times hours a week, times working weeks. Measure two normal weeks rather than guessing.
+
+- Estimate what remains. Reviewing and handling exceptions will not disappear. Be conservative.
+
+- Subtract the yearly run fee, converted into hours at your loaded cost per hour (wages plus benefits and overhead).
+
+- Choose a payback period. The net hours saved over that period, times your loaded cost, is the most you should pay for the build.
+
+For example, a hypothetical 120-person distributor has three people who each spend 10 hours a week entering orders, over 48 weeks. That is 1,440 hours a year. If automation removes two thirds, it frees 960 hours. A run fee worth 160 hours leaves 800. If the build costs the equivalent of 1,000 hours, it pays for itself in 15 months. If the quote is worth 2,500 hours, payback takes more than three years, and the scope should shrink or the project should wait.
+
+Count a saving only if you know what the time turns into: less overtime, a position you do not need to fill, faster billing or more orders handled. Our guide to choosing your first AI project helps you compare several candidates the same way.
+
+### What should a good quote include?
+
+- The process covered, the systems connected and, just as important, what is excluded.
+
+- The accuracy target, how it will be tested and on which real examples.
+
+- The build price, with hours or phases, and what triggers a change order.
+
+- The monthly fee, split between licences, usage and support, with response times.
+
+- Who owns the code, the configuration and the data, and in whose accounts they live.
+
+- The hours expected from your own team.
+
+- How you leave: notice period, documentation and handover.
+
+If two quotes are far apart, compare these lines before you compare totals. The lower one has often left out exceptions, testing or support, and you will pay for those later.
+
+### How does Sorell help?
+
+We map the process with the people who do it, then quote a fixed price for a narrow first version and a separate monthly fee to run it. You see both numbers before you commit. If the hours do not justify the build, or a standard product would do the job, we tell you.
+
+FAQ:
+Q: Is there a standard price for a workflow automation project?
+A: No. The price depends on the number of systems to connect, the number of exceptions, the state of your data and the accuracy required. Two projects with the same name can need very different hours. A vendor who gives a firm price before seeing your process and real examples is guessing.
+Q: What is a run fee in an automation project?
+A: It is the monthly cost of keeping the automation working after launch. It normally covers platform licences, hosting, AI and document processing usage, monitoring, support and small changes. Ask for each part separately, with the expected volume, so you can see what grows as your business grows.
+Q: Is a fixed price better than an hourly rate for automation work?
+A: A fixed price fits a small, written and testable scope. An hourly rate with a firm ceiling fits work with real unknowns, such as connecting an old system. Many companies combine them: a short paid discovery phase first, then a fixed price for a narrow first version.
+Q: How can we reduce the cost of an automation project?
+A: Limit the first version to one team, one document type and one system. Keep a person approving the results instead of paying for unattended accuracy on day one. Gather real examples, write down the exceptions and name one process owner before the vendor starts. Each of these removes hours from the build.
+Q: How long should payback take on a workflow automation?
+A: That is your decision, and it should follow the same rule you use for other investments. Divide the build cost by the net yearly saving after the run fee. If the answer is longer than the process is likely to stay the same, reduce the scope or wait.
+
+Sources:
+- De-risking Government Technology Guide: Buying custom software development services: https://guides.18f.org/derisking-government-tech/buying-development-services/
+- De-risking Government Technology Guide: Choosing a software solution: https://guides.18f.org/derisking-government-tech/software-solutions/
+- Computer Software Engineer in Canada: Wages: https://www.jobbank.gc.ca/marketreport/wages-occupation/5485/ca
+- Power Automate pricing: https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing
+- Amazon Textract pricing: https://aws.amazon.com/textract/pricing/
+- Claude pricing: https://platform.claude.com/docs/en/about-claude/pricing
 
 ## Where does AI pay off first in a small or mid-sized manufacturer?
 
