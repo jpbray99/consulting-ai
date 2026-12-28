@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [What should you do when employees use AI on personal accounts?](https://sorellpartners.com/insights/employees-using-ai-on-personal-accounts/): A 30-day plan for shadow AI: find the tools without blame, stop the risky uses, provide an approved business account, and know the notice rules before you monitor.
 - [How much does a workflow automation project cost?](https://sorellpartners.com/insights/how-much-does-workflow-automation-cost/): What drives the build price and the monthly run fee of an automation project, which public prices a CFO can check, and how to set a budget ceiling before quotes.
 - [Where does AI pay off first in a small or mid-sized manufacturer?](https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/): For manufacturers under 300 employees: why quoting, quality documents, production reports and maintenance logs usually come before predictive maintenance.
 - [What do GDPR, CCPA and PIPEDA require when you use AI on customer data?](https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/): A side by side guide to GDPR, CCPA and PIPEDA for companies using AI on customer data: who is covered, vendor contracts, assessments and automated decisions.
@@ -35,6 +36,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Que faire quand vos employés utilisent l’IA avec un compte personnel ?](https://sorellpartners.com/fr/insights/employes-ia-comptes-personnels/): Un plan de 30 jours contre l’IA fantôme : repérer les outils sans blâmer, freiner les usages risqués, offrir un compte d’entreprise et aviser avant de surveiller.
 - [Combien coûte un projet d’automatisation des processus ?](https://sorellpartners.com/fr/insights/combien-coute-automatisation-processus/): Ce qui détermine le prix de réalisation et les frais mensuels d’une automatisation, les prix publics à vérifier et comment fixer un plafond avant les soumissions.
 - [Où l’IA rapporte-t-elle d’abord dans une PME manufacturière ?](https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/): Fabricants de moins de 300 employés : pourquoi les soumissions, la qualité, les rapports et les registres d’entretien passent avant l’entretien prédictif.
 - [IA et données clients : qu’exigent le RGPD, le CCPA et la LPRPDE ?](https://sorellpartners.com/fr/insights/rgpd-ccpa-lprpde-ia-donnees-clients/): Le RGPD, le CCPA et la LPRPDE comparés pour les entreprises qui utilisent l’IA sur des données clients : portée, contrats, évaluations et décisions automatisées.

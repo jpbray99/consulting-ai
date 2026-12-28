@@ -1,0 +1,179 @@
+{
+  "status": "published",
+  "date_published": "2026-12-28",
+  "date_modified": "2026-12-28",
+  "topic": {
+    "en": "Shadow AI",
+    "fr": "IA fantôme"
+  },
+  "keywords": {
+    "en": [
+      "shadow AI",
+      "personal AI accounts at work",
+      "approved AI tools",
+      "AI inventory",
+      "employee monitoring notice"
+    ],
+    "fr": [
+      "IA fantôme",
+      "comptes d’IA personnels au travail",
+      "outils d’IA approuvés",
+      "inventaire de l’IA",
+      "surveillance des employés"
+    ]
+  },
+  "en": {
+    "slug": "employees-using-ai-on-personal-accounts",
+    "title": "What should you do when employees use AI on personal accounts?",
+    "description": "A 30-day plan for shadow AI: find the tools without blame, stop the risky uses, provide an approved business account, and know the notice rules before you monitor.",
+    "tldr": [
+      "Assume it is already happening. Ask which tools and tasks are involved, and promise that honest answers will not be punished.",
+      "Set one temporary rule the same day: no customer, patient, employee or confidential data in personal accounts.",
+      "The main difference with a business account is control: company terms, no training on your content by default, and access you can remove.",
+      "Provide an approved tool that is at least as good before you block anything, then train people on their own tasks.",
+      "Several US states require written notice before you monitor internet use. Canadian guidance calls for the least intrusive measure."
+    ],
+    "faq": [
+      {
+        "q": "What is shadow AI?",
+        "a": "Shadow AI is the use of AI tools for work outside the systems a company has approved, for example a personal chatbot account, a browser extension or a note-taking bot that an employee signed up for alone. It is a form of shadow IT. The company does not know what data goes in, under which terms or who can see it."
+      },
+      {
+        "q": "Should we ban ChatGPT and other AI tools at work?",
+        "a": "A ban alone rarely solves the problem, because people can move to their phones and stop talking about it. Restrict sensitive data immediately, provide an approved business tool, and then block the tools whose terms you cannot accept. A ban makes more sense for specific data or teams than for the whole company."
+      },
+      {
+        "q": "Is a paid personal plan safe enough for company data?",
+        "a": "No. Paying for an individual plan does not make it a business account. OpenAI, for example, says it may use content from its individual plans, including Plus and Pro, to train its models unless the user opts out. The employee, not the company, also controls the settings, the history and the access."
+      },
+      {
+        "q": "What if an employee has already pasted customer data into a personal AI account?",
+        "a": "Stay calm and act the same day. Have the employee turn off model training, delete the conversations and write down what was shared, when and in which tool. Then ask your privacy lead or lawyer whether privacy law or a customer contract requires you to report it. Do not punish honest disclosure, or the next case will stay hidden."
+      },
+      {
+        "q": "Can an employer monitor which AI tools employees use?",
+        "a": "Often yes, with notice. New York, Connecticut and Delaware have laws that require employers to notify employees about electronic monitoring. In Canada, the privacy commissioner recommends specific purposes and the least privacy invasive measure. Look at which tools are used rather than reading conversations, and check the rules for each location."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "employes-ia-comptes-personnels",
+    "title": "Que faire quand vos employés utilisent l’IA avec un compte personnel ?",
+    "description": "Un plan de 30 jours contre l’IA fantôme : repérer les outils sans blâmer, freiner les usages risqués, offrir un compte d’entreprise et aviser avant de surveiller.",
+    "tldr": [
+      "Tenez pour acquis que cela se passe déjà. Demandez quels outils et quelles tâches sont en cause, et promettez que les réponses honnêtes ne seront pas punies.",
+      "Fixez une règle temporaire le jour même : aucune donnée confidentielle ou concernant un client, un patient ou un employé dans un compte personnel.",
+      "La grande différence avec un compte d’entreprise est le contrôle : des conditions acceptées par l’entreprise, aucun entraînement sur votre contenu par défaut et un accès que vous pouvez retirer.",
+      "Offrez un outil approuvé au moins aussi bon avant de bloquer quoi que ce soit, puis formez les gens sur leurs propres tâches.",
+      "Au Canada, on recommande la mesure de surveillance la moins intrusive. Plusieurs États américains exigent un avis écrit avant de surveiller l’utilisation d’Internet."
+    ],
+    "faq": [
+      {
+        "q": "Qu’est-ce que l’IA fantôme ?",
+        "a": "L’IA fantôme (« shadow AI ») est l’utilisation d’outils d’IA au travail en dehors des systèmes approuvés par l’entreprise, par exemple un compte personnel de robot conversationnel, une extension de navigateur ou un robot de prise de notes auquel un employé s’est inscrit seul. L’entreprise ne sait pas quelles données y entrent, à quelles conditions, ni qui peut les voir."
+      },
+      {
+        "q": "Faut-il interdire ChatGPT et les autres outils d’IA au travail ?",
+        "a": "Une interdiction seule règle rarement le problème, car les gens peuvent passer à leur téléphone et cesser d’en parler. Restreignez tout de suite les données sensibles, offrez un outil d’entreprise approuvé, puis bloquez les outils dont les conditions sont inacceptables. L’interdiction convient mieux à certaines données ou équipes qu’à toute l’entreprise."
+      },
+      {
+        "q": "Un forfait personnel payant est-il assez sûr pour les données de l’entreprise ?",
+        "a": "Non. Payer un forfait individuel n’en fait pas un compte d’entreprise. OpenAI, par exemple, indique qu’elle peut utiliser le contenu de ses forfaits individuels, y compris Plus et Pro, pour entraîner ses modèles, sauf si l’utilisateur s’y oppose. De plus, c’est l’employé, et non l’entreprise, qui contrôle les réglages, l’historique et l’accès."
+      },
+      {
+        "q": "Que faire si un employé a déjà collé des données de clients dans un compte d’IA personnel ?",
+        "a": "Restez calme et agissez le jour même. Demandez à l’employé de désactiver l’entraînement du modèle, de supprimer les conversations et de noter ce qui a été communiqué, quand et dans quel outil. Demandez ensuite à votre responsable de la vie privée ou à votre avocat si la loi ou un contrat vous oblige à le déclarer. Ne punissez pas la franchise, sinon le prochain cas restera caché."
+      },
+      {
+        "q": "Un employeur peut-il surveiller les outils d’IA que ses employés utilisent ?",
+        "a": "Souvent oui, à condition de les aviser. Au Canada, le Commissariat à la protection de la vie privée recommande des fins précises et la mesure la moins intrusive. Les États de New York, du Connecticut et du Delaware ont des lois qui obligent l’employeur à aviser ses employés de la surveillance électronique. Regardez quels outils sont utilisés plutôt que de lire les conversations, et vérifiez les règles de chaque endroit."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "both",
+      "title": "The hidden risks of shadow AI",
+      "publisher": "National Cyber Security Centre (UK)",
+      "url": "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai",
+      "quote": "the goal should be to reduce risk rather than assume it can be eliminated"
+    },
+    {
+      "lang": "both",
+      "title": "Shadow IT guidance",
+      "publisher": "National Cyber Security Centre (UK)",
+      "url": "https://www.ncsc.gov.uk/guidance/shadow-it",
+      "quote": "you should always take a positive and no-blame approach to people who have been forced into adopting shadow IT"
+    },
+    {
+      "lang": "both",
+      "title": "Cloud and Threat Report: 2026",
+      "publisher": "Netskope Threat Labs",
+      "url": "https://www.netskope.com/resources/cloud-and-threat-reports/cloud-and-threat-report-2026",
+      "quote": "the percentage of AI users who use personal AI apps fell from 78% to 47%"
+    },
+    {
+      "lang": "both",
+      "title": "How your data is used to improve model performance",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+      "quote": "we may use your content to train our models"
+    },
+    {
+      "lang": "both",
+      "title": "Gemini Apps Privacy Hub",
+      "publisher": "Google",
+      "url": "https://support.google.com/gemini/answer/13594961",
+      "quote": "enter confidential information that you wouldn’t want a reviewer to see or Google to use to improve our services"
+    },
+    {
+      "lang": "both",
+      "title": "Discover and manage Shadow IT",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-shadow-it",
+      "quote": "non-sanctioned apps are being used for legitimate work-related purposes that weren't addressed by a sanctioned app"
+    },
+    {
+      "lang": "both",
+      "title": "New York Civil Rights Law, section 52-c*2",
+      "publisher": "New York Public Law",
+      "url": "https://newyork.public.law/laws/n.y._civil_rights_law_section_52-c%2A2",
+      "quote": "shall give prior written notice upon hiring to all employees who are subject to electronic monitoring"
+    },
+    {
+      "lang": "both",
+      "title": "Connecticut General Statutes, chapter 557, section 31-48d",
+      "publisher": "Connecticut General Assembly",
+      "url": "https://www.cga.ct.gov/current/pub/chap_557.htm",
+      "quote": "shall give prior written notice to all employees who may be affected, informing them of the types of monitoring which may occur"
+    },
+    {
+      "lang": "both",
+      "title": "Delaware Code, title 19, section 705",
+      "publisher": "State of Delaware",
+      "url": "https://delcode.delaware.gov/title19/c007/sc01/index.html",
+      "quote": "Has first given a 1-time notice to the employee of such monitoring or intercepting activity or policies"
+    },
+    {
+      "lang": "en",
+      "title": "Privacy in the Workplace",
+      "publisher": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/employers-and-employees/02_05_d_17/",
+      "quote": "ensuring that the least privacy invasive measure in the circumstances is used"
+    },
+    {
+      "lang": "fr",
+      "title": "La protection des renseignements personnels au travail",
+      "publisher": "Commissariat à la protection de la vie privée du Canada",
+      "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/employeurs-et-employes/02_05_d_17/",
+      "quote": "en veillant à ce que la mesure qui empiète le moins sur la vie privée soit utilisée"
+    },
+    {
+      "lang": "fr",
+      "title": "L’intelligence artificielle générative (ITSAP.00.041)",
+      "publisher": "Centre canadien pour la cybersécurité",
+      "url": "https://www.cyber.gc.ca/fr/orientation/lintelligence-artificielle-generative-itsap00041",
+      "quote": "peuvent fournir sans le savoir des données organisationnelles sensibles"
+    }
+  ]
+}

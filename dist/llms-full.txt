@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [What should you do when employees use AI on personal accounts?](https://sorellpartners.com/insights/employees-using-ai-on-personal-accounts/): A 30-day plan for shadow AI: find the tools without blame, stop the risky uses, provide an approved business account, and know the notice rules before you monitor.
 - [How much does a workflow automation project cost?](https://sorellpartners.com/insights/how-much-does-workflow-automation-cost/): What drives the build price and the monthly run fee of an automation project, which public prices a CFO can check, and how to set a budget ceiling before quotes.
 - [Where does AI pay off first in a small or mid-sized manufacturer?](https://sorellpartners.com/insights/where-ai-pays-off-first-manufacturing/): For manufacturers under 300 employees: why quoting, quality documents, production reports and maintenance logs usually come before predictive maintenance.
 - [What do GDPR, CCPA and PIPEDA require when you use AI on customer data?](https://sorellpartners.com/insights/gdpr-ccpa-pipeda-ai-customer-data/): A side by side guide to GDPR, CCPA and PIPEDA for companies using AI on customer data: who is covered, vendor contracts, assessments and automated decisions.
@@ -35,6 +36,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Que faire quand vos employés utilisent l’IA avec un compte personnel ?](https://sorellpartners.com/fr/insights/employes-ia-comptes-personnels/): Un plan de 30 jours contre l’IA fantôme : repérer les outils sans blâmer, freiner les usages risqués, offrir un compte d’entreprise et aviser avant de surveiller.
 - [Combien coûte un projet d’automatisation des processus ?](https://sorellpartners.com/fr/insights/combien-coute-automatisation-processus/): Ce qui détermine le prix de réalisation et les frais mensuels d’une automatisation, les prix publics à vérifier et comment fixer un plafond avant les soumissions.
 - [Où l’IA rapporte-t-elle d’abord dans une PME manufacturière ?](https://sorellpartners.com/fr/insights/ia-secteur-manufacturier-par-ou-commencer/): Fabricants de moins de 300 employés : pourquoi les soumissions, la qualité, les rapports et les registres d’entretien passent avant l’entretien prédictif.
 - [IA et données clients : qu’exigent le RGPD, le CCPA et la LPRPDE ?](https://sorellpartners.com/fr/insights/rgpd-ccpa-lprpde-ia-donnees-clients/): Le RGPD, le CCPA et la LPRPDE comparés pour les entreprises qui utilisent l’IA sur des données clients : portée, contrats, évaluations et décisions automatisées.
@@ -57,6 +59,168 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## What should you do when employees use AI on personal accounts?
+
+URL: https://sorellpartners.com/insights/employees-using-ai-on-personal-accounts/
+Published: 2026-12-28  Updated: 2026-12-28
+
+Short answer:
+- Assume it is already happening. Ask which tools and tasks are involved, and promise that honest answers will not be punished.
+- Set one temporary rule the same day: no customer, patient, employee or confidential data in personal accounts.
+- The main difference with a business account is control: company terms, no training on your content by default, and access you can remove.
+- Provide an approved tool that is at least as good before you block anything, then train people on their own tasks.
+- Several US states require written notice before you monitor internet use. Canadian guidance calls for the least intrusive measure.
+
+Do not start with a ban. Find out which AI tools people use and for what, without blame. Stop the riskiest uses right away, such as customer files pasted into personal accounts. Then give staff an approved business tool that does the same job, a short set of data rules and training on their own work. Block personal accounts only once the approved option works, and tell employees in writing before you monitor anything.
+
+This guide is for operations and IT leads at companies with 30 to 300 employees, in the US or Canada, who have just realized that half the office has a favourite chatbot and nobody approved any of them.
+
+### How common is AI use on personal accounts?
+
+Common enough that you should assume it is happening in your company. It has a name, shadow AI: AI used for work outside the systems the company has approved.
+
+- Security vendor Netskope reports, from its own customers' traffic, that 47% of generative AI users at work use personal AI apps, down from 78% a year earlier.
+
+- The UK's National Cyber Security Centre (NCSC) cites a study in which 71% of employees said they had used AI tools their employer had not approved.
+
+The two figures measure different things, and neither describes your company. The drop in the first one is the useful part. Over the same period, the share of people using accounts managed by their employer went up. When companies provide a proper tool, many people move to it.
+
+### What is the real risk of a personal account?
+
+The model behind a personal account may be the same one you would buy for the business. What changes is the contract, the settings and who controls the account.
+
+ | | Question | Personal account | Business account
+
+ | Who accepted the terms? | The employee, as a consumer | Your company
+
+ | Can content train the model? | Often yes, unless the person opts out | Usually not by default; confirm in the terms
+
+ | Who can remove access? | Only the employee | Your administrator
+
+ | What happens when the person leaves? | The history leaves too | You close the seat
+
+ | Can you investigate an incident? | Only if the employee cooperates | Yes, within what the plan logs
+
+The vendors say this themselves. OpenAI states that for its individual plans, it may use your content to train its models unless you opt out, while content from ChatGPT Business and Enterprise is not used by default. Google tells users of its consumer Gemini apps that human reviewers read some of the data, and asks them not to enter confidential information they would not want a reviewer to see.
+
+There is also a quieter risk. Work built in a personal account is invisible. If your best estimator has spent a year refining prompts for quotes, that know-how sits in an account the company cannot see, check or keep.
+
+### Why do employees do it?
+
+Rarely out of bad intent. The NCSC says shadow IT is normally due to employees struggling to use sanctioned tools or processes to get a task done, and it lists AI for rewriting documents and summarizing meetings among its examples.
+
+So every personal account is a piece of free research. It shows you a task that is slow, repetitive or badly served by the software you already pay for. Treat the list you are about to collect as a map of where AI could help, as well as a list of risks.
+
+### What should you do in the first week?
+
+- Send a calm message. Say that you know people use AI, that you want to make it safe and official, and that nobody will be punished for answering honestly. The NCSC recommends a positive and no-blame approach, because staff who see a colleague blamed will hide their own habits.
+
+- Set one temporary rule. Until an approved tool is in place, nothing about an identifiable customer, patient or employee, no passwords, no contracts and no unpublished financials goes into a personal account. Public information and generic drafting can continue.
+
+- Ask five questions. Which tools? For which tasks? What kind of information goes in? Is the account personal or paid by the company? What would you lose if it stopped tomorrow?
+
+- Look for the urgent cases. If sensitive data has already gone in, have the employee turn off training, delete the conversations and write down what was shared. Then ask your privacy lead or lawyer whether it needs to be handled as an incident.
+
+Deleting a chat may not erase everything. Google, for example, says Gemini chats already seen by human reviewers are kept for up to three years, even after the user deletes their history. That is one more reason to act early.
+
+### How do you find the tools nobody mentions?
+
+A survey gets you most of the way when people trust it. Complete it with sources you already have:
+
+- Expense reports and card statements. Look for small monthly charges from AI vendors.
+
+- Sign-in records. Your Microsoft or Google administrator can list the outside apps that staff have connected to their work account.
+
+- Browser extensions. Many AI writing and note-taking tools live there and can read the page on screen.
+
+- Meeting guests. Note-taking bots appear in the participant list.
+
+- Network discovery tools. Some security suites already include them. Microsoft's guide to its own tool notes that unapproved apps are often used for legitimate work-related purposes that weren't addressed by a sanctioned app.
+
+Record the results in one simple table: tool, team, task, type of data, decision. Four decisions are enough: approve, replace, restrict or stop.
+
+### Can you monitor employees to find shadow AI?
+
+Often yes, but tell them first. The rules depend on where your people work:
+
+- New York requires employers that monitor email or internet use to give prior written notice upon hiring, to have it acknowledged and to post it (Civil Rights Law, section 52-c).
+
+- Connecticut requires prior written notice to all employees who may be affected, with limited exceptions (section 31-48d).
+
+- Delaware requires a daily electronic notice or a one-time notice the employee acknowledges (Title 19, section 705).
+
+- Canada's privacy commissioner says monitoring should be limited to specific purposes and use the least privacy invasive measure in the circumstances. PIPEDA covers employees of federally regulated businesses. Several provinces have rules of their own.
+
+Keep it proportionate. Knowing that a tool is used by six people in accounting is usually enough. Reading their conversations is a different matter, and it should have a specific reason. This is practical guidance, not legal advice, so check the rules for each place where you have staff.
+
+### What should replace the personal accounts?
+
+An approved tool that is at least as good as what people use now. If it is slower or weaker, they will go back. Look for five things:
+
+- business terms that say your content does not train the vendor's models by default;
+
+- sign-in through your company accounts, so that access ends when employment does;
+
+- an administrator view of users, connected apps and settings;
+
+- clear retention and deletion rules;
+
+- a good fit with the tasks on your list, tested by the people who do them.
+
+For most offices, one general assistant covers the bulk of the list. Our comparison of ChatGPT Business and Microsoft 365 Copilot covers the two options that come up most. A few tasks will need something else, such as a proper automation or a small internal app, because copying the same data into a chat window forty times a day is a process problem.
+
+Plan the move as well. Give people a week or two to copy useful prompts and documents into the approved tool, then have them delete the work content from their personal accounts and confirm it.
+
+### Should you block personal AI accounts?
+
+Eventually, for some of them. Order matters. If you block first, people can switch to their phones, where you see nothing at all. Once the approved tool is in place, blocking makes sense for tools with unacceptable terms and for teams that handle health, payroll or customer financial data.
+
+The NCSC does not expect shadow AI to vanish: it says the goal should be to reduce risk rather than assume it can be eliminated. In practice, that means a simple way to request a new tool, with an answer within a few days. A request that waits three months is an invitation to use a personal account.
+
+### What does a 30-day plan look like?
+
+ | | When | What you do | Who leads
+
+ | Week 1 | Message to staff, temporary data rule, five-question survey | COO
+
+ | Week 2 | Check expenses, sign-ins and extensions; build the table; handle urgent cases | IT, with privacy lead
+
+ | Week 3 | Choose the approved tool, set it up, write the one-page rules | IT and COO
+
+ | Week 4 | Train each team on its own tasks, move the work over, close the old accounts | Team leads
+
+For example, a hypothetical 90-person distributor might find four tools in use: a chatbot in sales, a note-taker in management meetings, a translation site in purchasing and an image tool in marketing. It could replace the first and third with one business assistant, restrict the note-taker to internal meetings and approve the image tool, as long as no customer data goes in. That is four decisions, made in one meeting.
+
+Training is the step most likely to be skipped, and it is what makes the change last. See what works in our article on AI training for non-technical employees. Then repeat the survey every six months. New tools will appear, and the second survey will show you whether people trust the process.
+
+### How does Sorell help?
+
+We run the inventory with your teams, help you choose and set up the approved tool, and train people on their own work. When the list reveals a task that deserves a real automation or a small internal app, we build it. We hold a SOC 2 Type II report, and we will tell you when a standard tool is all you need.
+
+FAQ:
+Q: What is shadow AI?
+A: Shadow AI is the use of AI tools for work outside the systems a company has approved, for example a personal chatbot account, a browser extension or a note-taking bot that an employee signed up for alone. It is a form of shadow IT. The company does not know what data goes in, under which terms or who can see it.
+Q: Should we ban ChatGPT and other AI tools at work?
+A: A ban alone rarely solves the problem, because people can move to their phones and stop talking about it. Restrict sensitive data immediately, provide an approved business tool, and then block the tools whose terms you cannot accept. A ban makes more sense for specific data or teams than for the whole company.
+Q: Is a paid personal plan safe enough for company data?
+A: No. Paying for an individual plan does not make it a business account. OpenAI, for example, says it may use content from its individual plans, including Plus and Pro, to train its models unless the user opts out. The employee, not the company, also controls the settings, the history and the access.
+Q: What if an employee has already pasted customer data into a personal AI account?
+A: Stay calm and act the same day. Have the employee turn off model training, delete the conversations and write down what was shared, when and in which tool. Then ask your privacy lead or lawyer whether privacy law or a customer contract requires you to report it. Do not punish honest disclosure, or the next case will stay hidden.
+Q: Can an employer monitor which AI tools employees use?
+A: Often yes, with notice. New York, Connecticut and Delaware have laws that require employers to notify employees about electronic monitoring. In Canada, the privacy commissioner recommends specific purposes and the least privacy invasive measure. Look at which tools are used rather than reading conversations, and check the rules for each location.
+
+Sources:
+- The hidden risks of shadow AI: https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai
+- Shadow IT guidance: https://www.ncsc.gov.uk/guidance/shadow-it
+- Cloud and Threat Report: 2026: https://www.netskope.com/resources/cloud-and-threat-reports/cloud-and-threat-report-2026
+- How your data is used to improve model performance: https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance
+- Gemini Apps Privacy Hub: https://support.google.com/gemini/answer/13594961
+- Discover and manage Shadow IT: https://learn.microsoft.com/en-us/defender-cloud-apps/tutorial-shadow-it
+- New York Civil Rights Law, section 52-c*2: https://newyork.public.law/laws/n.y._civil_rights_law_section_52-c%2A2
+- Connecticut General Statutes, chapter 557, section 31-48d: https://www.cga.ct.gov/current/pub/chap_557.htm
+- Delaware Code, title 19, section 705: https://delcode.delaware.gov/title19/c007/sc01/index.html
+- Privacy in the Workplace: https://www.priv.gc.ca/en/privacy-topics/employers-and-employees/02_05_d_17/
 
 ## How much does a workflow automation project cost?
 
