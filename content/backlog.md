@@ -31,7 +31,7 @@ Format: `- [ ] <article-id> | <buyer question> | <reader> | <angle / must cover>
 - [x] 2026-12-26 manufacturing-ai-use-cases | Where does AI pay off first in a manufacturing company with under 300 employees? | plant manager, COO | quoting, quality docs, maintenance logs, production reporting; no invented ROI
 - [x] 2026-12-27 how-much-does-ai-automation-cost | How much does a workflow automation project cost for a mid-sized company? | CFO | cost drivers, fixed price build plus run fee; no invented market numbers
 - [x] 2026-12-28 shadow-ai-personal-accounts | What should you do when employees already use AI on personal accounts? | COO, IT | inventory, approved alternative, policy, training (US + Canada framing)
-- [ ] ai-use-policy-template | What should a one-page AI use policy for employees include? | COO, HR | data classes, approved tools, review rule, incident reporting
+- [~] ai-use-policy-template | What should a one-page AI use policy for employees include? | COO, HR | data classes, approved tools, review rule, incident reporting
 - [ ] construction-ai-use-cases | Which back-office tasks can a construction company automate with AI? | owner, controller | submittals, change orders, timesheets, subcontractor documents
 - [ ] measure-roi-of-ai-automation | How do you measure the ROI of an AI automation before you build it? | CFO | baseline hours, errors, cycle time, payback with a labelled hypothetical
 - [ ] logistics-document-automation | How can a logistics company automate bills of lading, customs and proof-of-delivery paperwork? | COO | capture, matching, exceptions, customer updates

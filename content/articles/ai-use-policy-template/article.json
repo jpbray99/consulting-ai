@@ -1,0 +1,165 @@
+{
+  "status": "published",
+  "date_published": "2026-12-29",
+  "date_modified": "2026-12-29",
+  "topic": {
+    "en": "AI policy",
+    "fr": "Politique d’IA"
+  },
+  "keywords": {
+    "en": [
+      "AI use policy",
+      "AI policy template",
+      "acceptable use of AI at work",
+      "AI data classification",
+      "AI incident reporting"
+    ],
+    "fr": [
+      "politique d’utilisation de l’IA",
+      "modèle de politique d’IA",
+      "utilisation acceptable de l’IA au travail",
+      "classification des données",
+      "signalement d’incidents"
+    ]
+  },
+  "en": {
+    "slug": "one-page-ai-use-policy-template",
+    "title": "What should a one-page AI use policy for employees include?",
+    "description": "A copy-ready one-page AI use policy for employees: approved tools, green, yellow and red data, a review rule that names a person, and same-day incident reporting.",
+    "tldr": [
+      "Cover seven things: scope, approved tools, data rules, off-limits uses, review, incidents and a named owner.",
+      "Sort information into green, yellow and red using your own documents as examples, and tie each class to specific tools.",
+      "Make the review rule name a person and a moment. Whatever your company sends is your company's statement.",
+      "Ask for same-day reporting and promise that honest mistakes will not be held against people, or you will not hear about them.",
+      "Have the approved tools ready on the day the policy starts, and review the page every six months."
+    ],
+    "faq": [
+      {
+        "q": "Does a small company need an AI use policy?",
+        "a": "Yes, as soon as one person uses AI for work. A short page is enough: it tells staff which tools are approved, what information must stay out of them, who checks results and whom to call after a mistake. Customers, insurers and auditors may also ask to see it, so having a dated version helps."
+      },
+      {
+        "q": "What information should employees never put into an AI tool?",
+        "a": "Keep health and payroll records, government ID numbers, bank details, passwords and files under strict confidentiality agreements out of AI tools, unless a specific use was approved in writing. Internal documents and customer correspondence can go only into approved business tools whose terms your company has reviewed."
+      },
+      {
+        "q": "Should employees disclose when they used AI?",
+        "a": "Inside the company, yes, when AI did a substantial part of the work, so that the reviewer knows what to check. Outside the company, it depends on the contract, the profession and the local law. Always tell people before an AI tool records or transcribes a meeting they are in."
+      },
+      {
+        "q": "Who should own the AI use policy?",
+        "a": "One named person, often the COO, the head of IT or the HR lead, with help from whoever handles privacy. That person keeps the list of approved tools, answers questions, receives incident reports and updates the page. A committee can advise, but employees need a single name to contact."
+      },
+      {
+        "q": "How often should an AI use policy be updated?",
+        "a": "Review it every six months, and sooner when you approve a new tool, a vendor changes its terms or an incident shows that a rule was unclear. Keep a version number and an effective date on the page, and tell staff what changed in two or three sentences."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "modele-politique-utilisation-ia-employes",
+    "title": "Que doit contenir une politique d’utilisation de l’IA d’une page ?",
+    "description": "Un modèle d’une page à copier : outils approuvés, données vertes, jaunes et rouges, règle de vérification qui nomme une personne et signalement le jour même.",
+    "tldr": [
+      "Couvrez sept éléments : la portée, les outils approuvés, les données, les usages interdits, la vérification, les incidents et un responsable nommé.",
+      "Classez l’information en vert, jaune et rouge à l’aide de vos propres documents, et associez chaque catégorie à des outils précis.",
+      "La règle de vérification doit nommer une personne et un moment. Ce que votre entreprise envoie engage votre entreprise.",
+      "Demandez un signalement le jour même et promettez que les erreurs de bonne foi ne seront pas reprochées, sinon vous n’en entendrez pas parler.",
+      "Ayez les outils approuvés prêts le jour de l’entrée en vigueur, et révisez la page tous les six mois."
+    ],
+    "faq": [
+      {
+        "q": "Une petite entreprise a-t-elle besoin d’une politique d’IA ?",
+        "a": "Oui, dès qu’une personne utilise l’IA au travail. Une courte page suffit : elle dit quels outils sont approuvés, quelles données n’y entrent pas, qui vérifie les résultats et qui appeler après une erreur. Des clients, des assureurs ou des auditeurs peuvent aussi la demander, d’où l’intérêt d’avoir une version datée."
+      },
+      {
+        "q": "Quelles données les employés ne doivent-ils jamais entrer dans un outil d’IA ?",
+        "a": "Les dossiers de santé et de paie, les numéros d’identité gouvernementaux, les coordonnées bancaires, les mots de passe et les dossiers visés par une entente de confidentialité stricte, sauf si un usage précis a été approuvé par écrit. Les documents internes et la correspondance avec les clients vont seulement dans des outils d’entreprise approuvés, dont les conditions ont été examinées."
+      },
+      {
+        "q": "Les employés doivent-ils dire qu’ils ont utilisé l’IA ?",
+        "a": "À l’interne, oui, quand l’IA a fait une part importante du travail, pour que la personne qui vérifie sache quoi regarder. À l’externe, cela dépend du contrat, de la profession et de la loi applicable. Avisez toujours les gens avant qu’un outil d’IA enregistre ou transcrive une réunion à laquelle ils participent."
+      },
+      {
+        "q": "Qui devrait être responsable de la politique d’IA ?",
+        "a": "Une seule personne, nommée dans le document : souvent la direction des opérations, des TI ou des RH, avec l’aide du responsable de la protection des renseignements personnels. Elle tient la liste des outils approuvés, répond aux questions, reçoit les signalements et met la page à jour. Un comité peut conseiller, mais les employés ont besoin d’un nom."
+      },
+      {
+        "q": "À quelle fréquence faut-il mettre à jour la politique d’IA ?",
+        "a": "Révisez-la tous les six mois, et plus tôt si vous approuvez un nouvel outil, si un fournisseur modifie ses conditions ou si un incident révèle une règle ambiguë. Inscrivez un numéro de version et une date d’entrée en vigueur, et expliquez les changements au personnel en deux ou trois phrases."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "en",
+      "title": "Generative artificial intelligence (AI) (ITSAP.00.041)",
+      "publisher": "Canadian Centre for Cyber Security",
+      "url": "https://www.cyber.gc.ca/en/guidance/generative-artificial-intelligence-ai-itsap00041",
+      "quote": "policies on how AI should be used and the content that is allowed to be generated"
+    },
+    {
+      "lang": "fr",
+      "title": "L’intelligence artificielle générative (ITSAP.00.041)",
+      "publisher": "Centre canadien pour la cybersécurité",
+      "url": "https://www.cyber.gc.ca/fr/orientation/lintelligence-artificielle-generative-itsap00041",
+      "quote": "Passez en revue le contenu généré et prenez le temps de vérifier les faits"
+    },
+    {
+      "lang": "both",
+      "title": "How your data is used to improve model performance",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+      "quote": "we may use your content to train our models"
+    },
+    {
+      "lang": "both",
+      "title": "Air Canada found liable for chatbot’s bad advice on plane tickets",
+      "publisher": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/air-canada-chatbot-lawsuit-1.7116416",
+      "quote": "It makes no difference whether the information comes from a static page or a chatbot"
+    },
+    {
+      "lang": "en",
+      "title": "What you need to know about mandatory reporting of breaches of security safeguards",
+      "publisher": "Office of the Privacy Commissioner of Canada",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/business-privacy/breaches-and-safeguards/privacy-breaches-at-your-business/gd_pb_201810/",
+      "quote": "keep records of all breaches, regardless of whether they present a real risk of significant harm"
+    },
+    {
+      "lang": "fr",
+      "title": "Ce que vous devez savoir sur la déclaration obligatoire des atteintes aux mesures de sécurité",
+      "publisher": "Commissariat à la protection de la vie privée du Canada",
+      "url": "https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/protection-des-renseignements-personnels-pour-les-entreprises/atteintes-a-la-vie-privee-dans-votre-entreprise/gd_pb_201810/",
+      "quote": "conservent un registre de toutes les atteintes, qu’il y ait un risque réel de préjudice grave ou non"
+    },
+    {
+      "lang": "both",
+      "title": "Article 33 GDPR, notification of a personal data breach",
+      "publisher": "gdpr-info.eu",
+      "url": "https://gdpr-info.eu/art-33-gdpr/",
+      "quote": "not later than 72 hours after having become aware of it"
+    },
+    {
+      "lang": "both",
+      "title": "AI RMF Playbook: Govern",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+      "quote": "can utilize incident response plans for addressing system failures, abuse or misuse"
+    },
+    {
+      "lang": "both",
+      "title": "Your right to discuss wages",
+      "publisher": "National Labor Relations Board",
+      "url": "https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/your-rights-to-discuss-wages",
+      "quote": "Policies that specifically prohibit the discussion of wages are unlawful"
+    },
+    {
+      "lang": "both",
+      "title": "Automated Employment Decision Tools",
+      "publisher": "NYC Department of Consumer and Worker Protection",
+      "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+      "quote": "the Notice must be provided 10 business days prior to use of an AEDT"
+    }
+  ]
+}
