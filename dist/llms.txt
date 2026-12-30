@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [Which back-office tasks can a construction company automate with AI?](https://sorellpartners.com/insights/construction-back-office-tasks-automate-ai/): Submittals, change orders, timesheets and subcontractor documents: what AI can do for a contractor's office, what a person must keep, and where to start.
 - [What should a one-page AI use policy for employees include?](https://sorellpartners.com/insights/one-page-ai-use-policy-template/): A copy-ready one-page AI use policy for employees: approved tools, green, yellow and red data, a review rule that names a person, and same-day incident reporting.
 - [What should you do when employees use AI on personal accounts?](https://sorellpartners.com/insights/employees-using-ai-on-personal-accounts/): A 30-day plan for shadow AI: find the tools without blame, stop the risky uses, provide an approved business account, and know the notice rules before you monitor.
 - [How much does a workflow automation project cost?](https://sorellpartners.com/insights/how-much-does-workflow-automation-cost/): What drives the build price and the monthly run fee of an automation project, which public prices a CFO can check, and how to set a budget ceiling before quotes.
@@ -37,6 +38,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Quelles tâches administratives automatiser par l’IA en construction ?](https://sorellpartners.com/fr/insights/automatiser-taches-administratives-construction-ia/): Dessins d’atelier, ordres de changement, feuilles de temps, sous-traitants : ce que l’IA peut faire au bureau d’un entrepreneur et par où commencer.
 - [Que doit contenir une politique d’utilisation de l’IA d’une page ?](https://sorellpartners.com/fr/insights/modele-politique-utilisation-ia-employes/): Un modèle d’une page à copier : outils approuvés, données vertes, jaunes et rouges, règle de vérification qui nomme une personne et signalement le jour même.
 - [Que faire quand vos employés utilisent l’IA avec un compte personnel ?](https://sorellpartners.com/fr/insights/employes-ia-comptes-personnels/): Un plan de 30 jours contre l’IA fantôme : repérer les outils sans blâmer, freiner les usages risqués, offrir un compte d’entreprise et aviser avant de surveiller.
 - [Combien coûte un projet d’automatisation des processus ?](https://sorellpartners.com/fr/insights/combien-coute-automatisation-processus/): Ce qui détermine le prix de réalisation et les frais mensuels d’une automatisation, les prix publics à vérifier et comment fixer un plafond avant les soumissions.

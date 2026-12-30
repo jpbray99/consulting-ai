@@ -1,0 +1,59 @@
+{
+  "status": "published",
+  "date_published": "2026-12-30",
+  "date_modified": "2026-12-30",
+  "topic": {"en": "Workflow automation", "fr": "Automatisation des processus"},
+  "keywords": {
+    "en": ["AI in construction", "construction back office automation", "submittal log automation", "change order automation", "construction timesheets", "subcontractor document tracking"],
+    "fr": ["IA dans la construction", "automatisation administrative en construction", "registre des dessins d’atelier", "ordres de changement", "feuilles de temps de chantier", "documents des sous-traitants"]
+  },
+  "en": {
+    "slug": "construction-back-office-tasks-automate-ai",
+    "title": "Which back-office tasks can a construction company automate with AI?",
+    "description": "Submittals, change orders, timesheets and subcontractor documents: what AI can do for a contractor's office, what a person must keep, and where to start.",
+    "tldr": [
+      "Four jobs come first: submittal logs, change order backup, timesheets and subcontractor documents.",
+      "AI reads, sorts, drafts and reminds. People approve submittals, price changes, sign payroll and release payments.",
+      "Check what your construction platform already includes before paying for a custom build.",
+      "Enter each contract's real notice periods at the start, because spotting a change late can cost you the claim.",
+      "Test on a finished project first, where you already know the right answers."
+    ],
+    "faq": [
+      {"q": "Can AI approve submittals or shop drawings?", "a": "No. AI can check that a package is complete, compare a model number with the specification and list what looks different. The technical review and the approval carry contractual responsibility, so they belong to a qualified person at your company and then to the design team."},
+      {"q": "Do we need new construction software to use AI in the office?", "a": "Usually not. Many tasks can start from the emails, PDFs, photos and spreadsheets you already have, with results sent to your current accounting or project system. Look first at the AI features in the platform you pay for, then connect your existing systems, and build something custom only for the gap that remains."},
+      {"q": "Can AI read handwritten timesheets from the job site?", "a": "Often, but not perfectly. Clear writing on a standard form works much better than a blurry photo of a wrinkled page. Show the image beside each value, send unclear entries to a person, and let ordinary payroll software do the calculations. If your crews are willing to enter time on a phone, that is simpler still."},
+      {"q": "Can AI write a change order?", "a": "It can draft the notice and gather the backup, such as emails, photos, drawing revisions and booked hours. It should not decide whether you are entitled to the change or set the price. A project manager confirms the facts, applies the terms of the contract and sends the document."},
+      {"q": "Is it safe to put project documents and payroll into an AI tool?", "a": "It can be, with the right setup. Use a business plan or a private application whose terms say your files do not train the vendor's models, limit access by role, and keep payroll data apart from general project files. Check your contracts as well, since some owners restrict where drawings may be stored."}
+    ]
+  },
+  "fr": {
+    "slug": "automatiser-taches-administratives-construction-ia",
+    "title": "Quelles tâches administratives automatiser par l’IA en construction ?",
+    "description": "Dessins d’atelier, ordres de changement, feuilles de temps, sous-traitants : ce que l’IA peut faire au bureau d’un entrepreneur et par où commencer.",
+    "tldr": [
+      "Quatre tâches passent en premier : le registre des dessins d’atelier, les preuves des ordres de changement, les feuilles de temps et les documents des sous-traitants.",
+      "L’IA lit, trie, rédige et relance. Les personnes approuvent les documents, fixent les prix, signent la paie et autorisent les paiements.",
+      "Vérifiez ce que votre plateforme de construction comprend déjà avant de payer pour un outil sur mesure.",
+      "Inscrivez les vrais délais d’avis de chaque contrat dès le départ, car un changement repéré trop tard peut vous coûter la réclamation.",
+      "Testez d’abord sur un projet terminé, dont vous connaissez déjà les bonnes réponses."
+    ],
+    "faq": [
+      {"q": "L’IA peut-elle approuver les dessins d’atelier ?", "a": "Non. L’IA peut vérifier qu’un envoi est complet, comparer un numéro de modèle avec le devis et énumérer les différences. La révision technique et l’approbation engagent votre responsabilité contractuelle : elles reviennent à une personne qualifiée de votre entreprise, puis aux professionnels du projet."},
+      {"q": "Faut-il un nouveau logiciel de construction pour utiliser l’IA au bureau ?", "a": "Généralement pas. Beaucoup de tâches peuvent partir des courriels, des PDF, des photos et des chiffriers que vous avez déjà, avec des résultats envoyés à votre logiciel comptable ou de projet. Regardez d’abord les fonctions d’IA de votre plateforme, reliez ensuite vos systèmes, et ne bâtissez sur mesure que ce qui manque encore."},
+      {"q": "L’IA peut-elle lire les feuilles de temps manuscrites du chantier ?", "a": "Souvent, mais pas parfaitement. Une écriture claire sur un formulaire standard donne de bien meilleurs résultats que la photo floue d’une feuille froissée. Affichez l’image à côté de chaque valeur, envoyez les cas douteux à une personne et laissez le logiciel de paie faire les calculs. Si vos équipes acceptent de saisir leurs heures au téléphone, c’est encore plus simple."},
+      {"q": "L’IA peut-elle rédiger un ordre de changement ?", "a": "Elle peut rédiger l’avis et réunir les preuves : courriels, photos, révisions de dessins et heures inscrites. Elle ne devrait ni décider si vous avez droit au changement ni en fixer le prix. Un chargé de projet confirme les faits, applique les conditions du contrat et envoie le document."},
+      {"q": "Est-il sûr de confier des documents de projet et la paie à un outil d’IA ?", "a": "Oui, si l’outil est bien configuré. Utilisez un forfait d’affaires ou une application privée dont les conditions prévoient que vos fichiers n’entraînent pas les modèles du fournisseur, limitez les accès selon le rôle et séparez la paie des dossiers de projet. Vérifiez aussi vos contrats, car certains clients restreignent l’endroit où les plans peuvent être conservés."}
+    ]
+  },
+  "sources": [
+    {"lang": "en", "title": "Submittal Builder with AI: Generate Submittals from Specifications", "publisher": "Procore Support", "url": "https://support.procore.com/products/online/user-guide/project-level/specifications/tutorials/submittal-builder", "quote": "uses AI to automatically create a submittal registry from the specification book"},
+    {"lang": "fr", "title": "Créateur de livrables avec IA : générer des livrables à partir des devis", "publisher": "Procore, site de soutien", "url": "https://v2.support.procore.com/fr-ca/product-manuals/specifications-project/tutorials/submittal-builder-with-ai-generate-submittals-from-specifications/", "quote": "utilise l’IA pour créer automatiquement un registre de livrables à partir du cahier de charges"},
+    {"lang": "both", "title": "48 CFR § 52.236-21, Specifications and Drawings for Construction", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/48/52.236-21", "quote": "review them for accuracy, completeness, and compliance with contract requirements"},
+    {"lang": "both", "title": "48 CFR § 52.243-4, Changes", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/48/52.243-4", "quote": "must assert its right to an adjustment under this clause within 30 days"},
+    {"lang": "both", "title": "29 CFR § 5.5, Contract provisions and related matters", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/29/5.5", "quote": "submit weekly, for each week in which any DBA- or Related Acts-covered work is performed, certified payrolls"},
+    {"lang": "both", "title": "Forms and associated taxes for independent contractors", "publisher": "Internal Revenue Service", "url": "https://www.irs.gov/businesses/small-businesses-self-employed/forms-and-associated-taxes-for-independent-contractors", "quote": "the first step is to have the contractor complete Form W-9"},
+    {"lang": "both", "title": "Prompt Payment for Construction in Ontario", "publisher": "Bennett Jones LLP", "url": "https://www.bennettjones.com/insights/blogs/2019/10/prompt-payment-for-construction-in-ontario", "quote": "within 28 calendar days after receipt from the contractor unless within 14 calendar days after receipt"},
+    {"lang": "en", "title": "Vision", "publisher": "Anthropic, Claude Platform Docs", "url": "https://platform.claude.com/docs/en/build-with-claude/vision", "quote": "might hallucinate or make mistakes when interpreting low-quality, rotated, or very small images"},
+    {"lang": "fr", "title": "Vision", "publisher": "Anthropic, documentation de la plateforme Claude", "url": "https://platform.claude.com/docs/fr/build-with-claude/vision", "quote": "peut halluciner ou commettre des erreurs lors de l’interprétation d’images de faible qualité, pivotées ou très petites"}
+  ]
+}

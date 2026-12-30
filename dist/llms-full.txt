@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [Which back-office tasks can a construction company automate with AI?](https://sorellpartners.com/insights/construction-back-office-tasks-automate-ai/): Submittals, change orders, timesheets and subcontractor documents: what AI can do for a contractor's office, what a person must keep, and where to start.
 - [What should a one-page AI use policy for employees include?](https://sorellpartners.com/insights/one-page-ai-use-policy-template/): A copy-ready one-page AI use policy for employees: approved tools, green, yellow and red data, a review rule that names a person, and same-day incident reporting.
 - [What should you do when employees use AI on personal accounts?](https://sorellpartners.com/insights/employees-using-ai-on-personal-accounts/): A 30-day plan for shadow AI: find the tools without blame, stop the risky uses, provide an approved business account, and know the notice rules before you monitor.
 - [How much does a workflow automation project cost?](https://sorellpartners.com/insights/how-much-does-workflow-automation-cost/): What drives the build price and the monthly run fee of an automation project, which public prices a CFO can check, and how to set a budget ceiling before quotes.
@@ -37,6 +38,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Quelles tâches administratives automatiser par l’IA en construction ?](https://sorellpartners.com/fr/insights/automatiser-taches-administratives-construction-ia/): Dessins d’atelier, ordres de changement, feuilles de temps, sous-traitants : ce que l’IA peut faire au bureau d’un entrepreneur et par où commencer.
 - [Que doit contenir une politique d’utilisation de l’IA d’une page ?](https://sorellpartners.com/fr/insights/modele-politique-utilisation-ia-employes/): Un modèle d’une page à copier : outils approuvés, données vertes, jaunes et rouges, règle de vérification qui nomme une personne et signalement le jour même.
 - [Que faire quand vos employés utilisent l’IA avec un compte personnel ?](https://sorellpartners.com/fr/insights/employes-ia-comptes-personnels/): Un plan de 30 jours contre l’IA fantôme : repérer les outils sans blâmer, freiner les usages risqués, offrir un compte d’entreprise et aviser avant de surveiller.
 - [Combien coûte un projet d’automatisation des processus ?](https://sorellpartners.com/fr/insights/combien-coute-automatisation-processus/): Ce qui détermine le prix de réalisation et les frais mensuels d’une automatisation, les prix publics à vérifier et comment fixer un plafond avant les soumissions.
@@ -61,6 +63,157 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## Which back-office tasks can a construction company automate with AI?
+
+URL: https://sorellpartners.com/insights/construction-back-office-tasks-automate-ai/
+Published: 2026-12-30  Updated: 2026-12-30
+
+Short answer:
+- Four jobs come first: submittal logs, change order backup, timesheets and subcontractor documents.
+- AI reads, sorts, drafts and reminds. People approve submittals, price changes, sign payroll and release payments.
+- Check what your construction platform already includes before paying for a custom build.
+- Enter each contract's real notice periods at the start, because spotting a change late can cost you the claim.
+- Test on a finished project first, where you already know the right answers.
+
+A construction company can automate most of the document handling around four jobs: building and tracking the submittal log, gathering the backup for change orders, collecting and checking timesheets, and chasing subcontractor paperwork. AI reads the emails, PDFs and photos, fills in the fields and flags what is missing. Your people still approve the submittal, price the change, sign the payroll and release the payment. Start with the job where a missed deadline costs you the most.
+
+This guide is for owners, controllers and operations leads at contractors in Canada and the US. It covers the office, not robots or drones on site. It assumes you already have an accounting system and perhaps a project management platform, and that much of the real work still happens in inboxes and spreadsheets.
+
+### Which construction back-office tasks are worth automating first?
+
+The best candidates repeat on every project, follow a pattern, and leave a document that a person can check in a minute or two. Our ranking below is a judgment, not a market study.
+
+ | | Task | What AI can do | What a person keeps | Start here if
+
+ | Submittals | Draft the log from the specifications, check packages for missing items, send reminders | Technical review and approval stamp | Late submittals hold up material orders
+
+ | Change orders | Spot possible changes in emails and daily reports, gather the backup, draft the notice | Entitlement, price, negotiation, signature | You do extra work and struggle to get paid for it
+
+ | Timesheets | Read paper or photo sheets, match cost codes, flag gaps and odd hours | Foreman approval, payroll sign-off | Payroll day means phone calls to every site
+
+ | Subcontractor documents | Collect, read and file certificates, track expiry dates, chase what is missing | Accepting coverage, releasing payment | Invoices wait because one document is missing
+
+If two tasks look equal, our method for choosing a first AI project helps you score them on frequency, time and the cost of errors.
+
+### How can AI help with submittals?
+
+The first job is the log. Somebody has to read the specification book, section by section, and list every shop drawing, product sheet, sample, warranty and closeout document the contract asks for. AI is good at this first pass, and you may already own a tool that does it. Procore, for instance, documents a builder that uses AI to automatically create a submittal registry from the specification book. Its own instructions tell users to review the predicted fields for accuracy, and availability depends on your plan and country. Check what your platform includes before you pay anyone to build it.
+
+After the log, a custom automation can cover the steps that fall between systems:
+
+- compare a subcontractor's package with the log entry and list what is missing;
+
+- check that the model number on the product sheet matches the specification section;
+
+- work back from the date the material is needed on site to the date the submittal must go out;
+
+- draft the reminder to the subcontractor or the design team, for the project coordinator to send.
+
+The review itself stays with you. In US federal construction contracts, the standard clause says the contractor must review them for accuracy, completeness, and compliance with contract requirements and show its approval on the shop drawings (FAR 52.236-21). The same clause says the government's approval does not relieve the contractor of responsibility for errors, apart from variations that were described and approved. Private contracts have their own wording, but the lesson travels well: an AI check is a second pair of eyes, never the stamp.
+
+### Can AI catch change orders before the notice deadline?
+
+It can help you notice them, which is often the hard part. Changes rarely arrive labelled as changes. They arrive as a sentence in a site meeting, a revised sketch attached to an email, or a line in a daily report: "owner asked us to move the panel."
+
+An automation can read project emails, meeting minutes and daily reports each evening and give the project manager a short list of possible changes, each linked to its source. For the ones the manager confirms, it gathers the backup: the drawing revision, the photos, the hours booked, the supplier quote. Then it drafts the notice in your format.
+
+Speed matters because contracts set deadlines. As one example, the standard changes clause in US federal construction contracts says the contractor must assert its right to an adjustment under this clause within 30 days of receiving a written change order or giving its own written notice (FAR 52.243-4). For changes that were ordered without a formal change order, that clause also limits recovery of costs incurred more than 20 days before the notice, with an exception for defective specifications. Your contract may be shorter or stricter, so have someone enter the actual notice period for each project when it starts.
+
+Keep AI out of two decisions: whether you are entitled to the change, and what it is worth. A missed item is also possible, so the daily list supplements your project manager's judgment and does not replace it.
+
+### What about timesheets and certified payroll?
+
+If crews can enter time on a phone, that is the better fix, and it needs no AI. AI earns its place when paper, photos and text messages are not going away soon. It can read the sheet, match names to the employee list, suggest a cost code from the foreman's description, and flag the usual problems: a missing day, the same worker on two sites, overtime nobody mentioned.
+
+Two rules keep this safe. First, ordinary software calculates hours, overtime and pay, not a language model. Second, show the original image beside every value that was read from it. Anthropic, which makes the Claude models, warns in its documentation that the model might hallucinate or make mistakes when interpreting low-quality, rotated, or very small images. A photo of a muddy timesheet is exactly that.
+
+Public work adds paperwork. On US projects covered by the Davis-Bacon rules, contractors must submit weekly, for each week in which any DBA- or Related Acts-covered work is performed, certified payrolls, with a signed statement of compliance. The prime contractor is also responsible for the submission of its subcontractors' certified payrolls (29 CFR 5.5). An automation can track who has sent theirs, check that each worker has a classification and that the hours add up, and list the gaps. The person who signs is certifying the content, so that person has to look at it.
+
+### How do you stop chasing subcontractor documents?
+
+This is often the easiest win, because the work is mostly asking, waiting and filing. Every subcontractor owes you some mix of insurance certificates, workers' compensation clearance, licences, tax forms, signed subcontracts, safety documents and lien waivers. In the US, the IRS describes Form W-9 as the first step once you have determined that the person you are paying is an independent contractor. Canadian contractors have their own list, which varies by province.
+
+A useful automation does five things:
+
+- keeps one checklist per subcontractor and per project;
+
+- reads each incoming document and files it under the right name;
+
+- pulls out the policy limits, the named insured and the expiry date, and compares them with your requirements;
+
+- sends polite reminders before a document expires, using text you approved;
+
+- warns accounts payable when a document is missing, before the payment run.
+
+The last step should be a flag that a person can clear, not an automatic refusal to pay. Payment law may leave you little room to wait. In Ontario, for example, the prompt payment rules give the owner 28 calendar days after receipt of a proper invoice to pay, unless it issues a notice of non-payment within 14 calendar days, and shorter deadlines then run down to subcontractors. The Act has been amended since that summary was written, and other provinces and states have their own rules, so confirm the current text with your lawyer. Accepting an insurance certificate also deserves a human eye, because a certificate summarizes a policy and does not replace it.
+
+### Should you use your construction platform or build something?
+
+Go in this order:
+
+- Use what you own. Many platforms now include AI features for specifications, daily reports and documents. Turn them on for one project and test them.
+
+- Connect what you own. A lot of the pain is retyping between email, the project platform and accounting. A small automation that moves approved data across may be enough.
+
+- Build only the missing piece. A custom app makes sense when your process is specific, such as a subcontractor file that must follow your own approval rules, or when per-user fees make it costly to give access to every foreman.
+
+Supplier invoices follow the same logic, and we cover them separately in how to automate invoice processing and matching.
+
+### What does the time saving look like?
+
+We will not quote an industry average, because yours depends on your projects. Here is how to work it out instead. Take a hypothetical 80-person general contractor with 60 active subcontractors. If the office spends 20 minutes per subcontractor each month asking for, reading and filing documents, that is 20 hours a month. If a pilot brings it down to 5 minutes, review included, 15 hours come back. Subtract the cost to build and run the tool, then compare.
+
+Time is only half of it. For submittals and change orders, track the outcomes that move money: submittals sent after their due date, days from site event to written notice, and changes performed but never billed. Record those for a month before you begin, or you will have nothing to compare with.
+
+### What can go wrong, and how do you prevent it?
+
+- A confident wrong value. Show the source beside each extracted field, and send unclear ones to a person.
+
+- The wrong version. AI that reads a superseded drawing gives a neat answer to the wrong question. Limit it to the current set.
+
+- Too much access. Payroll records contain social security or social insurance numbers. Restrict who and what can open them, and use a business plan whose terms keep your files out of model training.
+
+- Messages sent without review. Reminders can be automatic. Anything that affects a contract, such as a notice, a rejection or a price, needs a person to send it.
+
+- Nobody on site uses it. If it adds a step for the foreman, it will fail. Build around the text message or photo they already send.
+
+The contract and payroll points in this article are practical guidance, not legal advice.
+
+### What should you do in the first 60 days?
+
+- Weeks 1 and 2: pick one task and one project, name an owner in the office, and record the baseline.
+
+- Weeks 3 to 5: test on documents from a finished project, where you already know the right answers.
+
+- Weeks 6 to 8: run it on the live project with a person approving each result, and log every correction.
+
+- Day 60: look at the corrections and the baseline together, then expand, adjust or stop.
+
+### How does Sorell help?
+
+We sit with your project coordinators, payroll and accounting staff, find the task with the strongest case, and check first whether your current platform already does it. If it does not, we build the missing piece around the systems you have and train the people who will use it.
+
+FAQ:
+Q: Can AI approve submittals or shop drawings?
+A: No. AI can check that a package is complete, compare a model number with the specification and list what looks different. The technical review and the approval carry contractual responsibility, so they belong to a qualified person at your company and then to the design team.
+Q: Do we need new construction software to use AI in the office?
+A: Usually not. Many tasks can start from the emails, PDFs, photos and spreadsheets you already have, with results sent to your current accounting or project system. Look first at the AI features in the platform you pay for, then connect your existing systems, and build something custom only for the gap that remains.
+Q: Can AI read handwritten timesheets from the job site?
+A: Often, but not perfectly. Clear writing on a standard form works much better than a blurry photo of a wrinkled page. Show the image beside each value, send unclear entries to a person, and let ordinary payroll software do the calculations. If your crews are willing to enter time on a phone, that is simpler still.
+Q: Can AI write a change order?
+A: It can draft the notice and gather the backup, such as emails, photos, drawing revisions and booked hours. It should not decide whether you are entitled to the change or set the price. A project manager confirms the facts, applies the terms of the contract and sends the document.
+Q: Is it safe to put project documents and payroll into an AI tool?
+A: It can be, with the right setup. Use a business plan or a private application whose terms say your files do not train the vendor's models, limit access by role, and keep payroll data apart from general project files. Check your contracts as well, since some owners restrict where drawings may be stored.
+
+Sources:
+- Submittal Builder with AI: Generate Submittals from Specifications: https://support.procore.com/products/online/user-guide/project-level/specifications/tutorials/submittal-builder
+- 48 CFR § 52.236-21, Specifications and Drawings for Construction: https://www.law.cornell.edu/cfr/text/48/52.236-21
+- 48 CFR § 52.243-4, Changes: https://www.law.cornell.edu/cfr/text/48/52.243-4
+- 29 CFR § 5.5, Contract provisions and related matters: https://www.law.cornell.edu/cfr/text/29/5.5
+- Forms and associated taxes for independent contractors: https://www.irs.gov/businesses/small-businesses-self-employed/forms-and-associated-taxes-for-independent-contractors
+- Prompt Payment for Construction in Ontario: https://www.bennettjones.com/insights/blogs/2019/10/prompt-payment-for-construction-in-ontario
+- Vision: https://platform.claude.com/docs/en/build-with-claude/vision
 
 ## What should a one-page AI use policy for employees include?
 
