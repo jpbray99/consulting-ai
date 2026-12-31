@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [How do you measure the ROI of an AI automation before you build it?](https://sorellpartners.com/insights/measure-roi-ai-automation-before-you-build/): A method for CFOs: record a two-week baseline, value the hours at loaded cost, separate cash from capacity, test a cautious case and calculate the payback.
 - [Which back-office tasks can a construction company automate with AI?](https://sorellpartners.com/insights/construction-back-office-tasks-automate-ai/): Submittals, change orders, timesheets and subcontractor documents: what AI can do for a contractor's office, what a person must keep, and where to start.
 - [What should a one-page AI use policy for employees include?](https://sorellpartners.com/insights/one-page-ai-use-policy-template/): A copy-ready one-page AI use policy for employees: approved tools, green, yellow and red data, a review rule that names a person, and same-day incident reporting.
 - [What should you do when employees use AI on personal accounts?](https://sorellpartners.com/insights/employees-using-ai-on-personal-accounts/): A 30-day plan for shadow AI: find the tools without blame, stop the risky uses, provide an approved business account, and know the notice rules before you monitor.
@@ -38,6 +39,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Comment mesurer le rendement d’une automatisation avant de la réaliser ?](https://sorellpartners.com/fr/insights/mesurer-rendement-automatisation-ia-avant-realisation/): Une méthode pour les chefs des finances : mesurer deux semaines, évaluer les heures au coût complet, séparer argent et temps, puis calculer la récupération.
 - [Quelles tâches administratives automatiser par l’IA en construction ?](https://sorellpartners.com/fr/insights/automatiser-taches-administratives-construction-ia/): Dessins d’atelier, ordres de changement, feuilles de temps, sous-traitants : ce que l’IA peut faire au bureau d’un entrepreneur et par où commencer.
 - [Que doit contenir une politique d’utilisation de l’IA d’une page ?](https://sorellpartners.com/fr/insights/modele-politique-utilisation-ia-employes/): Un modèle d’une page à copier : outils approuvés, données vertes, jaunes et rouges, règle de vérification qui nomme une personne et signalement le jour même.
 - [Que faire quand vos employés utilisent l’IA avec un compte personnel ?](https://sorellpartners.com/fr/insights/employes-ia-comptes-personnels/): Un plan de 30 jours contre l’IA fantôme : repérer les outils sans blâmer, freiner les usages risqués, offrir un compte d’entreprise et aviser avant de surveiller.
@@ -63,6 +65,163 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## How do you measure the ROI of an AI automation before you build it?
+
+URL: https://sorellpartners.com/insights/measure-roi-ai-automation-before-you-build/
+Published: 2026-12-31  Updated: 2026-12-31
+
+Short answer:
+- Record volume, touch time, rework and cycle time before anything changes. You cannot measure the old process after launch.
+- Value hours at loaded cost, then subtract the yearly run fee before you calculate the payback.
+- Keep cash savings apart from freed capacity. Saved minutes reduce costs only when a budget line goes down.
+- Run a cautious case, and test the shakiest assumption on past documents before you pay for a full build.
+
+Measure the process before you change it. Record volume, minutes per item, rework and turnaround time for two normal weeks, then estimate the same four figures with the automation in place. Value the difference at your loaded labour cost, subtract the yearly run fee and divide the build price by what is left. That gives you the payback period. Then test a cautious case, and count as cash only the savings that will actually leave your budget.
+
+This guide is for CFOs and finance leads at companies with 30 to 300 employees who have to say yes or no to an automation before anyone builds it. You need a stopwatch, a spreadsheet and the people who do the work.
+
+### Why measure before you build and not after?
+
+Because the "before" figure disappears on launch day. Once the new way of working starts, nobody can measure the old one, and you are left asking people how much time they think they save.
+
+Large organizations make this mistake too. When the UK Department for Work and Pensions evaluated its Microsoft 365 Copilot trial, it listed its own limits openly: no measures were collected before the tool was introduced, and the results relied on what users reported. The authors say this makes it difficult to assess change over time with confidence. Two weeks of counting beforehand spares you that problem.
+
+### What should you record in the baseline?
+
+Four measures cover most office processes. Record them for the same process, over the same period, with the same definition of "done".
+
+ | | Measure | How to record it | Common mistake
+
+ | Volume | Items per month from the system, over the last 12 months | Using the busiest month as the normal one
+
+ | Touch time | Minutes a person actually works on one item, timed on a sample | Asking people to estimate from memory
+
+ | Rework | Items that had to be corrected, and the minutes each correction took | Counting only the errors a customer noticed
+
+ | Cycle time | Time from arrival to completion, including waiting | Confusing it with touch time
+
+A few rules keep the baseline honest:
+
+- Time real items. Include easy ones, ugly ones and at least one peak, such as month end.
+
+- Separate the standard case from exceptions. Automation handles the two very differently, so an average hides the answer.
+
+- Tell the team why you are timing. You are measuring the process, not the person. People who fear the stopwatch change how they work.
+
+- Write down the source of each figure. A number nobody can trace will not survive the first budget meeting.
+
+### What is an hour of work really worth?
+
+Use the loaded cost: wages plus the benefits, payroll contributions and paid leave that come with them. Wages alone understate the saving.
+
+For a public reference, the US Bureau of Labor Statistics put the average cost of a private industry worker at $47.39 per hour worked in September 2026, of which $33.17 was wages and salaries. In other words, the full cost was about 1.4 times the wage. That is a national average across every kind of job. In the US or in Canada, your own payroll will give you a better figure for the team concerned, so ask for it.
+
+Leave out rent, software and management time unless they would really go down. Adding a slice of overhead to every hour makes the return look better without changing anything in the bank account.
+
+### Which savings count as cash, and which are only capacity?
+
+This question decides more business cases than any formula. Ten people who each save 20 minutes a day have not reduced your costs. They have gained time, and it is worth something only if you know what they will do with it. Sort every benefit into one of three groups.
+
+ | | Type of benefit | Examples | How to treat it
+
+ | Cash | Less overtime, fewer temporary staff, a cancelled licence, a planned hire you no longer need | Count it in the payback, with the budget line it comes from
+
+ | Capacity | Hours freed in a team that stays the same size | Show it separately, with the work that will fill the time
+
+ | Quality and speed | Fewer errors, faster replies, shorter approval time | Report in its own unit; convert to money only with evidence from your own records
+
+Watch for double counting. If shorter handling time already includes less rework, do not add the rework again on another line.
+
+### How do you calculate the payback?
+
+The arithmetic is short. Payback is the total investment divided by the annual return, and it answers the question most owners ask first: when do we get our money back?
+
+- Hours today = volume times touch time, plus rework.
+
+- Hours after = time to check the standard items, plus time on exceptions, plus the rework that remains.
+
+- Net yearly saving = hours today, minus hours after, minus the yearly run fee converted into hours.
+
+- Payback in years = build cost divided by net yearly saving.
+
+Include every cost in the build figure: the vendor's price, your own team's time to explain and test, and training. Our article on what a workflow automation project costs explains how to split the build price from the run fee.
+
+### What does a worked example look like?
+
+Take a hypothetical 90-person building supplies company that processes 1,200 supplier invoices a month. Every figure below is invented to show the method. It is not a benchmark or a client result.
+
+ | | Line | Today | With automation (expected)
+
+ | Standard invoices | 1,200 at 12 minutes: 240 hours a month | 840 at 2 minutes to check: 28 hours a month
+
+ | Exceptions | 360 at 12 minutes: 72 hours a month
+
+ | Rework | 36 at 40 minutes: 24 hours a month | 18 at 40 minutes: 12 hours a month
+
+ | Total per year | 3,168 hours | 1,344 hours
+
+The gross saving is 1,824 hours a year. Suppose the run fee costs the equivalent of 300 hours, which leaves 1,524. If the build costs the equivalent of 1,300 hours, it pays for itself in a little over 10 months. At the US average quoted earlier, $47.39 an hour, that net saving would be worth about $72,000 a year. Replace that rate with your own.
+
+Now apply the cash test. Suppose the only hours that really leave the budget are 400 hours of overtime. After the run fee, 100 hours of cash saving remain, and the build takes 13 years to recover in cash. The project may still be right, for example if the freed time avoids a hire you were about to make. But that is a different promise, and somebody has to sign it.
+
+### How cautious should the estimate be?
+
+More cautious than feels natural. People who propose a project tend to overstate its benefits and understate its costs. The UK government's framework for digital projects corrects for this optimism bias with starting adjustments of 54% off the benefits and 200% on top of the costs. Teams then reduce those adjustments as they show that risks are under control. These are upper limits for public projects, not a forecast for yours, but they show how far apart a plan and reality can be.
+
+For a mid-sized company, three cases are enough:
+
+- Expected: the figures you believe today.
+
+- Cautious: half the gross saving, and a build that costs half as much again.
+
+- Break-even: the smallest saving that still meets your payback limit.
+
+In our example, the cautious case saves 912 hours, or 612 after the run fee, against a build worth 1,950 hours. Payback moves from 10 months to more than three years. If your limit is two years, do not reject the project yet. Reduce the first version, or run a short test that replaces the shakiest assumption with a measurement.
+
+### Which assumption should you test first?
+
+Usually the share of items that go through without a person having to fix them. In the example, everything depends on 840 invoices out of 1,200 needing only a quick check. You can test that before you pay for a full build:
+
+- Pull 100 to 200 past items, chosen at random, exceptions included.
+
+- Run them through the proposed tool, with no connection to your live systems.
+
+- Compare the results, field by field, with what your team recorded at the time.
+
+- Time a person checking the output, because review time is the cost most often forgotten.
+
+- Put the measured figures into the calculation and look at the payback again.
+
+Check your data rules before you use real documents in a test, especially if they contain personal or client information.
+
+### How do you prove the return after launch?
+
+Agree on this before the build starts, on one page: the four baseline figures, the target for each, who measures them and on which dates. Measure again after 30, 90 and 180 days, with the same method. Early results often look weak while people learn the tool, and very good early results can fade once the difficult cases arrive.
+
+Decide in advance what happens if the target is missed: fix it, reduce it or stop it. If you are still comparing several ideas, our guide to choosing your first AI project helps you pick the one worth measuring first.
+
+### How does Sorell help?
+
+We time the process with the people who do it, build the expected and cautious cases with your finance lead, and test the riskiest assumption on your past documents before we quote a full build. If the numbers do not support the project, we say so.
+
+FAQ:
+Q: What is the formula for the ROI of an automation?
+A: Take the net yearly saving, which is the hours saved at loaded labour cost minus the yearly run fee. Divide the build cost by that figure to get the payback in years. For ROI over a chosen period, subtract the build cost from the total net saving over that period, then divide by the build cost.
+Q: How long should a baseline measurement last?
+A: Two normal weeks are usually enough for a process that runs every day, provided the sample includes exceptions and at least one peak, such as month end. For a process that runs monthly, measure one or two full cycles. Take the yearly volume from your system instead of extrapolating from those weeks.
+Q: Do hours saved count as money saved?
+A: Only when spending goes down: less overtime, fewer temporary staff, a cancelled licence or a hire you no longer need. Hours freed in a team that stays the same size are extra capacity. That can be valuable, but show it on a separate line and name the work that will fill the time.
+Q: What is a good payback period for an AI automation?
+A: There is no universal figure. Use the limit you already apply to other investments of similar risk, and ask whether the process will stay the same for that long. If only the optimistic case meets your limit, reduce the first version or test the main assumption before you commit.
+Q: Can we estimate ROI without a vendor quote?
+A: Yes. Measure the baseline, estimate the hours that would remain and work backwards. The net saving over your maximum payback period is the most you should pay for the build. Having that ceiling before you talk to vendors makes the quotes easier to judge.
+
+Sources:
+- An evaluation of DWP's Microsoft 365 Copilot trial: https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial
+- Employer Costs for Employee Compensation, September 2026: https://fraser.stlouisfed.org/files/text/releases/ecec/ecec_20261216.txt
+- Digital and Data Benefits Framework: https://www.gov.uk/government/publications/digital-and-data-benefits-framework/digital-and-data-benefits-framework
+- Everything to know about ROI, TCO, NPV, and Payback: https://nucleusresearch.com/everything-to-know-about-roi-tco-npv-and-payback/
 
 ## Which back-office tasks can a construction company automate with AI?
 
@@ -323,7 +482,7 @@ Not every bad paste is a reportable breach. Someone has to make that call, thoug
 
 ### Which legal points should HR check?
 
-- Confidentiality wording (US). The National Labor Relations Board says that policies that specifically prohibit the discussion of wages are unlawful, and so are policies that chill those discussions. A data rule that lists "all salary information" as secret, with no nuance, can cause trouble. Aim it at payroll files, and leave employees free to talk about their own pay.
+- Confidentiality wording (US). The National Labor Relations Board has long held that federal labor law protects employees' right to find out what wages their employer pays, and pay secrecy rules can conflict with it. A data rule that lists "all salary information" as secret, with no nuance, can cause trouble. Aim it at payroll files, and leave employees free to talk about their own pay.
 
 - Hiring tools. Some places regulate them directly. New York City requires a bias audit and a notice 10 business days before an automated employment decision tool is used. That is why the template keeps final decisions about people out of AI.
 
@@ -372,7 +531,7 @@ Sources:
 - What you need to know about mandatory reporting of breaches of security safeguards: https://www.priv.gc.ca/en/privacy-topics/business-privacy/breaches-and-safeguards/privacy-breaches-at-your-business/gd_pb_201810/
 - Article 33 GDPR, notification of a personal data breach: https://gdpr-info.eu/art-33-gdpr/
 - AI RMF Playbook: Govern: https://airc.nist.gov/airmf-resources/playbook/govern/
-- Your right to discuss wages: https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/your-rights-to-discuss-wages
+- Government Contractors, Prohibitions Against Pay Secrecy Policies and Actions (final rule, 2015): https://www.federalregister.gov/documents/2015/09/11/2015-22547/government-contractors-prohibitions-against-pay-secrecy-policies-and-actions
 - Automated Employment Decision Tools: https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page
 
 ## What should you do when employees use AI on personal accounts?

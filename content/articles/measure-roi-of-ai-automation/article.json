@@ -1,0 +1,52 @@
+{
+  "status": "published",
+  "date_published": "2026-12-31",
+  "date_modified": "2026-12-31",
+  "topic": {"en": "Workflow automation", "fr": "Automatisation des processus"},
+  "keywords": {
+    "en": ["AI automation ROI", "automation payback period", "process baseline", "automation business case", "loaded labour cost", "cash savings vs capacity"],
+    "fr": ["rendement de l’automatisation", "délai de récupération", "mesures de départ", "analyse de rentabilité", "coût complet de la main-d’œuvre", "gain de temps et économies"]
+  },
+  "en": {
+    "slug": "measure-roi-ai-automation-before-you-build",
+    "title": "How do you measure the ROI of an AI automation before you build it?",
+    "description": "A method for CFOs: record a two-week baseline, value the hours at loaded cost, separate cash from capacity, test a cautious case and calculate the payback.",
+    "tldr": [
+      "Record volume, touch time, rework and cycle time before anything changes. You cannot measure the old process after launch.",
+      "Value hours at loaded cost, then subtract the yearly run fee before you calculate the payback.",
+      "Keep cash savings apart from freed capacity. Saved minutes reduce costs only when a budget line goes down.",
+      "Run a cautious case, and test the shakiest assumption on past documents before you pay for a full build."
+    ],
+    "faq": [
+      {"q": "What is the formula for the ROI of an automation?", "a": "Take the net yearly saving, which is the hours saved at loaded labour cost minus the yearly run fee. Divide the build cost by that figure to get the payback in years. For ROI over a chosen period, subtract the build cost from the total net saving over that period, then divide by the build cost."},
+      {"q": "How long should a baseline measurement last?", "a": "Two normal weeks are usually enough for a process that runs every day, provided the sample includes exceptions and at least one peak, such as month end. For a process that runs monthly, measure one or two full cycles. Take the yearly volume from your system instead of extrapolating from those weeks."},
+      {"q": "Do hours saved count as money saved?", "a": "Only when spending goes down: less overtime, fewer temporary staff, a cancelled licence or a hire you no longer need. Hours freed in a team that stays the same size are extra capacity. That can be valuable, but show it on a separate line and name the work that will fill the time."},
+      {"q": "What is a good payback period for an AI automation?", "a": "There is no universal figure. Use the limit you already apply to other investments of similar risk, and ask whether the process will stay the same for that long. If only the optimistic case meets your limit, reduce the first version or test the main assumption before you commit."},
+      {"q": "Can we estimate ROI without a vendor quote?", "a": "Yes. Measure the baseline, estimate the hours that would remain and work backwards. The net saving over your maximum payback period is the most you should pay for the build. Having that ceiling before you talk to vendors makes the quotes easier to judge."}
+    ]
+  },
+  "fr": {
+    "slug": "mesurer-rendement-automatisation-ia-avant-realisation",
+    "title": "Comment mesurer le rendement d’une automatisation avant de la réaliser ?",
+    "description": "Une méthode pour les chefs des finances : mesurer deux semaines, évaluer les heures au coût complet, séparer argent et temps, puis calculer la récupération.",
+    "tldr": [
+      "Notez le volume, le temps de travail, les reprises et le délai avant tout changement. Après le lancement, l’ancien processus ne se mesure plus.",
+      "Évaluez les heures au coût complet, puis soustrayez les frais d’exploitation annuels avant de calculer le délai de récupération.",
+      "Séparez les économies d’argent du temps libéré. Des minutes gagnées réduisent les coûts seulement si un poste budgétaire diminue.",
+      "Préparez un scénario prudent et testez l’hypothèse la plus fragile sur d’anciens documents avant de payer une réalisation complète."
+    ],
+    "faq": [
+      {"q": "Quelle est la formule du rendement d’une automatisation ?", "a": "Prenez le gain annuel net, soit les heures gagnées au coût complet de la main-d’œuvre, moins les frais d’exploitation annuels. Divisez le coût de réalisation par ce montant pour obtenir le délai de récupération en années. Pour le rendement sur une période donnée, soustrayez le coût de réalisation du gain net total de la période, puis divisez par le coût de réalisation."},
+      {"q": "Combien de temps doivent durer les mesures de départ ?", "a": "Deux semaines normales suffisent habituellement pour un processus quotidien, à condition que l’échantillon comprenne des exceptions et au moins une période de pointe, comme la fin du mois. Pour un processus mensuel, mesurez un ou deux cycles complets. Tirez le volume annuel de votre système au lieu de l’extrapoler à partir de ces semaines."},
+      {"q": "Les heures gagnées sont-elles de l’argent économisé ?", "a": "Seulement si les dépenses diminuent : moins d’heures supplémentaires, moins de personnel temporaire, une licence annulée ou une embauche qui n’est plus nécessaire. Des heures libérées dans une équipe de même taille sont de la capacité. Elles peuvent être précieuses, mais présentez-les à part et nommez le travail qui occupera ce temps."},
+      {"q": "Quel est un bon délai de récupération pour une automatisation avec l’IA ?", "a": "Il n’y a pas de chiffre universel. Utilisez la limite que vous appliquez déjà à des investissements de risque semblable et demandez-vous si le processus restera le même aussi longtemps. Si seul le scénario optimiste respecte votre limite, réduisez la première version ou testez l’hypothèse principale avant de vous engager."},
+      {"q": "Peut-on estimer le rendement sans soumission d’un fournisseur ?", "a": "Oui. Mesurez la situation de départ, estimez les heures qui resteraient et faites le calcul à rebours. Le gain net sur votre délai de récupération maximal est le montant le plus élevé à payer pour la réalisation. Avec ce plafond en main avant de parler aux fournisseurs, les soumissions sont plus faciles à juger."}
+    ]
+  },
+  "sources": [
+    {"lang": "both", "title": "An evaluation of DWP's Microsoft 365 Copilot trial", "publisher": "UK Department for Work and Pensions", "url": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial", "quote": "No pre-intervention measures were collected before Copilot was introduced."},
+    {"lang": "both", "title": "Employer Costs for Employee Compensation, September 2026", "publisher": "US Bureau of Labor Statistics (copy on FRASER, Federal Reserve Bank of St. Louis)", "url": "https://fraser.stlouisfed.org/files/text/releases/ecec/ecec_20261216.txt", "quote": "Total employer compensation costs for private industry workers averaged $47.39 per hour worked in September 2026. Wages and salaries averaged $33.17"},
+    {"lang": "both", "title": "Digital and Data Benefits Framework", "publisher": "UK Government", "url": "https://www.gov.uk/government/publications/digital-and-data-benefits-framework/digital-and-data-benefits-framework", "quote": "Start with 54% for benefits and 200% for costs."},
+    {"lang": "both", "title": "Everything to know about ROI, TCO, NPV, and Payback", "publisher": "Nucleus Research", "url": "https://nucleusresearch.com/everything-to-know-about-roi-tco-npv-and-payback/", "quote": "Payback Period is nothing more than time needed before you recover your investment."}
+  ]
+}
