@@ -19,6 +19,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Insights (English)
 
+- [How can a logistics company automate BOL, customs and POD paperwork?](https://sorellpartners.com/insights/automate-bills-of-lading-customs-proof-of-delivery/): How carriers, brokers and 3PLs can use AI to capture bills of lading, prepare customs files and match proof of delivery, with the checks a person must keep.
 - [How do you measure the ROI of an AI automation before you build it?](https://sorellpartners.com/insights/measure-roi-ai-automation-before-you-build/): A method for CFOs: record a two-week baseline, value the hours at loaded cost, separate cash from capacity, test a cautious case and calculate the payback.
 - [Which back-office tasks can a construction company automate with AI?](https://sorellpartners.com/insights/construction-back-office-tasks-automate-ai/): Submittals, change orders, timesheets and subcontractor documents: what AI can do for a contractor's office, what a person must keep, and where to start.
 - [What should a one-page AI use policy for employees include?](https://sorellpartners.com/insights/one-page-ai-use-policy-template/): A copy-ready one-page AI use policy for employees: approved tools, green, yellow and red data, a review rule that names a person, and same-day incident reporting.
@@ -39,6 +40,7 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 ## Analyses (français)
 
+- [Comment automatiser connaissements, douanes et preuves de livraison ?](https://sorellpartners.com/fr/insights/automatiser-connaissements-douanes-preuves-livraison/): Comment les transporteurs, courtiers et entreprises de logistique peuvent confier à l’IA la saisie des connaissements, des dossiers douaniers et des preuves de livraison.
 - [Comment mesurer le rendement d’une automatisation avant de la réaliser ?](https://sorellpartners.com/fr/insights/mesurer-rendement-automatisation-ia-avant-realisation/): Une méthode pour les chefs des finances : mesurer deux semaines, évaluer les heures au coût complet, séparer argent et temps, puis calculer la récupération.
 - [Quelles tâches administratives automatiser par l’IA en construction ?](https://sorellpartners.com/fr/insights/automatiser-taches-administratives-construction-ia/): Dessins d’atelier, ordres de changement, feuilles de temps, sous-traitants : ce que l’IA peut faire au bureau d’un entrepreneur et par où commencer.
 - [Que doit contenir une politique d’utilisation de l’IA d’une page ?](https://sorellpartners.com/fr/insights/modele-politique-utilisation-ia-employes/): Un modèle d’une page à copier : outils approuvés, données vertes, jaunes et rouges, règle de vérification qui nomme une personne et signalement le jour même.
@@ -65,6 +67,177 @@ Sorell (legal entity Technologies LeapVision Inc.) is based in Montréal, Québe
 
 
 # Full articles (English)
+
+## How can a logistics company automate BOL, customs and POD paperwork?
+
+URL: https://sorellpartners.com/insights/automate-bills-of-lading-customs-proof-of-delivery/
+Published: 2027-01-01  Updated: 2027-01-01
+
+Short answer:
+- Build one digital file per shipment, then let AI read each document and match it to that file.
+- Start with proof of delivery: it has the clearest link to getting invoices out sooner.
+- For customs, automate the collecting and comparing. Leave classification, valuation and filing to the importer or a licensed broker.
+- A delivery note such as "2 cartons short" should stop the invoice and reach a person the same day.
+- Customer updates can be automatic when they report a recorded event. Anything about damage, delay or blame needs a person.
+
+Create one digital file per shipment, collect every document into it from email, driver phones and scanners, and let AI read the key fields. Ordinary software rules then compare the bill of lading, customs papers and proof of delivery with the load record. Clean files move on to billing. Shortages, damage notes, missing pages and customs questions go to a person. Start with proof of delivery, then bills of lading, then customs preparation.
+
+This guide is for COOs and operations leads at carriers, freight brokers, warehouses and third-party logistics companies in Canada and the US, with roughly 30 to 300 employees. It assumes you already run a transportation or warehouse management system, and that much of the work still happens around it: in inboxes, on clipboards and in a folder of crooked phone photos.
+
+### Which logistics documents should you automate first?
+
+Rank them by what a late or wrong document costs you. This ranking is our judgment, not a market study.
+
+ | | Document | What AI can do | What a person keeps | Start here if
+
+ | Proof of delivery | Identify it, attach it to the load, read the date, count and signature, flag handwritten notes | Shortages, damage, disputes | Invoices wait for paperwork
+
+ | Bill of lading | Read parties, addresses, pieces, weight and references, compare with the order | Corrections agreed with the shipper | Dispatch retypes every pickup
+
+ | Customs documents | Collect the set, compare documents, list what is missing | Classification, value, origin, filing | Trucks wait on a missing paper
+
+ | Accessorial receipts | Read lumper, scale and detention receipts, link them to the load | Approval of unusual charges | Recoverable costs are never billed
+
+For most carriers, proof of delivery comes first. It arrives on every load, there is a right answer to compare with, and the benefit is easy to see: the invoice leaves sooner.
+
+### What does the automated process look like?
+
+- Capture. Documents arrive from a shared mailbox, a driver app, a scanner or a customer portal. They all land in one queue.
+
+- Sort. AI labels each page: bill of lading, delivery receipt, commercial invoice, scale ticket. It splits a ten-page scan into separate documents.
+
+- Match. The system finds the load using a reference number, and confirms with a second clue such as the consignee or the date.
+
+- Extract. AI reads the fields you need, and keeps a link to the place on the page where it found each one.
+
+- Check. Ordinary rules, not AI, compare the values with the load record.
+
+- Route. A clean file goes forward. A problem goes to a named person with the reason written out.
+
+- Write back. Results and images are saved in the system you already use, so nobody has to search in two places.
+
+Step 3 deserves the most care. A document attached to the wrong load is worse than one that is missing, because nobody goes looking for it. If only one clue matches, send it to a person.
+
+### How do you automate bills of lading?
+
+Begin with the fields that must be right. In the US, a for-hire motor carrier covered by the rule must issue a receipt or bill of lading showing the consignor and consignee, origin and destination, number of packages, a description of the freight and, where it affects the rate, its weight, volume or measurement (49 CFR 373.101). That is a sensible minimum for your extraction list. Add your own references: purchase order, load number, seal number, trailer.
+
+Then compare the document with what was booked:
+
+- Do the pieces and weight match the order the customer was quoted on?
+
+- Is the delivery address the one on file, or a new one?
+
+- Does the seal number match the one the driver reported?
+
+- Are there special instructions, such as an appointment or a temperature range, that dispatch has not seen?
+
+Dangerous goods are a case apart. AI may flag that a document mentions hazardous material, but a trained person must verify the description, the classification and the shipping papers. Do not let a clean-looking extraction stand in for that check.
+
+If a shipper can send the data electronically, take it. Reading a PDF that was printed from a system, signed and photographed is a workaround for partners who cannot do better yet.
+
+### How do you turn a proof of delivery into an invoice faster?
+
+Good capture comes first, and you may already own the tool. Samsara, for example, says drivers can capture electronic proof of delivery with the camera on a phone or tablet. Check what your telematics or transportation system includes before paying for anything new.
+
+Image quality decides much of what follows. Transflo, which makes a scanning app for drivers, advises them to place documents on a flat, dark or contrasting non-glare surface and to photograph the whole page. The best moment to reject a blurry photo is while the driver is still at the dock, so have the app ask for another picture right away.
+
+Once the image is usable, the rules are short:
+
+- signature and date present, delivered count equal to shipped count, no handwriting outside the usual boxes: release to billing;
+
+- no signature, or a page missing: ask the driver or the consignee the same day;
+
+- any note such as "2 cartons short", "wet" or "subject to count": stop, and send it to the person who handles claims.
+
+The third rule protects you. Cargo claims can surface months after delivery: for shipments covered by the US liability statute, a carrier may not set a period of less than 9 months for filing a claim (49 U.S.C. 14706). A note spotted on the day of delivery can be investigated while the driver still remembers the dock.
+
+On the receivable side, the customer may run the same check on you. Our article on automating invoice processing and matching shows what their accounts payable team looks for.
+
+### How far can AI go with customs paperwork?
+
+It can go far on preparation and should stop before the decisions. A useful tool collects the commercial invoice, packing list, bill of lading and certificates, then compares them: same number of pieces, same weights, same currency, same consignee, no vague description such as "parts". It tells your coordinator what to ask the shipper for, while there is still time.
+
+Time is the real constraint. For trucks entering Canada, the border agency must receive and validate cargo and conveyance information no later than one hour before arrival at the first port. For trucks entering the United States, the rule is 30 minutes or 1 hour before the first port of arrival, depending on the approved system used (19 CFR 123.92). Exemptions exist in both countries. A missing document found at pickup is an email. The same document found near the border is a parked truck.
+
+Be careful about who does what. US rules reserve customs business done on behalf of others for licensed brokers, and the definition also includes the preparation of documents in any format intended to be filed with US customs in furtherance of that business (19 CFR 111.1). So if you are a carrier or a 3PL without a broker's licence, a tool that fills in entry documents for your customers may raise a licensing question, whether a person or an AI does the typing. Draw the line with your broker and a trade lawyer before you build. This article is practical guidance, not legal advice.
+
+Retention matters too. Importers must generally keep entry records for 5 years in the United States, with exceptions for some documents, and for six years following the importation in Canada. Keep the original image, the extracted data and the name of whoever approved a change.
+
+### Which customer updates can be automatic?
+
+A simple test works well: if the message reports an event that is already recorded in your system, it can go out by itself. If it explains, apologizes, estimates or assigns blame, a person sends it.
+
+- Automatic: picked up, arrived, delivered, proof of delivery attached.
+
+- Drafted by AI, sent by a person: late delivery, shortage, damage, customs hold, extra charges.
+
+AI can also read incoming "where is my load?" emails, look up the status and prepare the answer. The status must come from the load record. If the record has no answer, the draft should say so rather than guess.
+
+### What could the time saving look like?
+
+We will not quote an industry average. Work out your own. Take a hypothetical 70-person carrier that moves 900 loads a month. If the office spends 6 minutes per load finding, renaming, attaching and checking documents, that is 90 hours a month. If a pilot brings the average to 2 minutes, exceptions included, 60 hours come back. Subtract the cost to build and run the tool, and you have a first estimate.
+
+Hours are only part of it. Measure these for a month before you start:
+
+- days from delivery to invoice;
+
+- share of loads with a complete file on the day of delivery;
+
+- invoices disputed for missing or unreadable paperwork;
+
+- accessorial charges paid but never billed.
+
+Our guide to measuring the return before you build explains how to turn that baseline into a decision.
+
+### What can go wrong, and how do you prevent it?
+
+- A document on the wrong load. Require two matching clues, and show unmatched documents in a visible queue.
+
+- A missed handwritten note. Treat any unexpected handwriting as an exception, even when the model thinks it can read it.
+
+- Customer data in the wrong tool. Rates, consignees and commercial invoices are confidential. Use business terms that keep your files out of model training, and limit access by role.
+
+- Drivers who skip the app. If it takes more taps than a text message, it will lose. Test it with three drivers before you roll it out.
+
+- No plan for an outage. Dispatch must still be able to work by hand for a day.
+
+### How should you run the first 60 days?
+
+- Weeks 1 and 2: pick one document type and one terminal or customer group. Name an owner. Record the baseline.
+
+- Weeks 3 and 4: test on a few hundred past documents, including the ugly ones, and compare the results with what your team entered.
+
+- Weeks 5 to 8: run live with a person approving every file, and log each correction with its cause.
+
+- Day 60: let the cleanest category through without review, keep spot checks, and choose the next document.
+
+### How does Sorell help?
+
+We sit with dispatch, billing and customs coordinators, follow a few loads from pickup to payment, and check first whether your current system already covers the need. If it does not, we build the missing piece around the tools you have, and train the people who will use it.
+
+FAQ:
+Q: Can AI read handwritten bills of lading and delivery receipts?
+A: Often, but not reliably enough to work unchecked. Printed fields on a clear image are usually the easy part. Signatures, handwritten counts and notes in the margin are harder. Have the system show the image beside each value, compare it with the load record, and send any handwriting on a delivery receipt to a person.
+Q: Do we need to replace our transportation management system?
+A: Usually not. The automation can read documents from email, a driver app or a scanner and write the results to the system you already use, through its API or a file import. Ask your vendor first which document features your plan includes, and how outside tools can connect.
+Q: Can AI file our customs entries?
+A: It should not decide or file on its own. AI can gather the commercial invoice, packing list and bill of lading, compare them and list what is missing. Tariff classification, value, origin and the declaration itself belong to the importer or a licensed customs broker, who answers for what is submitted.
+Q: Should we use electronic bills of lading instead of scanning paper?
+A: Yes, wherever your shippers and consignees will accept them. Data that is created digitally does not need to be read back from a photo. Most companies will still receive some paper for a long time, so plan for both: electronic documents for willing partners, and capture with AI for everyone else.
+Q: How long should we keep shipping and customs documents?
+A: It depends on the document and on your role in the shipment. Importers in Canada and the United States both face multi-year retention rules for customs records, and carriers have rules of their own. Set the retention period by document type with your broker or lawyer, and make sure the system can produce the original image, not only the extracted data.
+
+Sources:
+- 49 CFR § 373.101, For-hire, non-exempt motor carrier bills of lading: https://www.law.cornell.edu/cfr/text/49/373.101
+- 19 CFR § 111.1, Definitions (customs business): https://www.law.cornell.edu/cfr/text/19/111.1
+- 19 CFR § 123.92, Electronic information for truck cargo required in advance of arrival: https://www.law.cornell.edu/cfr/text/19/123.92
+- 19 CFR § 163.4, Record retention period: https://www.law.cornell.edu/cfr/text/19/163.4
+- 49 U.S.C. § 14706, Liability of carriers under receipts and bills of lading: https://www.law.cornell.edu/uscode/text/49/14706
+- Memorandum D3-4-2: Highway pre-arrival and reporting requirements: https://www.cbsa-asfc.gc.ca/publications/dm-md/d3/d3-4-2-eng.html
+- Memorandum D17-1-21: importer records: https://www.cbsa-asfc.gc.ca/publications/dm-md/d17/d17-1-21-eng.html
+- Introducing Electronic Proof of Delivery with Driver Documents: https://www.samsara.com/blog/introducing-electronic-proof-of-delivery-with-driver-documents
+- Mobile+ Tips for Better Document Scans: https://knowledge.transflo.com/mobile-plus/Content/03mobi/mobile-plus-doc-scan-tips.htm
 
 ## How do you measure the ROI of an AI automation before you build it?
 

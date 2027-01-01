@@ -1,0 +1,61 @@
+{
+  "status": "published",
+  "date_published": "2027-01-01",
+  "date_modified": "2027-01-01",
+  "topic": {"en": "Workflow automation", "fr": "Automatisation des processus"},
+  "keywords": {
+    "en": ["logistics document automation", "bill of lading automation", "proof of delivery automation", "customs paperwork AI", "freight billing automation", "trucking back office"],
+    "fr": ["automatisation des documents logistiques", "connaissement", "preuve de livraison", "documents douaniers et IA", "facturation du transport", "administration en transport routier"]
+  },
+  "en": {
+    "slug": "automate-bills-of-lading-customs-proof-of-delivery",
+    "title": "How can a logistics company automate BOL, customs and POD paperwork?",
+    "description": "How carriers, brokers and 3PLs can use AI to capture bills of lading, prepare customs files and match proof of delivery, with the checks a person must keep.",
+    "tldr": [
+      "Build one digital file per shipment, then let AI read each document and match it to that file.",
+      "Start with proof of delivery: it has the clearest link to getting invoices out sooner.",
+      "For customs, automate the collecting and comparing. Leave classification, valuation and filing to the importer or a licensed broker.",
+      "A delivery note such as \"2 cartons short\" should stop the invoice and reach a person the same day.",
+      "Customer updates can be automatic when they report a recorded event. Anything about damage, delay or blame needs a person."
+    ],
+    "faq": [
+      {"q": "Can AI read handwritten bills of lading and delivery receipts?", "a": "Often, but not reliably enough to work unchecked. Printed fields on a clear image are usually the easy part. Signatures, handwritten counts and notes in the margin are harder. Have the system show the image beside each value, compare it with the load record, and send any handwriting on a delivery receipt to a person."},
+      {"q": "Do we need to replace our transportation management system?", "a": "Usually not. The automation can read documents from email, a driver app or a scanner and write the results to the system you already use, through its API or a file import. Ask your vendor first which document features your plan includes, and how outside tools can connect."},
+      {"q": "Can AI file our customs entries?", "a": "It should not decide or file on its own. AI can gather the commercial invoice, packing list and bill of lading, compare them and list what is missing. Tariff classification, value, origin and the declaration itself belong to the importer or a licensed customs broker, who answers for what is submitted."},
+      {"q": "Should we use electronic bills of lading instead of scanning paper?", "a": "Yes, wherever your shippers and consignees will accept them. Data that is created digitally does not need to be read back from a photo. Most companies will still receive some paper for a long time, so plan for both: electronic documents for willing partners, and capture with AI for everyone else."},
+      {"q": "How long should we keep shipping and customs documents?", "a": "It depends on the document and on your role in the shipment. Importers in Canada and the United States both face multi-year retention rules for customs records, and carriers have rules of their own. Set the retention period by document type with your broker or lawyer, and make sure the system can produce the original image, not only the extracted data."}
+    ]
+  },
+  "fr": {
+    "slug": "automatiser-connaissements-douanes-preuves-livraison",
+    "title": "Comment automatiser connaissements, douanes et preuves de livraison ?",
+    "description": "Comment les transporteurs, courtiers et entreprises de logistique peuvent confier à l’IA la saisie des connaissements, des dossiers douaniers et des preuves de livraison.",
+    "tldr": [
+      "Créez un seul dossier numérique par expédition, puis laissez l’IA lire chaque document et le rattacher à ce dossier.",
+      "Commencez par la preuve de livraison : c’est elle qui aide le plus directement à facturer plus tôt.",
+      "Pour les douanes, automatisez la collecte et la comparaison. Laissez le classement, la valeur et la déclaration à l’importateur ou à un courtier agréé.",
+      "Une note comme « 2 caisses manquantes » doit bloquer la facture et parvenir à une personne le jour même.",
+      "Les avis aux clients peuvent être automatiques s’ils rapportent un événement inscrit au dossier. Dommages, retards et responsabilité exigent une personne."
+    ],
+    "faq": [
+      {"q": "L’IA peut-elle lire les connaissements et les reçus de livraison manuscrits ?", "a": "Souvent, mais pas assez bien pour travailler sans vérification. Les champs imprimés sur une image nette sont généralement faciles. Les signatures, les quantités écrites à la main et les notes en marge le sont moins. Affichez l’image à côté de chaque valeur, comparez avec le dossier de transport et envoyez à une personne toute note manuscrite sur un reçu de livraison."},
+      {"q": "Faut-il remplacer notre système de gestion du transport ?", "a": "Généralement pas. L’automatisation peut lire les documents reçus par courriel, par l’application du chauffeur ou par numériseur, puis inscrire les résultats dans le système que vous utilisez déjà, par son API ou par importation de fichiers. Demandez d’abord à votre fournisseur quelles fonctions documentaires votre forfait comprend et comment y relier un outil externe."},
+      {"q": "L’IA peut-elle produire nos déclarations en douane ?", "a": "Elle ne devrait ni décider ni transmettre seule. L’IA peut réunir la facture commerciale, la liste de colisage et le connaissement, les comparer et dresser la liste de ce qui manque. Le classement tarifaire, la valeur, l’origine et la déclaration reviennent à l’importateur ou à un courtier en douane agréé, qui répond de ce qui est transmis."},
+      {"q": "Vaut-il mieux passer au connaissement électronique que numériser le papier ?", "a": "Oui, partout où vos expéditeurs et vos destinataires l’acceptent. Une donnée créée en format numérique n’a pas besoin d’être relue sur une photo. La plupart des entreprises recevront toutefois encore du papier longtemps : prévoyez donc les deux, soit le document électronique avec les partenaires prêts et la saisie par IA pour les autres."},
+      {"q": "Combien de temps faut-il conserver les documents de transport et de douane ?", "a": "Tout dépend du document et de votre rôle dans l’expédition. Au Canada comme aux États-Unis, les importateurs doivent conserver leurs documents douaniers pendant plusieurs années, et les transporteurs ont leurs propres règles. Fixez la durée par type de document avec votre courtier ou votre avocat, et assurez-vous que le système peut produire l’image originale, et pas seulement les données extraites."}
+    ]
+  },
+  "sources": [
+    {"lang": "both", "title": "49 CFR § 373.101, For-hire, non-exempt motor carrier bills of lading", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/49/373.101", "quote": "shall issue a receipt or bill of lading for property tendered for transportation in interstate or foreign commerce"},
+    {"lang": "both", "title": "19 CFR § 111.1, Definitions (customs business)", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/19/111.1", "quote": "also includes the preparation, and activities relating to the preparation, of documents in any format"},
+    {"lang": "both", "title": "19 CFR § 123.92, Electronic information for truck cargo required in advance of arrival", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/19/123.92", "quote": "no later than either 30 minutes or 1 hour prior to the carrier's reaching the first port of arrival"},
+    {"lang": "both", "title": "19 CFR § 163.4, Record retention period", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/19/163.4", "quote": "5 years from the date of the activity which required creation of the record"},
+    {"lang": "both", "title": "49 U.S.C. § 14706, Liability of carriers under receipts and bills of lading", "publisher": "Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/uscode/text/49/14706", "quote": "a period of less than 9 months for filing a claim against it under this section"},
+    {"lang": "en", "title": "Memorandum D3-4-2: Highway pre-arrival and reporting requirements", "publisher": "Canada Border Services Agency", "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d3/d3-4-2-eng.html", "quote": "no later than one hour before arrival at the FPOA"},
+    {"lang": "fr", "title": "Mémorandum D3-4-2 : exigences routières préalables à l’arrivée et de déclaration", "publisher": "Agence des services frontaliers du Canada", "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d3/d3-4-2-fra.html", "quote": "au moins une heure avant l'arrivée au PPA"},
+    {"lang": "en", "title": "Memorandum D17-1-21: importer records", "publisher": "Canada Border Services Agency", "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d17/d17-1-21-eng.html", "quote": "for the period of six years following the importation of the commercial goods"},
+    {"lang": "fr", "title": "Mémorandum D17-1-21 : documents de l’importateur", "publisher": "Agence des services frontaliers du Canada", "url": "https://www.cbsa-asfc.gc.ca/publications/dm-md/d17/d17-1-21-fra.html", "quote": "Pendant une période d'au moins six ans suivant l'importation"},
+    {"lang": "both", "title": "Introducing Electronic Proof of Delivery with Driver Documents", "publisher": "Samsara", "url": "https://www.samsara.com/blog/introducing-electronic-proof-of-delivery-with-driver-documents", "quote": "drivers can capture electronic proof of delivery using just the camera on their smartphone or tablet"},
+    {"lang": "both", "title": "Mobile+ Tips for Better Document Scans", "publisher": "Transflo", "url": "https://knowledge.transflo.com/mobile-plus/Content/03mobi/mobile-plus-doc-scan-tips.htm", "quote": "Place documents on a flat, dark or contrasting non-glare surface"}
+  ]
+}
