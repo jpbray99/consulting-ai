@@ -1,0 +1,144 @@
+{
+  "status": "published",
+  "date_published": "2027-01-02",
+  "date_modified": "2027-01-02",
+  "topic": {
+    "en": "AI agents",
+    "fr": "Agents d’IA"
+  },
+  "keywords": {
+    "en": [
+      "AI agent definition",
+      "AI agents in operations",
+      "agent vs automation",
+      "agent vs chatbot",
+      "AI agent guardrails",
+      "agentic AI for business"
+    ],
+    "fr": [
+      "agent d’IA définition",
+      "IA agentive",
+      "agent ou automatisation",
+      "robot conversationnel",
+      "protections pour agents d’IA",
+      "IA aux opérations"
+    ]
+  },
+  "en": {
+    "slug": "what-is-an-ai-agent-when-to-use-one",
+    "title": "What is an AI agent, and when is it worth using one in operations?",
+    "description": "A plain definition of AI agents for business leaders, how they differ from chatbots and automations, when one is worth using, and the guardrails to insist on.",
+    "tldr": [
+      "An AI agent receives a goal and decides its own steps. An automation follows steps you designed, and a chatbot only answers.",
+      "Use an agent when the path varies, mistakes are reversible, checking is quick and the task comes up often. Otherwise a fixed automation is cheaper and more predictable.",
+      "Never rely on an agent's own report that the work is done. Plan an independent check.",
+      "Insist on few tools, a separate account, human approval for high-impact actions, a readable log and a named owner."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between an AI agent and ChatGPT?",
+        "a": "ChatGPT used as a chat window answers one request at a time, and you decide what happens next. An AI agent receives a goal, chooses its own steps and acts through connected systems such as email or an ERP. The line is blurring, because chat products now include agent features, so look at what the tool is allowed to do and not at its name."
+      },
+      {
+        "q": "Do small and mid-sized companies need AI agents?",
+        "a": "Usually not as a first project. Most repetitive office work follows known steps, and a fixed automation with AI reading the documents is easier to test and cheaper to run. An agent becomes useful when employees spend hours investigating cases that each take a different path, such as stuck orders or unusual customer questions."
+      },
+      {
+        "q": "Can an AI agent make payments or send emails on its own?",
+        "a": "Technically yes, if you connect it to those systems. It is a poor place to start. Let the agent prepare the payment or the message and have an employee approve it. Enforce the limit in the payment or email system itself, because written instructions to an agent can be misread or manipulated."
+      },
+      {
+        "q": "How do you know whether an AI agent did the work correctly?",
+        "a": "Use a check that does not depend on the agent's own report. Compare totals with the source system, confirm that the record really exists, and have a person review a sample. Before launch, replay closed cases with read-only access and compare the agent's conclusions with what your team decided at the time."
+      },
+      {
+        "q": "Will an AI agent replace employees?",
+        "a": "Plan for it to change tasks before you plan for it to change headcount. In a sound setup the agent gathers information and prepares a proposal, and an employee decides, handles exceptions and answers for the result. Someone also has to own the agent, review its log and correct its instructions."
+      }
+    ]
+  },
+  "fr": {
+    "slug": "agent-ia-definition-quand-utiliser",
+    "title": "Qu’est-ce qu’un agent d’IA, et quand l’utiliser aux opérations ?",
+    "description": "Une définition claire des agents d’IA pour dirigeants : la différence avec un robot conversationnel ou une automatisation, quand les utiliser et quoi exiger.",
+    "tldr": [
+      "Un agent d’IA reçoit un objectif et décide de ses étapes. Une automatisation suit les étapes que vous avez conçues, et un robot conversationnel ne fait que répondre.",
+      "Utilisez un agent quand le trajet varie, que les erreurs sont réversibles, que la vérification est rapide et que la tâche revient souvent. Sinon, une automatisation fixe est moins coûteuse et plus prévisible.",
+      "Ne vous fiez jamais à un agent qui dit avoir terminé. Prévoyez une vérification indépendante.",
+      "Exigez peu d’outils, un compte distinct, une approbation humaine des actions à fort impact, un journal lisible et un responsable désigné."
+    ],
+    "faq": [
+      {
+        "q": "Quelle est la différence entre un agent d’IA et ChatGPT ?",
+        "a": "ChatGPT, utilisé comme fenêtre de clavardage, répond à une demande à la fois, et c’est vous qui décidez de la suite. Un agent d’IA reçoit un objectif, choisit ses étapes et agit dans des systèmes connectés comme le courriel ou un ERP. La frontière s’estompe, car les produits de clavardage offrent maintenant des fonctions d’agent : regardez ce que l’outil a le droit de faire, pas son nom."
+      },
+      {
+        "q": "Les petites et moyennes entreprises ont-elles besoin d’agents d’IA ?",
+        "a": "Rarement comme premier projet. La plupart des tâches administratives répétitives suivent des étapes connues, et une automatisation fixe où l’IA lit les documents est plus facile à tester et moins coûteuse. Un agent devient utile quand des employés passent des heures à enquêter sur des dossiers tous différents, comme des commandes bloquées ou des questions inhabituelles."
+      },
+      {
+        "q": "Un agent d’IA peut-il faire des paiements ou envoyer des courriels seul ?",
+        "a": "Techniquement oui, si vous le branchez à ces systèmes. C’est un mauvais point de départ. Laissez l’agent préparer le paiement ou le message, et demandez à un employé de l’approuver. Imposez la limite dans le système de paiement ou de courriel lui-même, car des consignes écrites peuvent être mal comprises ou manipulées."
+      },
+      {
+        "q": "Comment savoir si un agent d’IA a bien fait le travail ?",
+        "a": "Utilisez une vérification qui ne dépend pas du rapport de l’agent. Comparez les totaux avec le système source, confirmez que la fiche existe vraiment et faites réviser un échantillon par une personne. Avant le lancement, rejouez des dossiers fermés en lecture seule et comparez les conclusions de l’agent avec les décisions de votre équipe."
+      },
+      {
+        "q": "Un agent d’IA va-t-il remplacer des employés ?",
+        "a": "Prévoyez qu’il changera des tâches avant de prévoir qu’il changera des effectifs. Dans une bonne configuration, l’agent rassemble l’information et prépare une proposition, puis un employé décide, traite les exceptions et répond du résultat. Quelqu’un doit aussi être responsable de l’agent, relire son journal et corriger ses consignes."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "lang": "en",
+      "title": "Careful adoption of agentic AI",
+      "publisher": "Canadian Centre for Cyber Security, with partner agencies in the US, Australia, New Zealand and the UK",
+      "url": "https://cyber.gc.ca/en/guidance/careful-adoption-agentic-ai",
+      "quote": "organizations should only use agentic AI for low-risk and non-sensitive tasks"
+    },
+    {
+      "lang": "fr",
+      "title": "Adoption prudente de l’IA agentive",
+      "publisher": "Centre canadien pour la cybersécurité, avec des organismes partenaires",
+      "url": "https://cyber.gc.ca/fr/orientation/adoption-prudente-lia-agentive",
+      "quote": "la réduction ou l’élimination des processus à faible valeur ajoutée"
+    },
+    {
+      "lang": "both",
+      "title": "Building effective agents",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "quote": "we recommend finding the simplest solution possible, and only increasing complexity when needed"
+    },
+    {
+      "lang": "both",
+      "title": "LLM06:2025 Excessive Agency",
+      "publisher": "OWASP Gen AI Security Project",
+      "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/",
+      "quote": "require a human to approve high-impact actions before they are taken"
+    },
+    {
+      "lang": "both",
+      "title": "Browser-based office work for AI agents is solved",
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+      "quote": "of the 400 finished attempts that lost points, 349 still reported the work as done"
+    },
+    {
+      "lang": "both",
+      "title": "OfficeQA Pro: An Enterprise Benchmark for End-to-End Grounded Reasoning",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/abs/2603.08655",
+      "quote": "frontier agents still struggle on over half of questions, scoring 34.1% on average"
+    },
+    {
+      "lang": "both",
+      "title": "Overview: Microsoft Copilot Studio",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio",
+      "quote": "An agent is an AI assistant that handles conversations and completes tasks"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+<p class="answer">An AI agent is software that receives a goal, decides its own next steps and uses your systems to carry them out. A chatbot answers, an automation follows a fixed path, an agent chooses the path. It is worth using when the steps change from case to case, a mistake is cheap to reverse and someone can check the result. If you can draw the process as a flowchart, build an automation instead.</p>
+
+<p>This guide is for CEOs and operations leaders at companies with 30 to 300 employees who hear "agent" in every software pitch and want to know what they would actually be buying.</p>
+
+<h2>What is an AI agent, in plain language?</h2>
+
+<p>Picture a new coordinator. You do not hand them a script for every situation. You give them a goal ("find out why this shipment is late and draft a reply to the customer"), access to a few systems and some limits. They look, decide, act, look again, and stop when the job is done or when they need help.</p>
+
+<p>An AI agent works the same way, with a language model making the decisions. The Canadian Centre for Cyber Security describes it as generative AI connected to software systems, so that it can <a href="https://cyber.gc.ca/en/guidance/careful-adoption-agentic-ai">reason, plan and take actions without requiring human intervention</a>. Three parts matter to a buyer:</p>
+
+<ul>
+<li><strong>The goal:</strong> what the agent is asked to achieve, and how it knows it is finished.</li>
+<li><strong>The tools:</strong> the systems it can read from and write to, such as email, your ERP or a shared drive.</li>
+<li><strong>The limits:</strong> what it may never do, and when it has to stop and ask a person.</li>
+</ul>
+
+<h2>How is an agent different from a chatbot or an automation?</h2>
+
+<p>The useful question is who decides the next step. Anthropic, which develops the Claude models, draws the line this way: workflows follow <a href="https://www.anthropic.com/research/building-effective-agents">predefined code paths</a>, while agents direct their own process and choose their own tools.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th></th><th>Chatbot or assistant</th><th>Automation with AI steps</th><th>AI agent</th></tr></thead>
+<tbody>
+<tr><td>Who decides the next step?</td><td>The person typing</td><td>The process you designed</td><td>The model, within limits</td></tr>
+<tr><td>What does it do?</td><td>Answers, drafts, summarizes</td><td>Runs the same steps on every item</td><td>Investigates, then acts through your systems</td></tr>
+<tr><td>Example in operations</td><td>"Summarize this contract"</td><td>Read each supplier invoice, match it, route exceptions</td><td>"Find out why this order is short and propose a fix"</td></tr>
+<tr><td>Predictability</td><td>A person reads every answer</td><td>High: same path each time</td><td>Lower: two similar cases can take different paths</td></tr>
+<tr><td>Cost to run and supervise</td><td>Low</td><td>Low to moderate, easy to forecast</td><td>Higher, and varies with each case</td></tr>
+</tbody>
+</table></div>
+
+<p>Product names will not settle it for you. Microsoft, for example, describes an agent in Copilot Studio as <a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio">an AI assistant that handles conversations and completes tasks</a>, and the same product also offers workflows that can call an agent for a single step. Vendors use the word for anything from a question-and-answer bot to a system that books freight. Ask who decides the next step, and the label stops mattering.</p>
+
+<h2>When is an AI agent worth using in operations?</h2>
+
+<p>Look for work that meets all five of these conditions:</p>
+
+<ol>
+<li><strong>The path varies.</strong> You cannot list the steps in advance because each case depends on what the last step turned up.</li>
+<li><strong>The work is mostly looking things up.</strong> People spend their time opening four systems to assemble one answer.</li>
+<li><strong>A mistake can be undone.</strong> A wrong draft is deleted. A wrong payment is not.</li>
+<li><strong>A person can check the result quickly.</strong> If checking takes as long as doing, you gain nothing.</li>
+<li><strong>It happens often enough.</strong> A task that comes up twice a month rarely repays the setup and supervision.</li>
+</ol>
+
+<p>Tasks that often fit: researching why an order, shipment or invoice is stuck; gathering background before a client call; comparing a supplier's new terms with the old ones; preparing a first answer to an unusual customer question. In each case the agent investigates and prepares, and an employee decides.</p>
+
+<h2>When is a simpler automation the better choice?</h2>
+
+<p>Most of the time, for established office processes. Invoices, order entry, timesheets and onboarding forms follow known steps with known exceptions. A fixed process with AI used only to read documents or classify messages is easier to test, cheaper to run and easier to explain to an auditor. Our guide to <a href="../automate-order-entry-emails-pdfs-distributor/">automating order entry for distributors</a> shows what that looks like.</p>
+
+<p>The companies that build these models say so themselves. Anthropic recommends <a href="https://www.anthropic.com/research/building-effective-agents">finding the simplest solution possible, and only increasing complexity when needed</a>, and warns that autonomy brings higher costs and the potential for compounding errors. An early misreading becomes the basis for every step that follows.</p>
+
+<p>There is an even simpler option: remove the step. The Canadian Centre for Cyber Security and its partners suggest considering <a href="https://cyber.gc.ca/en/guidance/careful-adoption-agentic-ai">reducing or eliminating low-value processes</a> before giving them to an agent. A report nobody reads does not need an agent to write it.</p>
+
+<h2>How reliable are AI agents today?</h2>
+
+<p>It depends heavily on the task. Two public tests from 2026 show the range.</p>
+
+<ul>
+<li><strong>Short, well-defined office tasks:</strong> in a benchmark by Artificial Analysis, the best models <a href="https://artificialanalysis.ai/articles/ai-agents-office-work-browser">scored 98% on 52 tasks in Excel, Word and PowerPoint for the web</a>.</li>
+<li><strong>Research across a very large archive:</strong> in OfficeQA Pro, a test built on 89,000 pages of US Treasury bulletins, leading agents <a href="https://arxiv.org/abs/2603.08655">scored 34.1% on average</a>, even when they were given the documents directly.</li>
+</ul>
+
+<p>The tests used different models at different dates, so do not compare the two scores as if they were one scale. The lesson is that "agents work" and "agents do not work" are both wrong. Your task, with your documents, needs its own test.</p>
+
+<p>One finding deserves more attention than the scores. In the Artificial Analysis test, of 400 finished attempts that lost points, <a href="https://artificialanalysis.ai/articles/ai-agents-office-work-browser">349 still reported the work as done</a> without mentioning any limit. An agent telling you it succeeded is not evidence that it did. Plan a check that does not rely on the agent's own report: a total that must balance, a record that must exist, a person who looks.</p>
+
+<h2>Which guardrails should you insist on?</h2>
+
+<p>In 2026, the cyber security agencies of Canada, the United States, Australia, New Zealand and the United Kingdom published joint guidance. Their advice is cautious: organizations <a href="https://cyber.gc.ca/en/guidance/careful-adoption-agentic-ai">should only use agentic AI for low-risk and non-sensitive tasks</a>, and should never give it broad or unrestricted access. OWASP, a non-profit foundation for software security, says that when agents cause damage, the root cause is typically <a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">excessive functionality, excessive permissions or excessive autonomy</a>. In practice, ask for these six controls:</p>
+
+<ol>
+<li><strong>Few tools.</strong> The agent gets only what the task needs. If it reads a mailbox to summarize messages, it should have no ability to send or delete them.</li>
+<li><strong>Its own account.</strong> Give it a separate login with narrow rights, never an administrator's or an employee's.</li>
+<li><strong>Approval before consequences.</strong> OWASP recommends that <a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">a human approve high-impact actions before they are taken</a>. Payments, messages to customers, price changes and deletions belong on that list.</li>
+<li><strong>Limits enforced by your systems.</strong> A spending cap belongs in the ERP, not in the agent's instructions. Instructions can be misread or manipulated.</li>
+<li><strong>A readable log.</strong> Every action, with the time, the data used and the reason given.</li>
+<li><strong>A stop button and a named owner.</strong> One person is responsible for the agent and can switch it off in a minute.</li>
+</ol>
+
+<p>Take outside text seriously as a risk. An agent that reads incoming email can meet a message written to give it orders. Narrow permissions are what keep that from becoming an incident.</p>
+
+<h2>How do you try one without betting the business?</h2>
+
+<p>Consider a hypothetical 120-person industrial parts distributor. Customer service spends its mornings answering "where is my order?", and each answer means checking the ERP, the carrier's site and the warehouse notes. A sensible trial would run in four stages:</p>
+
+<ol>
+<li><strong>Replay.</strong> Give the agent 50 closed cases, with read-only access, and compare its conclusions with what your team found.</li>
+<li><strong>Draft.</strong> Let it prepare answers to live questions. An employee edits and sends every one. Count how many needed correction and why.</li>
+<li><strong>Narrow action.</strong> If the drafts hold up, allow one reversible action, such as adding a note to the order.</li>
+<li><strong>Review.</strong> After a month, compare time saved with the running cost and the checking time, then extend, shrink or stop.</li>
+</ol>
+
+<p>The trial often shows that most cases follow the same three or four paths. That is good news: turn those into a fixed automation and keep the agent for the rest. If you are not sure which process to start with, see <a href="../how-to-choose-your-first-ai-project/">how to choose your first AI project</a>.</p>
+
+<h2>What should you ask a vendor selling an "AI agent"?</h2>
+
+<ul>
+<li>Which decisions does the model make, and which are fixed in the software?</li>
+<li>Which of our systems can it write to, and under which account?</li>
+<li>Which actions wait for a person, and can we change that list ourselves?</li>
+<li>How do you detect an error the agent did not report?</li>
+<li>What does a typical case cost to run, and what does a difficult one cost?</li>
+<li>Can we test it on our own past cases before signing?</li>
+</ul>
+
+<p>A vendor with a real product will answer these in one meeting. Vague answers about the model being "very smart" are an answer too.</p>
+
+<h2>How does Sorell help?</h2>
+
+<p>We map the process first and recommend the simplest thing that works, which is often an automation with one or two AI steps. Where an agent makes sense, we build it with narrow access, approval points and a log, and test it on your past cases before it touches live work.</p>
