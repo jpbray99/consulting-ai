@@ -35,7 +35,7 @@ Format: `- [ ] <article-id> | <buyer question> | <reader> | <angle / must cover>
 - [x] 2026-12-30 construction-ai-use-cases | Which back-office tasks can a construction company automate with AI? | owner, controller | submittals, change orders, timesheets, subcontractor documents
 - [x] 2026-12-31 measure-roi-of-ai-automation | How do you measure the ROI of an AI automation before you build it? | CFO | baseline hours, errors, cycle time, payback with a labelled hypothetical
 - [x] 2027-01-01 logistics-document-automation | How can a logistics company automate bills of lading, customs and proof-of-delivery paperwork? | COO | capture, matching, exceptions, customer updates
-- [~] ai-agents-for-business-explained | What is an AI agent, and when is it worth using one in operations? | CEO | plain definition, agent vs automation vs chatbot, guardrails
+- [x] 2027-01-02 ai-agents-for-business-explained | What is an AI agent, and when is it worth using one in operations? | CEO | plain definition, agent vs automation vs chatbot, guardrails
 - [ ] retail-store-analytics-edge-ai | What is edge AI store analytics and why process video on site instead of the cloud? | retail ops, CFO | footfall, conversion, dwell time, privacy by design; Fifth Avenue proof point, no client name
 - [ ] professional-firm-knowledge-assistant | How do professional firms build a private AI assistant on their own documents? | managing partner | retrieval, permissions, citations, where data lives
 - [ ] rpa-vs-ai-automation | RPA or AI automation: which fits your process? | COO | rules-based vs judgment steps, brittleness, combining both
